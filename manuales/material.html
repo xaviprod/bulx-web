@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="El inventario de material en Bulx: categorías, alta de ítems, importar desde Excel y las etiquetas con QR.">
+<meta name="description" content="El material en Bulx: el inventario y su valor de compra, la ficha de cada artículo, kits, importar y exportar, medidas y peso, la estación Escanear y las etiquetas QR.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
 <title>Material · Manuales de Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/material.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bulx.es/manuales/material.html">
 <meta property="og:title" content="Material · Manuales de Bulx">
-<meta property="og:description" content="El inventario de material en Bulx: categorías, alta de ítems, importar desde Excel y las etiquetas con QR.">
+<meta property="og:description" content="El material en Bulx: el inventario y su valor de compra, la ficha de cada artículo, kits, importar y exportar, medidas y peso, la estación Escanear y las etiquetas QR.">
 <meta property="og:image" content="https://bulx.es/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,25 +30,28 @@
 
 <div class="marco">
   <nav class="indice">
-    <p class="indice-tit">05 · Material</p>
+    <p class="indice-tit">06 · Material</p>
     <ol>
       <li><a href="#menu">Dónde está cada cosa</a></li>
       <li><a href="#inventario">El inventario</a></li>
+      <li><a href="#valor">El valor del material</a></li>
       <li><a href="#ficha">La ficha de un artículo</a></li>
       <li><a href="#kits">Material con material dentro</a></li>
       <li><a href="#categorias">Las categorías</a></li>
       <li><a href="#lotes">Cambiar muchos a la vez</a></li>
       <li><a href="#importar">Importar desde Excel</a></li>
-      <li><a href="#alquilado">Días alquilados</a></li>
+      <li><a href="#exportar">Exportar a Excel o Word</a></li>
+      <li><a href="#alquilado">Días en rodaje y facturado</a></li>
       <li><a href="#medidas">Medidas y peso</a></li>
       <li><a href="#conjuntos">Cajas y grupos</a></li>
       <li><a href="#mantenimiento">Mantenimiento y avisos</a></li>
-      <li><a href="#fichas-qr">Fichas QR</a></li>
+      <li><a href="#escanear">Escanear: salidas y vueltas</a></li>
+      <li><a href="#fichas-qr">Las etiquetas QR</a></li>
       <li><a href="#imprimir">Imprimir las etiquetas</a></li>
       <li><a href="#app">Desde el iPhone y el iPad</a></li>
     </ol>
     <p class="indice-tit">Siguiente</p>
-    <ol><li><a href="tecnologia.html">06 · Tecnología</a></li></ol>
+    <ol><li><a href="tecnologia.html">07 · Tecnología</a></li></ol>
   </nav>
 
   <main class="texto">
@@ -56,53 +59,70 @@
     <p class="entradilla">
       Todo lo que la casa tiene y puede salir a un rodaje: cámara, luces, grip,
       cable. Cientos de fichas, así que casi todo aquí es cuestión de encontrar
-      rápido. Y, cada vez más, de saber cuánto mide y cuánto pesa.
+      rápido, saber dónde está cada cosa y qué vale. Y, cada vez más, de saber
+      cuánto mide y cuánto pesa.
     </p>
 
     <h2 id="menu">Dónde está cada cosa</h2>
-    <p>
-      En la barra lateral, el grupo <strong>Material</strong> tiene cuatro pantallas:
-      <strong>Inventario</strong>, <strong>Medidas y peso</strong>, <strong>Fichas
-      QR</strong> y <strong>Mantenimiento</strong>. Mantenimiento antes iba suelto
-      arriba del todo; ahora vive aquí, aunque sigue sirviendo también para los
-      vehículos y para IT.
-    </p>
+    <p>En la barra lateral, el material está repartido así:</p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Dónde</th><th>Qué hay</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Material</strong></td><td><a href="#inventario">Inventario</a> y <a href="#medidas">Medidas y peso</a>.</td></tr>
+          <tr><td><strong>Códigos QR</strong></td><td><a href="#escanear">Escanear</a> (las salidas y vueltas con pistola o cámara) y <a href="#fichas-qr">Etiquetas</a> (imprimirlas).</td></tr>
+          <tr><td><strong>Mantenimiento</strong></td><td>Arriba del todo, suelto: las órdenes de taller del material, los vehículos e IT. Ver <a href="#mantenimiento">Mantenimiento y avisos</a>.</td></tr>
+          <tr><td><strong>Cuentas</strong></td><td><strong>Rentabilidad</strong> (si cada cosa se paga sola) y <strong>Recuento</strong> (el periodo de inventario). Se explican en <a href="cuentas.html#rentabilidad">Cuentas: Rentabilidad</a> y <a href="cuentas.html#recuento">Cuentas: Recuento</a>.</td></tr>
+          <tr><td><strong>Estadísticas</strong></td><td>La pestaña <strong>Material</strong>: qué sale más, qué se queda corto y qué no sale nunca. Ver <a href="cuentas.html#estadisticas">Estadísticas</a>.</td></tr>
+        </tbody>
+      </table>
+    </div>
 
     <h2 id="inventario">El inventario</h2>
     <p>
-      <strong>Material → Inventario.</strong> Arriba, los departamentos como
-      píldoras con su cuenta —<em>Todo</em> y una por cada categoría raíz— y, al lado,
-      una barra con cuánto está <strong>en casa</strong>, cuánto <strong>en uso</strong>
-      y cuánto <strong>en el taller</strong>. El botón <strong>Ver estadísticas del
-      almacén</strong> despliega tres paneles más: cómo está el almacén ahora, lo que
-      más sale a rodaje y lo último que ha entrado. Se queda como lo dejes.
+      <strong>Material › Inventario.</strong> Arriba, quien puede cambiar precios
+      ve <a href="#valor">el valor de compra</a> en grande. Debajo, los
+      departamentos como pestañas con su cuenta —<strong>Todo</strong> y una por
+      cada categoría raíz— y, al lado, una barra con cuánto está <strong>en
+      casa</strong>, cuánto <strong>en uso</strong> y cuánto <strong>en el
+      taller</strong>.
     </p>
-    <p>Debajo, una sola barra de controles:</p>
+    <p>Luego, una sola barra con todo lo demás:</p>
     <ul>
-      <li>el <strong>buscador</strong>, que mira nombre, código, categoría y número de
-        serie. Con el inventario abierto, <strong>⌘K</strong> (o Ctrl K) salta a
-        él;</li>
+      <li>el <strong>buscador</strong>, que mira nombre, código, categoría, número
+        de serie, marca, departamento y ubicación. No le importan los acentos ni
+        el orden de las palabras («vias dolly» encuentra «Dolly de vías»), y
+        busca en todo el inventario aunque haya una categoría elegida. Con el
+        inventario abierto, <strong>⌘K</strong> (o Ctrl K) salta a él;</li>
       <li><strong>Todas las categorías</strong> — un desplegable con buscador para
         saltar a cualquier rama del árbol;</li>
-      <li>el <strong>rodaje</strong> — solo el material que lleva un proyecto;</li>
-      <li>el <strong>estado</strong>: En casa, En uso, En taller o Baja;</li>
-      <li><strong>Últimos añadidos</strong> — ordena por fecha de alta, lo nuevo
-        arriba, y enseña la fecha en cada fila;</li>
-      <li><strong>Kits</strong> — solo lo que lleva cosas dentro;</li>
-      <li><strong>Lista</strong> o <strong>Cuadrícula</strong>, y <strong>+ Añadir
-        ítem</strong>.</li>
+      <li><strong>Filtros</strong>, en su ventanita: el <strong>Rodaje</strong>
+        (solo el material que lleva un proyecto), el <strong>Estado</strong> (En
+        casa, En uso, En taller o Baja), <strong>Solo los kits</strong> y
+        <strong>Lo último añadido, arriba</strong>, que ordena por fecha de alta y
+        enseña la fecha en cada fila. Lo puesto sale como etiqueta con su
+        <strong>×</strong>;</li>
+      <li><strong>Lista</strong> o <strong>Cuadrícula</strong>;</li>
+      <li><strong>Más</strong> (los tres puntos): <strong>Ver estadísticas del
+        almacén</strong>, <strong>Categorías</strong>, <strong>Importar
+        Excel</strong>, <strong>Actualizar desde el Excel maestro</strong>,
+        <strong>Exportar a Word</strong> y <strong>Exportar a Excel</strong>, cada
+        uno con su permiso;</li>
+      <li><strong>+ Añadir ítem</strong>.</li>
     </ul>
     <p>
-      Arriba a la derecha están además <strong>Categorías</strong>,
-      <strong>Importar Excel</strong> y <strong>Exportar Excel</strong>, cada uno
-      con su permiso.
+      <strong>Ver estadísticas del almacén</strong> despliega tres paneles encima
+      de la lista: cómo está el almacén ahora, lo que más sale a rodaje y lo
+      último que ha entrado. Se queda como lo dejes. Las estadísticas de verdad
+      —por periodo, cliente o departamento— están en
+      <a href="cuentas.html#estadisticas">Estadísticas › Material</a>.
     </p>
     <p>Cada fila trae lo que se pregunta de un artículo:</p>
     <div class="tabla-caja">
       <table>
         <thead><tr><th>Columna</th><th>Qué es</th></tr></thead>
         <tbody>
-          <tr><td>Foto</td><td>La portada del artículo o, si no tiene, un dibujo de su departamento.</td></tr>
+          <tr><td>Foto</td><td>La portada del artículo. Si ninguno de los que se ven tiene foto, la columna no sale.</td></tr>
           <tr><td>Código</td><td>El identificador interno. Es lo que se busca cuando alguien llama desde el almacén.</td></tr>
           <tr><td>Nombre</td><td>Cómo se llama de verdad, tal cual está en el listado.</td></tr>
           <tr><td>Categoría</td><td>La rama del árbol a la que pertenece.</td></tr>
@@ -115,32 +135,119 @@
     </div>
     <p>
       Las cabeceras ordenan: un clic de menor a mayor, otro al revés y el tercero
-      quita el orden. La lista no tiene páginas: al llegar al final, carga la
-      siguiente tanda sola. Las veces y los días que ha salido cada artículo ya no
-      van en la tabla, sino en su ficha.
+      quita el orden. La lista no tiene páginas: enseña las primeras filas y, al
+      bajar, añade las siguientes solas. Las veces y los días que ha salido cada
+      artículo no van en la tabla, sino en su ficha.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">El buscador ya no da tirones</span>
+      <p>
+        Lo que escribes sale al momento, y la lista se repinta cuando paras de
+        teclear un instante. Con mil artículos se busca igual de suelto que con
+        cien.
+      </p>
+    </div>
+
+    <h2 id="valor">El valor del material</h2>
+    <p>
+      Encima de los departamentos, en grande, el <strong>Valor de compra del
+      material</strong>: el precio de compra de cada artículo por sus unidades,
+      sin contar lo que está de baja. Si eliges un departamento en las pestañas,
+      la cifra es la de ese departamento («Valor de compra · Luces»).
+    </p>
+    <p>
+      Debajo dice cuántos artículos tienen precio y cuántos no cuentan porque no
+      lo tienen todavía. A la derecha, <strong>Valor actual y rentabilidad
+      →</strong> lleva a <a href="cuentas.html#rentabilidad">Cuentas ›
+      Rentabilidad</a>, donde se ve lo que vale hoy y si cada cosa se ha pagado
+      sola.
+    </p>
+    <div class="ojo">
+      <span class="ojo-tit">Solo lo ve quien puede cambiar los precios</span>
+      <p>
+        La cifra sale a quien tiene edición en Material, igual que exportar con
+        precios de compra. Para que sea fiel, a cada artículo le tiene que constar
+        lo que costó: se pone en el bloque <strong>Compra</strong> de su
+        <a href="#ficha">ficha</a>, en el <a href="cuentas.html#recuento">Recuento</a>
+        o de golpe con <strong>Actualizar desde el Excel maestro</strong>.
+      </p>
+    </div>
+    <p>
+      <strong>Actualizar desde el Excel maestro</strong> (en Más, con edición en
+      Material) lee el Excel general del inventario de la casa, con una hoja por
+      departamento, y cruza cada fila con el material de Bulx: primero por número
+      de serie y luego por parecido del nombre. Antes de tocar nada enseña tres
+      pestañas —lo que casa seguro, lo dudoso (con un desplegable para elegir otra
+      pareja o ninguna) y lo que no tiene pareja—, y al aplicar copia a cada
+      artículo su precio de compra y su cantidad.
     </p>
 
     <h2 id="ficha">La ficha de un artículo</h2>
     <p>
-      <strong>Doble clic</strong> en la fila, o <strong>Abrir la ficha</strong> en el
-      menú. En el móvil basta con tocarla. Se abre en su propia pestaña, así que se
-      puede tener abierta mientras se mira otra cosa.
+      <strong>Un clic</strong> en la fila, o <strong>Abrir la ficha</strong> en el
+      menú. En el móvil basta con tocarla una vez. Se abre en su propia pestaña,
+      así que se puede tener abierta mientras se mira otra cosa. Es <strong>una
+      sola pantalla</strong>: todo cabe sin bajar, y cada panel se desplaza por
+      dentro si hace falta.
+    </p>
+    <p>
+      Arriba, <strong>← Volver</strong>, el nombre, la ruta de la categoría, el
+      código, el estado y los botones para editar. En la franja del medio, tres
+      paneles:
     </p>
     <ul>
-      <li>Arriba, cuatro cifras: <strong>Días en rodaje</strong>, <strong>Veces
-        alquilado</strong>, <strong>Precio / día</strong> y <strong>Facturado
-        estimado</strong>.</li>
-      <li><strong>Ficha</strong>: código, cantidad, número de serie, ubicación,
-        departamento, fecha de alta y, si los tiene, marca, modelo y garantía. Con
-        <strong>Editar</strong> se cambian ahí mismo, sin abrir ninguna ventana.</li>
-      <li><strong>En qué rodajes ha estado</strong>, con el presupuesto y los días
-        de cada salida.</li>
-      <li><strong>Medidas y peso</strong> y <strong>Dentro del kit</strong> (ver más
-        abajo).</li>
-      <li><strong>Fotos</strong>: se añaden o se sueltan encima; la estrella la pone
-        de portada y la cruz la quita.</li>
-      <li><strong>Factura</strong>: el PDF o la foto de la factura de compra, para
-        que la garantía no dependa de buscar un correo.</li>
+      <li>la <strong>foto</strong> de portada;</li>
+      <li><strong>Ficha</strong>: cuatro cifras —<strong>Días en rodaje</strong>,
+        <strong>Salidas</strong>, <strong>Precio / día</strong> y
+        <strong>Facturado</strong>— con la cuenta debajo («Facturado = 140 € / día
+        × 12 días · 4 salidas a rodaje»), y los datos: código, cantidad, número de
+        serie, ubicación, departamento, marca, modelo, fecha de alta y notas. Quien
+        edita pulsa el precio por día para cambiarlo ahí mismo;</li>
+      <li><strong>Compra</strong>: lo que costó (por unidad, y el total si hay
+        varias), cuándo se compró, hasta cuándo tiene garantía y el proveedor. Si
+        no hay precio pero la factura subida trae un importe, lo ofrece con
+        <strong>Usarlo</strong>.</li>
+    </ul>
+    <p>En la franja de abajo, cuatro paneles más:</p>
+    <ul>
+      <li><strong>Rodajes</strong>: los presupuestos aceptados donde está, con sus
+        días (se pulsan y abren el presupuesto); debajo, <strong>Sin
+        aceptar</strong>, los que aún no cuentan; y <strong>Con la
+        etiqueta</strong>, sus salidas y vueltas escaneadas;</li>
+      <li><strong>Medidas y peso</strong> (ver <a href="#medidas">más
+        abajo</a>);</li>
+      <li><strong>Lleva dentro</strong> (ver <a href="#kits">más abajo</a>);</li>
+      <li><strong>Fotos y factura</strong>: las fotos se añaden o se sueltan encima;
+        la estrella la pone de portada y la cruz la quita. La factura es el PDF o la
+        foto de la factura de compra, para que la garantía no dependa de buscar un
+        correo.</li>
+    </ul>
+    <div class="nota">
+      <span class="nota-tit">Compra o renting</span>
+      <p>
+        El panel Compra tiene un selector <strong>Compra | Renting</strong>.
+        Cualquier artículo puede ser de renting: entonces se apuntan la cuota al
+        mes, desde, hasta y la compañía, y el panel dice cuánto se ha pagado y
+        cuántas cuotas quedan. En <a href="cuentas.html#rentabilidad">Rentabilidad</a>
+        las cuotas hacen de gasto en vez del precio de compra.
+      </p>
+    </div>
+    <p>
+      Con <strong>Editar</strong> los datos se cambian ahí mismo, sin abrir
+      ninguna ventana, y <strong>Guardar</strong> o <strong>Cancelar</strong>
+      terminan. Algunas fichas son especiales:
+    </p>
+    <ul>
+      <li>la de un <strong>vehículo</strong> es la misma que su ficha de Flota:
+        lleva el botón <strong>Ficha del vehículo</strong>, y lo que comparten lo
+        manda Flota. Ver <a href="flota.html#ficha-inventario">Un vehículo, una
+        ficha</a>;</li>
+      <li>un <strong>equipo de IT</strong> abre su ficha de
+        <a href="tecnologia.html#it-stock">IT Stock</a>, que es la que tiene lo
+        suyo;</li>
+      <li>el material creado solo para un rodaje lleva la marca
+        <strong>Temporal · conservar</strong>; al pulsarla se queda en el
+        inventario para siempre.</li>
     </ul>
     <p>
       <strong>+ Añadir ítem</strong> da de alta uno nuevo. Lo único imprescindible es
@@ -149,11 +256,11 @@
       como se trabaja de verdad cuando llega material nuevo a las cuatro de la tarde.
     </p>
 
-    <h2 id="kits">Material que lleva material dentro</h2>
+    <h2 id="kits">Material con material dentro</h2>
     <p>
       Un foco grande no es un aparato: es una cabeza, un balasto, un cable de cabeza y
-      un flight. En la ficha de cualquier artículo está el bloque
-      <strong>Dentro del kit</strong> para decir qué lleva.
+      un flight. En la ficha de cualquier artículo está el panel
+      <strong>Lleva dentro</strong> para decir qué lleva.
     </p>
     <ol class="pasos">
       <li><strong>+ Añadir una pieza</strong> abre «¿Qué lleva dentro?»: una lista con
@@ -204,9 +311,9 @@
 
     <h2 id="categorias">Las categorías</h2>
     <p>
-      Botón <strong>Categorías</strong>, para quien tiene nivel total en Material. Es
-      un <strong>árbol</strong>, no una lista: Cámara → Ópticas → Zooms. Se crea una
-      rama con <strong>+ Categoría raíz</strong>, y en cada fila hay
+      <strong>Más › Categorías</strong>, para quien tiene nivel total en Material.
+      Es un <strong>árbol</strong>, no una lista: Cámara › Ópticas › Zooms. Se crea
+      una rama con <strong>+ Categoría raíz</strong>, y en cada fila hay
       <strong>+</strong> para colgarle una hija, <strong>Renombrar</strong> y
       <strong>Borrar</strong>. El número de cada rama cuenta el material que hay
       dentro, subcategorías incluidas.
@@ -240,16 +347,18 @@
     <div class="truco">
       <span class="truco-tit">Para ordenar un lote nuevo</span>
       <p>
-        Pulsa <strong>Últimos añadidos</strong>, o busca el nombre del proveedor o del
-        modelo, selecciona lo que salga y cámbiale la categoría de una vez. Es mucho
-        más rápido que abrir cuarenta fichas.
+        En <strong>Filtros</strong>, marca <strong>Lo último añadido,
+        arriba</strong>, o busca el nombre del proveedor o del modelo, selecciona lo
+        que salga y cámbiale la categoría de una vez. Es mucho más rápido que abrir
+        cuarenta fichas.
       </p>
     </div>
 
     <h2 id="importar">Importar desde Excel</h2>
     <p>
-      <strong>Importar Excel</strong> necesita nivel de edición en Material y la
-      capacidad <em>Importar Excel</em>, y las dos se comprueban en el servidor.
+      <strong>Más › Importar Excel</strong> necesita nivel de edición en Material
+      y la capacidad <em>Importar Excel</em>, y las dos se comprueban en el
+      servidor.
     </p>
     <ol class="pasos">
       <li>Abre <strong>Importar Excel</strong>. Si no sabes qué columnas hacen falta,
@@ -258,7 +367,8 @@
         con una segunda hoja que explica cada una. Solo el nombre es
         obligatorio.</li>
       <li>Rellénala sin cambiar las cabeceras. Se lee la <strong>primera
-        hoja</strong> del archivo (.xlsx, .xls o .csv).</li>
+        hoja</strong> del archivo (.xlsx, .xls o .csv). Las cabeceras se entienden
+        en castellano, en inglés y en alemán.</li>
       <li>Elige el archivo o <strong>suéltalo encima</strong> de la ventana.</li>
       <li>Se enseña <strong>qué va a pasar antes de tocar nada</strong>: cuántos
         artículos entran, cuántos se omiten y por qué (sin nombre, o ya existe uno
@@ -284,28 +394,62 @@
         las <strong>notas</strong> entran tal cual, sin recortes.
       </p>
     </div>
+
+    <h2 id="exportar">Exportar a Excel o Word</h2>
     <p>
-      <strong>Exportar Excel</strong> saca el inventario entero —no solo lo que estés
-      viendo— con código, nombre, categoría, cantidad, precio por día, estado,
-      número de serie, ubicación y notas. Necesita la capacidad <em>exportar</em>.
+      En <strong>Más</strong> hay dos salidas, las dos con la capacidad
+      <em>exportar</em>. Antes de sacar el fichero, Bulx pregunta qué
+      departamentos o categorías van —todo, si no tocas nada—.
+    </p>
+    <ul>
+      <li><strong>Exportar a Excel</strong>: un libro con diseño y tres hojas.
+        <strong>Resumen</strong>, con las cifras y el reparto por departamento y
+        por estado; <strong>Inventario</strong>, el listado como el árbol, por
+        departamentos y grupos, preparado para imprimir en apaisado; y
+        <strong>Datos</strong>, la tabla plana con filtros y la cabecera fija, para
+        trabajar con ella.</li>
+      <li><strong>Exportar a Word</strong>: el listado con la plantilla de la casa,
+        para mandar o imprimir. Lleva portada con el logo de la empresa y las
+        cifras, una hoja de un vistazo con lo que pesa cada departamento y, en cada
+        grupo, las fotos de los artículos en pequeño. Se puede marcar que lleve el
+        logo de Bulx, pequeño, en el pie.</li>
+    </ul>
+    <p>
+      Quien tiene edición en Material ve además la casilla <strong>Con los precios
+      de compra</strong>: el Excel añade lo que costó cada cosa y cuándo, y el
+      valor de compra en el resumen; el Word, una columna con el precio y la fecha
+      y el total por grupo. Bulx recuerda lo último que elegiste.
     </p>
 
-    <h2 id="alquilado">Días alquilados</h2>
+    <h2 id="alquilado">Días en rodaje y facturado</h2>
     <p>
-      Las cifras <strong>Días en rodaje</strong> y <strong>Veces alquilado</strong> de
-      la ficha no se rellenan a mano: suben cuando se
-      <a href="presupuestos.html#contabilizar">contabiliza</a> un presupuesto
-      aceptado que incluya ese artículo. Los días cuentan unidades por días: tres
-      cables cinco días son quince. Lo anulado no cuenta.
+      Las cifras <strong>Días en rodaje</strong>, <strong>Salidas</strong> y
+      <strong>Facturado</strong> de la ficha no se rellenan a mano. Salen de los
+      <strong>presupuestos aceptados</strong> en los que está el artículo y de sus
+      salidas con la etiqueta. Los días cuentan unidades por días: tres cables
+      cinco días son quince.
     </p>
     <p>
-      Por eso contabilizar importa: es lo que convierte los documentos en información
-      sobre qué material trabaja y cuál está cogiendo polvo.
+      Un presupuesto cuenta <strong>en cuanto se acepta</strong>, sin ningún paso
+      más, y deja de contar si se le quita la aceptación o se elimina. Los
+      borradores y los que están en el aire se ven en la ficha, en <strong>Sin
+      aceptar</strong>, pero no suman. Por eso aceptar a tiempo importa: es lo que
+      convierte los documentos en información sobre qué material trabaja y cuál
+      está cogiendo polvo.
     </p>
+    <div class="nota">
+      <span class="nota-tit">En Estadísticas manda el cierre</span>
+      <p>
+        <a href="cuentas.html#estadisticas">Estadísticas</a> cuenta cada artículo
+        una vez por rodaje: si el rodaje tiene <a href="cuentas.html#cierres">cierre</a>,
+        manda lo que dice el cierre; si no, el presupuesto aceptado, y si tampoco,
+        el material del proyecto. Lo que un cierre no lleva, no salió.
+      </p>
+    </div>
 
     <h2 id="medidas">Medidas y peso</h2>
     <p>
-      <strong>Material → Medidas y peso.</strong> Lo que mide y lo que pesa cada cosa,
+      <strong>Material › Medidas y peso.</strong> Lo que mide y lo que pesa cada cosa,
       para poder decírselo a un cliente o llenar un camión. No es una lista de fichas
       sino una <strong>rejilla</strong>: aquí se viene a pasar una tarde con una
       cinta métrica y una báscula.
@@ -381,37 +525,130 @@
 
     <h2 id="mantenimiento">Mantenimiento y avisos</h2>
     <p>
-      <strong>Material → Mantenimiento</strong> es la pantalla de las órdenes de
-      taller de todo: vehículos, material e IT. Se explica entera en
-      <a href="flota.html#taller">Flota → Mantenimiento</a>. Desde el inventario hay
-      un atajo: <strong>Marcar en mantenimiento</strong> en el menú de una fila lo
-      deja como «En taller» sin abrir una orden, y <strong>Marcar disponible</strong>
-      lo devuelve.
+      <strong>Mantenimiento</strong>, arriba del todo en la barra lateral, es la
+      pantalla de las órdenes de taller de todo: material, vehículos e IT. Se
+      explica entera en <a href="flota.html#taller">Flota › Mantenimiento</a>.
+      Desde el inventario hay un atajo: <strong>Marcar en mantenimiento</strong>
+      en el menú de una fila lo deja como «En taller» sin abrir una orden, y
+      <strong>Marcar disponible</strong> lo devuelve.
     </p>
+    <div class="ojo">
+      <span class="ojo-tit">Lo que está averiado no sale sin querer</span>
+      <p>
+        Un artículo en mantenimiento, o con una orden de prioridad
+        <strong>Crítica</strong> sin cerrar, no sale por la etiqueta ni por la app:
+        Bulx dice por qué. Quien lo está moviendo puede sacarlo igualmente con un
+        segundo toque. Una avería crítica lo pasa a mantenimiento, y aunque vuelva
+        de un rodaje <strong>sigue en mantenimiento hasta que se cierra la
+        orden</strong>.
+      </p>
+    </div>
     <p>
       La <strong>campana</strong> de avisos dice cuántas cosas hay en mantenimiento y
-      lleva a esta pantalla. Si quieres un correo cada vez que alguien coge o
-      devuelve material con pegatina, se configura en
-      <a href="sistema.html#avisos-qr">Ajustes → Avisos por correo</a>.
+      lleva a esa pantalla. Si quieres un correo cada vez que alguien coge o
+      devuelve material con etiqueta, se configura en
+      <a href="sistema.html#avisos-qr">Ajustes › Avisos</a>.
     </p>
 
-    <h2 id="fichas-qr">Fichas QR</h2>
+    <h2 id="escanear">Escanear: salidas y vueltas</h2>
     <p>
-      <strong>Material → Fichas QR.</strong> Etiquetas imprimibles para pegar en la
-      caja, en el flight o en el propio aparato. Ocho plantillas:
+      <strong>Códigos QR › Escanear</strong> es la estación del almacén: salidas y
+      vueltas del material con una pistola lectora, con la cámara o con el móvil.
+      La idea es elegir el rodaje una vez y escanear seguido, caja tras caja.
     </p>
+    <ol class="pasos">
+      <li>Arriba, tres preguntas que se contestan <strong>una vez</strong> y se
+        recuerdan: <strong>¿Qué haces?</strong>, <strong>¿A qué rodaje?</strong>
+        (los que ruedan hoy van marcados; también vale <strong>Para la
+        casa</strong>) y <strong>¿Quién se lo lleva?</strong> (tú, si no eliges a
+        nadie).</li>
+      <li>Escanea. El campo grande siempre tiene el foco: la pistola lee la
+        etiqueta y ya está. También se puede teclear el código corto de la
+        etiqueta, el código del artículo o una matrícula.</li>
+      <li>Cada lectura sale en grande con lo que ha pasado —«Salida a Serie Faro»,
+        «Vuelta al almacén», «Ya estaba»— y entra en <strong>Esta sesión</strong>,
+        lo último arriba. Cada línea se puede <strong>Deshacer</strong> durante
+        quince minutos.</li>
+      <li>Al acabar, <strong>Terminar sesión</strong>.</li>
+    </ol>
     <div class="tabla-caja">
       <table>
-        <thead><tr><th>Plantilla</th><th>Para</th><th>El QR lleva a</th></tr></thead>
+        <thead><tr><th>¿Qué haces?</th><th>Qué pasa al escanear</th></tr></thead>
         <tbody>
-          <tr><td>Etiqueta de inventario</td><td>La caja o el flight: código, nombre, categoría, unidades, número de serie y ubicación.</td><td>El artículo en Bulx.</td></tr>
-          <tr><td>Ficha de vehículo</td><td>La guantera o la carpeta de flota: matrícula, ITV, seguro, tarjeta y kilómetros.</td><td>El vehículo en Bulx.</td></tr>
-          <tr><td>Etiqueta de dispositivo IT</td><td>Portátiles, móviles, monitores.</td><td><a href="tecnologia.html#qr-publico">Una página pública</a> que se abre sin entrar.</td></tr>
-          <tr><td>Pack de material</td><td>El flight o la caja del kit: una categoría entera con su contenido.</td><td>El inventario filtrado por esa categoría.</td></tr>
-          <tr><td>Ficha de proyecto</td><td>La carpeta de producción.</td><td>El proyecto en Bulx.</td></tr>
-          <tr><td>Etiqueta de línea telefónica</td><td>El terminal.</td><td>Nada: marca el número al escanearlo.</td></tr>
-          <tr><td>Etiqueta de MiFi</td><td>El router: código, compañía, SIM, PIN y quién lo tiene.</td><td><a href="tecnologia.html#mifi">La página de «Me lo llevo / Lo devuelvo»</a>, sin entrar.</td></tr>
-          <tr><td>Wi-Fi del MiFi</td><td>El router: nombre de la red y contraseña.</td><td>Nada: el móvil se conecta a la Wi-Fi al escanearlo.</td></tr>
+          <tr><td><strong>Automático</strong></td><td>Si está en el almacén, sale al rodaje elegido; si está fuera, vuelve.</td></tr>
+          <tr><td><strong>Salida</strong></td><td>Todo sale al rodaje elegido.</td></tr>
+          <tr><td><strong>Vuelta</strong></td><td>Todo vuelve al almacén. No hace falta elegir rodaje: cada cosa vuelve de donde estaba.</td></tr>
+          <tr><td><strong>Ficha</strong></td><td>No mueve nada: abre la ficha en una ventana para verla o cambiar cosas (ubicación, unidades, estado, número de serie, notas…), con sus últimas lecturas, y desde ahí sacarlo, devolverlo o ir a la ficha completa.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>Si algo <strong>está en otro rodaje</strong>, pregunta antes:
+        <strong>Pasarlo a</strong> este o <strong>Dejarlo</strong>.</li>
+      <li>Un <strong>pack</strong> se saca o se devuelve entero: <strong>Sacar
+        las N</strong> o <strong>Devolver las N</strong>.</li>
+      <li>A la derecha, la <strong>lista del rodaje</strong>: el material del
+        proyecto cotejado con el almacén, para ver qué falta por salir.</li>
+      <li>La <strong>Cámara</strong> del ordenador lee varias etiquetas en el mismo
+        encuadre. Y hay <strong>Pantalla completa</strong> para dejar la estación
+        puesta en un ordenador de la nave.</li>
+      <li><strong>Sin conexión</strong>, las lecturas se quedan en cola y se mandan
+        solas al volver.</li>
+      <li>Suena y vibra distinto si ha ido bien, si ya estaba o si algo va mal: en
+        la nave no se mira la pantalla a cada caja.</li>
+    </ul>
+    <div class="truco">
+      <span class="truco-tit">El móvil como pistola</span>
+      <p>
+        Sin pistola, el botón <strong>Móvil</strong> enseña un QR en la pantalla
+        del ordenador. Se lee con la cámara del móvil, se toca el enlace y se abre
+        una página con la cámara, <strong>sin contraseña</strong>. Cada etiqueta
+        que lea el móvil llega a la estación, con el rodaje y la persona elegidos
+        allí, y el móvil ve qué ha pasado. El enlace vale ocho horas y solo sirve
+        para mandar lecturas a esa pantalla; <strong>Desconectar el móvil</strong>
+        lo corta antes. También funciona en el Safari del iPhone.
+      </p>
+    </div>
+    <p>
+      Debajo, la estación cuenta las lecturas de la semana, lo que lleva noventa
+      días sin verse, lo que está fuera por rodaje y cuántas cosas aún no tienen
+      etiqueta impresa, con <strong>Imprimir etiquetas nuevas</strong>. Cada
+      escaneo queda apuntado en la cosa: qué, quién, cuándo y a qué rodaje.
+    </p>
+
+    <h2 id="fichas-qr">Las etiquetas QR</h2>
+    <p>
+      <strong>Códigos QR › Etiquetas.</strong> Las etiquetas con QR para pegar en la
+      caja, en el flight, en el propio aparato o en la carpeta: en hoja A4 o en la
+      impresora de etiquetas. Todas tienen el mismo diseño: una banda oscura con
+      la casa y el tipo, la referencia, el nombre grande, el QR y, debajo, un
+      <strong>código corto de seis caracteres</strong> (por ejemplo K7M2XQ), que
+      se puede teclear en Escanear o leer por teléfono.
+    </p>
+    <div class="ojo">
+      <span class="ojo-tit">Qué pasa al leer una etiqueta</span>
+      <p>
+        Quien la lee <strong>con Bulx abierto</strong> llega a
+        <a href="#escanear">Escanear</a> con esa cosa ya leída. Quien la lee
+        <strong>sin cuenta</strong> ve una página con lo que es y cómo contactar
+        con la casa, o la página pública que tenga: la pegatina de un vehículo, la
+        de un MiFi o la de un equipo de IT. Las pegatinas viejas siguen valiendo:
+        no hay que reimprimir nada.
+      </p>
+    </div>
+    <p>Ocho plantillas:</p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Plantilla</th><th>Para</th><th>Sin cuenta, el QR lleva a</th></tr></thead>
+        <tbody>
+          <tr><td>Etiqueta de inventario</td><td>La caja o el flight: código, nombre, categoría, unidades, número de serie y ubicación.</td><td>Una página con lo que es.</td></tr>
+          <tr><td>Ficha de vehículo</td><td>La guantera o la carpeta de flota: matrícula, ITV, seguro, tarjeta y kilómetros.</td><td><a href="flota.html#pegatina">La pegatina del vehículo</a>.</td></tr>
+          <tr><td>Etiqueta de dispositivo IT</td><td>Portátiles, móviles, monitores.</td><td><a href="tecnologia.html#qr-publico">Su página pública</a>.</td></tr>
+          <tr><td>Pack de material</td><td>El flight o la caja del kit: una categoría entera con su contenido.</td><td>Una página con lo que es.</td></tr>
+          <tr><td>Ficha de proyecto</td><td>La carpeta de producción.</td><td>Una página con lo que es.</td></tr>
+          <tr><td>Etiqueta de línea telefónica</td><td>El terminal.</td><td>Una página con lo que es.</td></tr>
+          <tr><td>Etiqueta de MiFi</td><td>El router: código, compañía, SIM, PIN y quién lo tiene.</td><td><a href="tecnologia.html#mifi">La página de «Me lo llevo / Lo devuelvo»</a>.</td></tr>
+          <tr><td>Wi-Fi del MiFi</td><td>El router: nombre de la red y contraseña.</td><td>Nada: el móvil se conecta a la Wi-Fi al leerla. No lleva código corto.</td></tr>
         </tbody>
       </table>
     </div>
@@ -419,11 +656,10 @@
       <span class="ojo-tit">Un QR para el pack entero</span>
       <p>
         La plantilla <strong>Pack de material</strong> imprime una ficha por
-        <em>categoría</em>, con la lista de lo que tiene que haber dentro y un QR. Al
-        escanearlo se abre el inventario ya filtrado por esa categoría, así que se ve
-        de un vistazo qué debería llevar el flight y qué falta. En la etiqueta pequeña
-        caben tres líneas de contenido y el resto se resume en «y N más»; la grande lo
-        lista todo.
+        <em>categoría</em>, con la lista de lo que tiene que haber dentro y un QR.
+        En Escanear, leer el pack saca o devuelve todo lo que lleva de una vez. En
+        la etiqueta pequeña caben tres líneas de contenido y el resto se resume en
+        «y N más»; la grande lo lista todo.
       </p>
       <p>
         No sustituye a la <strong>Etiqueta de inventario</strong> de cada artículo: la
@@ -443,26 +679,42 @@
         hay un árbol de categorías a la izquierda; el buscador mira código, nombre y
         —en dispositivos— la <strong>persona</strong>: escribe un nombre y salen sus
         equipos. <strong>Añadir</strong> los pasa a la lista de la derecha, «Se van a
-        imprimir N», que se vacía con <strong>Vaciar</strong>.</li>
-      <li>Elige el <strong>formato de la hoja</strong> (paso 3): etiqueta pequeña
-        (60×41,5 mm, 3 por fila y 18 por hoja A4), ficha media (92×52 mm, 2 por fila) o
-        ficha grande (una por fila); el tamaño del QR; si quieres las líneas de corte y
-        el nombre de la empresa con el logo. Todo se imprime en blanco y negro.</li>
-      <li><strong>Imprimir / Guardar PDF</strong>. Necesita la capacidad
-        <em>exportar</em>. <strong>Limpiar selección</strong> empieza de cero.</li>
+        imprimir N», que se vacía con <strong>Vaciar</strong>. <strong>Añadir las
+        sin etiqueta</strong> mete de una vez todo lo de esa plantilla que aún no
+        tiene etiqueta impresa.</li>
+      <li><strong>Dónde se imprime</strong> (paso 3): <strong>Hoja A4</strong> o
+        <strong>Impresora de etiquetas</strong> (ver abajo). Aquí también van las
+        <strong>Copias de cada una</strong>, <strong>Una por unidad</strong> (una
+        caja con 4 unidades, 4 etiquetas) y el <strong>Nombre de la empresa en la
+        banda</strong>.</li>
+      <li><strong>Imprimir / Guardar PDF</strong>, o <strong>Enviar a la
+        Zebra</strong>. Necesita la capacidad <em>exportar</em>.
+        <strong>Limpiar selección</strong> empieza de cero.</li>
     </ol>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Dónde</th><th>Formatos</th><th>Opciones</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Hoja A4</strong></td><td>Hojas de etiquetas Avery de papelería (3×7, 2×7, 2×4 y 2×2) o papel normal para recortar: 3 por fila, 2 por fila o 1 por fila, la ficha grande.</td><td><strong>Empezar en la etiqueta nº</strong>, para aprovechar una hoja empezada, y <strong>Marcar líneas de corte</strong>.</td></tr>
+          <tr><td><strong>Impresora de etiquetas</strong></td><td>Zebra en rollo, Brother o Dymo, con los tamaños de rollo normales o <strong>A medida…</strong></td><td><strong>Resolución</strong> (203 o 300 ppp). Se manda directo con <strong>Enviar a la Zebra</strong>, se baja el fichero con <strong>Descargar ZPL</strong> o se imprime <strong>Por el controlador</strong>.</td></tr>
+        </tbody>
+      </table>
+    </div>
     <div class="nota">
-      <span class="nota-tit">Todas salen del mismo tamaño</span>
+      <span class="nota-tit">Para mandar directo a la Zebra</span>
       <p>
-        En papel las etiquetas tienen altura fija para poder recortarlas rectas, y el
-        texto se ajusta solo: si un nombre es largo baja de cuerpo y usa más líneas,
-        en vez de cortarse con puntos suspensivos. Un número de serie a medias no
-        sirve para nada.
+        Hace falta <strong>Zebra Browser Print</strong>, un programa gratuito de
+        Zebra, instalado en el ordenador al que está conectada la impresora. Bulx
+        dice si lo encuentra y, si no, cómo instalarlo. La Zebra dibuja la etiqueta
+        con su propia letra y su propio QR, con el mismo reparto que en papel.
       </p>
     </div>
     <p>
-      La vista previa es <strong>lo que va a salir por la impresora</strong>, con la
-      misma hoja de estilos. Si algo se ve raro ahí, se verá raro en papel.
+      La vista previa es <strong>lo que va a salir por la impresora</strong>, a
+      tamaño real. Si algo se ve raro ahí, se verá raro en papel. Un nombre largo
+      baja de cuerpo y usa más líneas, en vez de cortarse con puntos suspensivos:
+      un número de serie a medias no sirve para nada. Bulx apunta qué se ha
+      impreso, y así sabe qué falta por etiquetar.
     </p>
 
     <h2 id="app">Desde el iPhone y el iPad</h2>
@@ -500,22 +752,29 @@
     </p>
     <p>
       <strong>Medidas</strong> funciona como una cola: eliges el rodaje, mides, y
-      <strong>Guardar y seguir</strong> trae el siguiente sin cerrar la hoja. Y al
-      <strong>escanear</strong> la pegatina de una caja con la app, sale todo lo que
-      lleva dentro, sus medidas y sus partes, y se puede abrir la ficha entera.
+      <strong>Guardar y seguir</strong> trae el siguiente sin cerrar la hoja.
+    </p>
+    <p>
+      <strong>Escanear</strong> es la misma <a href="#escanear">estación</a> que
+      en la web, en el móvil: el rodaje y la persona se eligen una vez y se lee
+      seguido, con los modos Automático, Salida, Vuelta y Ficha, «está en otro
+      rodaje, ¿lo paso?», el pack entero, deshacer y la lista del rodaje cotejada
+      con el almacén. Las etiquetas viejas y las nuevas valen igual. Al escanear
+      la etiqueta de una caja sale todo lo que lleva dentro, sus medidas y sus
+      partes, y se puede abrir la ficha entera.
     </p>
     <div class="nota">
       <span class="nota-tit">Lo que sigue en la web</span>
       <p>
         Cambiar la categoría del árbol, añadir o quitar piezas de un kit, formar cajas y
-        grupos, importar y exportar Excel e imprimir las fichas QR se hacen desde la
-        web.
+        grupos, importar y exportar Excel, actualizar desde el Excel maestro e
+        imprimir las etiquetas se hacen desde la web.
       </p>
     </div>
 
     <a class="siguiente" href="tecnologia.html">
       <span class="siguiente-et">Siguiente</span>
-      <span class="siguiente-nom">06 · Tecnología</span>
+      <span class="siguiente-nom">07 · Tecnología</span>
     </a>
 
     <div class="pie">

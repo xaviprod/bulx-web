@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Cómo entrar en Bulx, cómo moverse por la aplicación, las pestañas, el buscador y por qué cada persona ve cosas distintas.">
+<meta name="description" content="Cómo entrar en Bulx y el código de 6 cifras, el Dashboard, cómo moverse por la aplicación, el buscador, los avisos, el chat, la app de iPhone y por qué cada persona ve cosas distintas.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
 <title>Empezar · Manuales de Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/empezar.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bulx.es/manuales/empezar.html">
 <meta property="og:title" content="Empezar · Manuales de Bulx">
-<meta property="og:description" content="Cómo entrar en Bulx, cómo moverse por la aplicación, las pestañas, el buscador y por qué cada persona ve cosas distintas.">
+<meta property="og:description" content="Cómo entrar en Bulx y el código de 6 cifras, el Dashboard, cómo moverse por la aplicación, el buscador, los avisos, el chat, la app de iPhone y por qué cada persona ve cosas distintas.">
 <meta property="og:image" content="https://bulx.es/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,12 +33,17 @@
     <p class="indice-tit">01 · Empezar</p>
     <ol>
       <li><a href="#entrar">Entrar</a></li>
+      <li><a href="#codigo">El código de 6 cifras</a></li>
       <li><a href="#apple-google">Con Google o Apple</a></li>
       <li><a href="#olvido">Contraseña olvidada</a></li>
+      <li><a href="#arrancando">«Bulx está arrancando»</a></li>
+      <li><a href="#inicio">El Dashboard</a></li>
       <li><a href="#moverse">La barra lateral</a></li>
       <li><a href="#pestanas">Las pestañas</a></li>
+      <li><a href="#menu-seccion">El menú de cada sección</a></li>
       <li><a href="#crear">Crear y editar</a></li>
       <li><a href="#buscar">El buscador</a></li>
+      <li><a href="#avisos">Los avisos</a></li>
       <li><a href="#chat">El chat</a></li>
       <li><a href="#tema">Claro y oscuro</a></li>
       <li><a href="#movil">En el móvil</a></li>
@@ -79,16 +84,16 @@
             <a href="#apple-google">Entrar con Google o Apple</a>, aquí abajo).</li>
         </ul>
       </li>
-      <li>Siempre hay un segundo paso: el <strong>código de 6 cifras</strong> de tu
-        aplicación de autenticación, como Google Authenticator, y <strong>Comprobar y
-        entrar</strong>. Es obligatorio para todos, entres con contraseña, con Apple o
-        con Google. Si aún no la tienes, ese mismo paso enseña un QR para darla de alta.
-        Se vuelve a pedir cada 7 días.</li>
+      <li>Siempre hay un segundo paso: el <strong>código de 6 cifras</strong>, y
+        <strong>Comprobar y entrar</strong>. Lo normal es que te llegue por correo; lo
+        cuenta <a href="#codigo">el apartado siguiente</a>.</li>
     </ol>
     <p>
-      La sesión se queda abierta mientras uses Bulx. Se cierra sola tras unos días
-      sin usarlo; cuántos, lo decide la casa en
-      <a href="sistema.html#seguridad">Ajustes → Seguridad y acceso</a>.
+      La sesión de la web se queda abierta mientras la uses y se cierra sola tras unos
+      días sin usarla; cuántos, lo decide la casa en
+      <a href="sistema.html#seguridad">Ajustes › Seguridad y acceso</a> («Cerrar la
+      sesión de la web tras»). Aparte, el código se vuelve a pedir <strong>cada 7
+      días</strong>, la uses o no.
     </p>
     <div class="nota">
       <span class="nota-tit">Si no puedes entrar</span>
@@ -105,6 +110,34 @@
       </p>
     </div>
 
+    <h3 id="codigo">El código de 6 cifras</h3>
+    <p>
+      Es obligatorio para todos, entres con contraseña, con Apple o con Google. Si
+      alguien adivina tu contraseña, sin el código no entra. Cómo te llega depende de
+      tu cuenta:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Tu cuenta</th><th>De dónde sale el código</th></tr></thead>
+        <tbody>
+          <tr><td>Tiene correo (lo normal)</td><td>Te llega <strong>por correo</strong>, desde <code>noreply@bulx.es</code>. Caduca a los <strong>10 minutos</strong>. No hay que instalar nada.</td></tr>
+          <tr><td>Has elegido la app de verificación</td><td>De tu app del móvil, como Google Authenticator, sin esperar al correo. Se elige en <a href="sistema.html#tu-cuenta">Ajustes › Tu cuenta › Verificación en dos pasos</a>.</td></tr>
+          <tr><td>No tiene correo</td><td>De una app de verificación del móvil. La primera vez, ese mismo paso enseña un <strong>QR</strong> para darla de alta. En cuanto un administrador te pone un correo, pasa a llegarte por correo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul>
+      <li>El correo trae el botón <strong>Entrar en Bulx</strong>. Si lo pulsas en el
+        mismo navegador donde estabas entrando, entras sin escribir nada: la pantalla
+        de entrada se abre sola. En otro aparato te enseña el código y
+        <strong>Copiar código</strong>, para pegarlo donde estabas.</li>
+      <li>¿No llega? Mira el correo no deseado, o pulsa <strong>Mandar otro
+        código</strong>.</li>
+      <li>Uno mismo no puede quitarse el código. Si pierdes el móvil de la app de
+        verificación, un administrador te devuelve al correo
+        (<a href="personas.html#contrasena">Crew › Contraseñas y código</a>).</li>
+    </ul>
+
     <h3 id="apple-google">Entrar con Google o Apple</h3>
     <p>
       Si prefieres no escribir la contraseña cada vez, puedes entrar con tu cuenta de
@@ -112,15 +145,15 @@
     </p>
     <ol class="pasos">
       <li>Entra con tu usuario y tu contraseña.</li>
-      <li>Abre <a href="sistema.html#tu-cuenta">Ajustes → Tu cuenta</a> y, en
+      <li>Abre <a href="sistema.html#tu-cuenta">Ajustes › Tu cuenta</a> y, en
         <strong>Entrar con Google o Apple</strong>, pulsa <strong>Vincular</strong>.</li>
       <li>Elige la cuenta de Apple o de Google. Su correo no tiene por qué ser el de
         Bulx.</li>
     </ol>
     <p>
       Desde entonces, en la pantalla de entrada te basta con <strong>Continuar con
-      Apple</strong> o <strong>Continuar con Google</strong>. Tu usuario y tu contraseña
-      siguen valiendo.
+      Apple</strong> o <strong>Continuar con Google</strong>, y el código. Tu usuario y
+      tu contraseña siguen valiendo.
     </p>
 
     <h3 id="olvido">¿Has olvidado la contraseña?</h3>
@@ -138,15 +171,57 @@
       llega nada, mira el correo no deseado.
     </p>
 
+    <h3 id="arrancando">«Bulx está arrancando»</h3>
+    <p>
+      Cuando sale una versión nueva, el servidor se reinicia y tarda unos segundos en
+      volver. Mientras, abajo sale <strong>«Bulx está arrancando»</strong> y la página
+      <strong>se recarga sola</strong> en cuanto contesta. No hagas nada.
+    </p>
+    <p>
+      <strong>Reiniciar no cierra tu sesión</strong>: al volver sigues dentro, con tus
+      pestañas donde estaban. Si al abrir Bulx te encuentras esa pantalla en vez de la
+      de entrar, es lo mismo: espera. Solo tienes que volver a entrar si te sale la
+      pantalla de acceso.
+    </p>
+
+    <h2 id="inicio">El Dashboard</h2>
+    <p>
+      Es lo primero que ves al entrar: una <strong>mesa de control</strong> con lo de
+      hoy en la primera pantalla y lo demás debajo. Arriba, la fecha y el saludo con tu
+      nombre; a la derecha, <strong>Avisos</strong> con su número
+      (<a href="#avisos">los avisos</a>) y <strong>Nuevo proyecto</strong>.
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Bloque</th><th>Qué enseña</th></tr></thead>
+        <tbody>
+          <tr><td>Las cifras de la casa</td><td>Días rodados del año (y cuántos «por venir»), proyectos de este año, personas, vehículos, artículos y presupuestos. Cada cifra lleva a su sección.</td></tr>
+          <tr><td>El rodaje</td><td>El que está en marcha («Rodaje en marcha · día 3 de 8») o, si no hay, el próximo («Próximo rodaje · en 4 días»): cliente, fechas, una barra con el día de hoy, el equipo, cuánta flota lleva, el presupuesto aceptado y quién lo lleva. <strong>Abrir</strong> va a la ficha, <strong>Calendario</strong> al de reservas y <strong>Chat</strong> abre el chat.</td></tr>
+          <tr><td>Lo que pide atención</td><td>De lo más grave a lo menos: papeles de vehículo caducados, material sin devolver fuera de plazo, partes de vehículo sin resolver, órdenes de taller abiertas, papeles que caducan pronto y devoluciones de los próximos días. Si no hay nada, «Todo al día».</td></tr>
+          <tr><td>Flota</td><td>Cuántos vehículos quedan libres hoy, cuántos están fuera y cuántos en el taller, con una cápsula por vehículo y el mapa.</td></tr>
+          <tr><td>Días de vehículo y Presupuestos aceptados</td><td>Las últimas 4 semanas frente a las 4 de antes, con la línea de las últimas ocho.</td></tr>
+          <tr><td>La casa</td><td>El logo de tu empresa, el mismo de los documentos («Así sale en vuestros documentos»). Sin logo, el nombre en grande y «Sin logo todavía». Quien administra la pulsa y va a <a href="sistema.html#empresa">Ajustes › Empresa</a> para subirlo o cambiarlo; los demás solo la ven.</td></tr>
+          <tr><td>El año</td><td>Días rodados (rodados, por venir y sin confirmar) y proyectos (en marcha, próximos y terminados).</td></tr>
+          <tr><td>La semana</td><td>Hoy y los seis días siguientes, con una barra por rodaje y los papeles que vencen.</td></tr>
+          <tr><td>Debajo</td><td>Los objetivos, el calendario de producción, la tabla de proyectos (Todos, En marcha, Próximos, Terminados) y el material más alquilado del año.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Lo de las áreas que no puedes abrir sale como cifra, sin llevar a ningún sitio, y
+      <strong>Nuevo proyecto</strong> solo lo ve quien puede crearlos. Más detalle en
+      <a href="sistema.html#dashboard">Sistema › El Dashboard</a>.
+    </p>
+
     <h2 id="moverse">La barra lateral</h2>
     <p>
       Todo está en la <strong>barra de la izquierda</strong>. De arriba abajo:
     </p>
     <ul>
-      <li><strong>Buscar</strong> (<kbd>⌘</kbd> <kbd>K</kbd>), que abre
+      <li>El logo y el nombre de tu empresa. Pulsarlo pliega o despliega la barra.</li>
+      <li>El campo de <strong>buscar</strong> (<kbd>⌘</kbd> <kbd>K</kbd>):
         <a href="#buscar">el buscador</a>.</li>
-      <li><strong>Principal</strong>: el <strong>Dashboard</strong>, la única pantalla
-        suelta, y los grupos.</li>
+      <li><strong>Principal</strong>: las páginas sueltas y los grupos.</li>
       <li><strong>Mensajes</strong>: tus conversaciones recientes del
         <a href="#chat">chat</a>.</li>
       <li>Abajo, <strong>tu tarjeta</strong>: tu nombre y tu foto. Al pulsarla sale
@@ -155,22 +230,30 @@
     </ul>
     <div class="tabla-caja">
       <table>
-        <thead><tr><th>Grupo</th><th>Qué hay dentro</th></tr></thead>
+        <thead><tr><th>En el menú</th><th>Qué hay dentro</th></tr></thead>
         <tbody>
-          <tr><td>Producción</td><td>Proyectos, Clientes, Presupuestos, Economía y Calendario.</td></tr>
+          <tr><td>Sueltas, arriba</td><td>Dashboard, Mi agenda (tus apuntes y las agendas que te comparten) y <a href="cuentas.html#estadisticas">Estadísticas</a>.</td></tr>
+          <tr><td>Tareas</td><td>Tareas, Reuniones y Objetivos.</td></tr>
+          <tr><td>Producción</td><td>Proyectos, Presupuestos y Calendario (el de reservas).</td></tr>
+          <tr><td>Cuentas</td><td><a href="cuentas.html#cierres">Cierres de rodaje</a>, Economía, Rentabilidad, Días de rodaje y Recuento.</td></tr>
           <tr><td>Flota</td><td>General, Vehículos, Calendario de Flota, Salidas y revisiones, y Tareas / ITV.</td></tr>
-          <tr><td>Material</td><td>Inventario, Medidas y peso, Fichas QR y Mantenimiento.</td></tr>
-          <tr><td>Tecnología</td><td>General, IT Stock, Telefonía, MiFi, Licencias y Correos.</td></tr>
+          <tr><td>Material</td><td>Inventario, Medidas y peso, y Mantenimiento.</td></tr>
+          <tr><td>Códigos QR</td><td>Escanear y Etiquetas.</td></tr>
+          <tr><td>Tecnología</td><td>General, <a href="soporte.html#pedir-ayuda">Soporte IT</a>, IT Stock, Telefonía, MIFIs y Correos.</td></tr>
           <tr><td>Personal</td><td>Empleados, In-house, Dirección y Crew.</td></tr>
-          <tr><td>Sistema</td><td>Ajustes, Actividad, Anuncios y Manuales, que se abren en otra pestaña.</td></tr>
+          <tr><td>Sistema</td><td>Mi cuenta y Manuales, que se abren en otra pestaña.</td></tr>
+          <tr><td>Admin</td><td>Anuncios, Actividad y Ajustes de la casa. Solo para quien administra.</td></tr>
         </tbody>
       </table>
     </div>
     <p>
+      No todo el mundo ve todo: lo que tus permisos no abren no aparece (ver
+      <a href="#permisos">Por qué no ves lo mismo que otro</a>).
+    </p>
+    <p>
       Al entrar, los grupos están <strong>recogidos</strong>, salvo el de la página en
       la que estás. Se abren y se cierran pulsando su nombre, y mientras navegas no se
-      mueven solos. <strong>Mantenimiento</strong>, que antes iba suelto arriba, ahora
-      está dentro de Material.
+      mueven solos.
     </p>
     <p>
       El botón redondo del canto de la barra la <strong>pliega</strong> para dejar sitio
@@ -193,6 +276,9 @@
         a la pestaña de ese número; el <kbd>9</kbd>, a la última.</li>
       <li><strong>Sobreviven a recargar la página.</strong> Si se te va la conexión y
         recargas, están donde estaban.</li>
+      <li>El botón <strong>Atrás</strong> del navegador (o el gesto de deslizar en el
+        portátil) te devuelve a la pantalla anterior <em>dentro</em> de Bulx. Al
+        principio del todo, el primer Atrás avisa y el segundo ya sale.</li>
     </ul>
     <p>
       A la derecha de las pestañas se ve <strong>quién más está conectado</strong>: sus
@@ -207,35 +293,61 @@
       </p>
     </div>
 
+    <h2 id="menu-seccion">El menú de cada sección</h2>
+    <p>
+      Casi todas las secciones empiezan igual, así que lo aprendes una vez: Proyectos,
+      Presupuestos, los tres calendarios, todo Cuentas, Estadísticas, Inventario,
+      Vehículos, Mantenimiento, Tareas, IT Stock, Telefonía, Soporte IT y Ajustes.
+    </p>
+    <ul>
+      <li><strong>Pestañas subrayadas</strong>: la elegida, con el subrayado amarillo;
+        cada una dice cuántos hay dentro.</li>
+      <li>Debajo, <strong>una sola barra</strong> con el buscador de esa sección y los
+        botones que abren su ventanita: <strong>Periodo</strong>,
+        <strong>Filtros</strong>, <strong>Departamento</strong>,
+        <strong>Orden</strong>… según la sección.</li>
+      <li><strong>Más</strong>, a la derecha, guarda lo que se usa menos: exportar,
+        importar, ajustes de la sección.</li>
+      <li>Lo que tienes puesto sale al lado como <strong>etiquetas con su
+        ×</strong>: se quitan de una en una sin abrir nada.</li>
+    </ul>
+    <p>
+      La ventanita se cierra con <strong>Listo</strong>, con <kbd>Esc</kbd> o pinchando
+      fuera. Las cifras de la sección van en una franja, debajo.
+    </p>
+
     <h2 id="crear">Crear y editar</h2>
     <p>
-      Crear o editar algo —un vehículo, material, un dispositivo, una línea, un MiFi, un
-      empleado, un proyecto— abre una <strong>página propia</strong>, no una ventana
-      flotante. Arriba, el rótulo y el título, que va tomando el nombre que escribes.
-      Debajo, los datos en <strong>bloques numerados</strong>, cada uno con una frase que
-      dice qué se pide ahí. A la derecha, <strong>«Así va a quedar»</strong>: la tarjeta
-      que verás en la lista, rellenándose mientras escribes. Y abajo, fijos,
-      <strong>Cancelar</strong> y <strong>Guardar</strong>. Al guardar o cancelar vuelves
-      exactamente a donde estabas.
+      <strong>Crear</strong> algo —un vehículo, material, un dispositivo, una línea, un
+      MiFi, un empleado, un proyecto— abre una <strong>página propia</strong>, no una
+      ventana flotante. Arriba, el rótulo y el título, que va tomando el nombre que
+      escribes. Debajo, los datos en <strong>bloques numerados</strong>, cada uno con
+      una frase que dice qué se pide ahí. A la derecha, <strong>«Así va a
+      quedar»</strong>: la tarjeta que verás en la lista, rellenándose mientras
+      escribes. Y abajo, fijos, <strong>Cancelar</strong> y <strong>Guardar</strong>.
+      Al guardar o cancelar vuelves exactamente a donde estabas.
+    </p>
+    <p>
+      <strong>Cambiar</strong> algo que ya existe se hace en su ficha, sin salir de
+      ella: <strong>Editar</strong> convierte sus casillas en campos, con
+      <strong>Guardar</strong> y <strong>Cancelar</strong> arriba. En algunas fichas,
+      como la de un empleado, basta con escribir en la casilla: se guarda al salir de
+      ella.
     </p>
 
     <h2 id="buscar">El buscador</h2>
     <p>
-      Vive arriba del <strong>Dashboard</strong> y <strong>mira en todo a la vez</strong>:
-      proyectos, presupuestos, flota, material, dispositivos, líneas y empleados. Desde
-      cualquier otra pantalla, <strong>Buscar</strong> en la barra lateral o
-      <kbd>⌘</kbd> <kbd>K</kbd> (<kbd>Ctrl</kbd> <kbd>K</kbd> en Windows) te lleva y te
-      deja escribiendo.
+      Vive arriba de la <strong>barra lateral</strong> y <strong>mira en todo a la
+      vez</strong>: personas, proyectos, presupuestos, flota, material, dispositivos IT
+      y líneas de teléfono. Desde cualquier pantalla, <kbd>⌘</kbd> <kbd>K</kbd>
+      (<kbd>Ctrl</kbd> <kbd>K</kbd> en Windows) te deja escribiendo en él.
     </p>
     <p>
-      Con dos letras ya sale un desplegable: se recorre con las flechas y
-      <kbd>Intro</kbd> abre lo elegido. Escribe la matrícula de una furgoneta, el nombre
-      de un rodaje o el número de un presupuesto y te lleva.
-    </p>
-    <p>
-      Al lado está la <strong>campana</strong>: lo que tiene fecha y se acerca, separado
-      por urgencia. El número cuenta solo lo que pide hacer algo. Los avisos no se marcan
-      como leídos: desaparecen cuando desaparece su causa.
+      Con dos letras, el menú se aparta y los resultados ocupan su sitio, por grupos.
+      Se recorren con las flechas y <kbd>Intro</kbd> abre lo elegido; <kbd>Esc</kbd>
+      devuelve el menú. Escribe la matrícula de una furgoneta, el nombre de un rodaje o
+      el número de un presupuesto y te lleva. Con la barra plegada, tocar la lupa la
+      despliega.
     </p>
     <div class="nota">
       <span class="nota-tit">Solo encuentra lo que puedes ver</span>
@@ -245,14 +357,48 @@
         No es un fallo del buscador.
       </p>
     </div>
+    <p>
+      No lo confundas con el buscador de cada sección, el de
+      <a href="#menu-seccion">su menú</a>, que solo busca dentro de esa lista.
+    </p>
+
+    <h2 id="avisos">Los avisos</h2>
+    <p>
+      En el Dashboard, arriba a la derecha, <strong>Avisos</strong> abre la campana: lo
+      que tiene fecha y se acerca. Papeles de vehículos que caducan, rodajes que
+      empiezan o terminan, material que tiene que volver, órdenes de taller… y lo
+      tuyo: un apunte de tu agenda con aviso, tus incidencias de
+      <a href="soporte.html#seguir">Soporte IT</a> o un
+      <a href="cuentas.html#te-toca">cierre que te toca</a>. Cada aviso te lleva a su
+      sitio.
+    </p>
+    <ul>
+      <li>Van separados en <strong>Urgente</strong>, <strong>Avisos</strong> e
+        <strong>Informativo</strong>; pulsa uno de los tres para ver solo esos.</li>
+      <li>El número cuenta solo lo que pide hacer algo, no lo informativo.</li>
+      <li>Desaparecen solos cuando desaparece su causa: se renueva la ITV, vuelve el
+        material.</li>
+      <li>Si ya lo sabes, la <kbd>×</kbd> de cada aviso lo <strong>descarta</strong>, o
+        <strong>Descartar todos</strong>. Si el hecho cambia (otra ITV, otro
+        vencimiento), vuelve a salir. <strong>Recuperar</strong> devuelve los
+        descartados.</li>
+    </ul>
+    <p>
+      Aparte, lo que pasa en el momento (un mensaje del chat, algo que se ha guardado o
+      ha fallado) sale como una tarjeta pequeña arriba, que se va sola. Y si eres
+      responsable de cerrar un departamento, al entrar después de un rodaje te sale
+      una ventana para <strong>Hacer el cierre</strong> o dejarlo para
+      <strong>Más tarde</strong>.
+    </p>
 
     <h2 id="chat">El chat</h2>
     <p>
       Para hablar con la gente de la casa sin salir de Bulx, y sobre todo para pasarse
       cosas de Bulx. Está en <strong>Mensajes</strong>, en la barra lateral: las cuatro
       conversaciones más recientes, con un número si hay algo sin leer, y el
-      <strong>+</strong> para empezar una. Se abre en una tarjeta al lado de la barra, sin
-      tapar la página.
+      <strong>+</strong> para empezar una. Al abrir una, el menú sube y el chat ocupa
+      la barra; pulsa arriba, en el logo, para volver al menú. Puedes cambiar de página
+      con el chat abierto.
     </p>
     <p>Hay tres clases de conversación:</p>
     <div class="tabla-caja">
@@ -260,29 +406,43 @@
         <thead><tr><th>Clase</th><th>Para qué</th></tr></thead>
         <tbody>
           <tr><td>Con alguien</td><td>Un directo, a dos. Un punto verde dice si la otra persona está conectada.</td></tr>
-          <tr><td>De un rodaje</td><td>El chat de un proyecto. Hay uno por rodaje: si ya existe, entras en el que hay.</td></tr>
+          <tr><td>De un rodaje</td><td>El chat de un proyecto. Hay uno por rodaje, y normalmente <strong>ya está hecho</strong>: Bulx lo abre solo, con el equipo de la ficha (aquí abajo).</td></tr>
           <tr><td>Un grupo</td><td>Con nombre y la gente que elijas.</td></tr>
         </tbody>
       </table>
     </div>
+    <div class="nota">
+      <span class="nota-tit">El chat del rodaje se monta solo</span>
+      <p>
+        Cada rodaje que empieza en las próximas semanas tiene su conversación, con la
+        gente de su ficha que entra en Bulx. Si cambia el equipo, cambia el chat.
+        Arriba sale lo de hoy («Día 6 de 9», «Empieza mañana»), la flota del día y
+        quién lleva el rodaje, y Bulx escribe en gris lo que pasa: la víspera, cada
+        día de rodaje, los cambios de fechas, el presupuesto aceptado y, al acabar,
+        quién cierra cada departamento. Todo en
+        <a href="proyectos.html#chat">Proyectos › El chat del rodaje</a>.
+      </p>
+    </div>
     <p>
       Con el clip se adjunta <strong>un presupuesto</strong>, <strong>un rodaje</strong>,
-      <strong>una foto</strong> o <strong>un archivo</strong> (PDF, Word, Excel,
-      PowerPoint, texto o ZIP). Las fotos, hasta 6 MB; los archivos, hasta 15 MB. También
-      se pueden arrastrar o pegar en la conversación.
+      <strong>una orden de trabajo</strong>, <strong>una foto</strong> o <strong>un
+      archivo</strong> (PDF, Word, Excel, PowerPoint, texto o ZIP). Las fotos, hasta
+      6 MB; los archivos, hasta 15 MB. También se pueden arrastrar o pegar en la
+      conversación.
     </p>
     <p>
-      Con el chat abierto, una fila de presupuesto, de proyecto o de material de
-      cualquier lista se puede <strong>arrastrar</strong> hasta él. Llega como una
-      <strong>tarjeta viva</strong>: dice cómo está <em>ahora</em> —el estado y el total
-      del presupuesto, las fechas del rodaje, si el material está en casa o en qué
-      rodaje— y <strong>Abrir</strong> te lleva a su ficha.
+      Con el chat abierto, una fila de presupuesto, de proyecto, de material o de
+      vehículo de cualquier lista se puede <strong>arrastrar</strong> hasta él. Llega
+      como una <strong>tarjeta viva</strong>: dice cómo está <em>ahora</em> —el estado y
+      el total del presupuesto, las fechas del rodaje, si el material está en casa o en
+      qué rodaje— y <strong>Abrir</strong> te lleva a su ficha.
     </p>
     <ul>
-      <li>Tus mensajes llevan una marca de <strong>visto</strong> cuando los han leído, y
-        los puedes borrar.</li>
+      <li>Tus mensajes llevan su marca: <strong>enviado</strong>, <strong>le ha
+        llegado</strong> o <strong>leído</strong>. Los puedes borrar.</li>
       <li>En un grupo o un rodaje, <strong>Quién está</strong> y <strong>Salir de la
-        conversación</strong>. De un directo no se sale.</li>
+        conversación</strong>. De un directo no se sale. Si sales del chat de un
+        rodaje, Bulx no te vuelve a meter.</li>
       <li>Lo nuevo llega solo, sin recargar. Si no tienes la conversación delante, sale un
         aviso, y el título de la pestaña del navegador lleva delante cuántos tienes sin
         leer.</li>
@@ -301,16 +461,18 @@
     </p>
     <p>
       Para volver a seguir al ordenador después de haber pulsado,
-      <a href="sistema.html#tu-cuenta">Ajustes → Tu cuenta → Apariencia</a>: Claro,
+      <a href="sistema.html#tu-cuenta">Ajustes › Tu cuenta › Apariencia</a>: Claro,
       Oscuro o Como el ordenador. La elección vale para ti y en ese navegador.
     </p>
 
     <h2 id="movil">En el móvil</h2>
     <p>
       La web funciona en el teléfono. La barra lateral se abre con el botón de las tres
-      rayas y se cierra al elegir algo. Las tablas anchas <strong>se deslizan a lo
-      ancho</strong> con el dedo, sin encoger el texto hasta lo ilegible: si una tabla
-      parece cortada, arrástrala.
+      rayas y se cierra al elegir algo; el chat se abre ahí mismo. El Dashboard va en
+      una sola columna, y las pestañas del <a href="#menu-seccion">menú de cada
+      sección</a> se deslizan de lado en vez de partirse en varias filas. Las tablas
+      anchas <strong>se deslizan a lo ancho</strong> con el dedo, sin encoger el texto
+      hasta lo ilegible: si una tabla parece cortada, arrástrala.
     </p>
 
     <h3 id="instalar">Ponlo en la pantalla de inicio</h3>
@@ -339,50 +501,61 @@
     </p>
     <h3 id="app-entrar">Entrar en la app</h3>
     <ul>
-      <li><strong>Iniciar sesión</strong> con tu usuario y tu contraseña, y el código de 6
-        cifras, que la app también pide (y vuelve a pedir cada 7 días).</li>
+      <li><strong>Iniciar sesión</strong> con tu usuario y tu contraseña, o con Apple o
+        Google si los has vinculado. Después, el <a href="#codigo">código de 6
+        cifras</a>, como en la web: por correo o de tu app de verificación. Se vuelve a
+        pedir cada 7 días.</li>
       <li>Abajo del formulario se ve a qué dirección se conecta. Si no es la de tu
         productora, se toca y se escribe la tuya.</li>
       <li>Tras entrar, ofrece <strong>Face ID</strong> o Touch ID para la próxima vez. Se
         enciende y se apaga en <strong>Tu cuenta</strong>.</li>
+      <li>La app <strong>no te echa por no usarla</strong>: solo se cierra si pulsas
+        salir, si cambias la contraseña o si te dan de baja.</li>
       <li>También tiene <strong>¿Has olvidado la contraseña?</strong>, que manda el mismo
         enlace que la web.</li>
     </ul>
     <h3 id="app-barra">La barra de abajo</h3>
     <p>
       Se arma con tus permisos. Casi todos tienen <strong>Inicio</strong>,
-      <strong>Escanear</strong> en el centro, <strong>Chat</strong> y
-      <strong>Menú</strong>. Según lo que lleves, además <strong>Reservas</strong>,
-      <strong>Flota</strong> y <strong>Almacén</strong> (o Material, o IT). Quien solo es
-      driver ve <strong>Mi vehículo</strong>, Escanear, <strong>Documentos</strong> y
-      Menú.
+      <strong>Chat</strong> y <strong>Menú</strong>, y según lo que lleves,
+      <strong>Calendario</strong> y <strong>Casa</strong>. A la derecha, suelto, el
+      botón redondo amarillo de <strong>Escanear</strong>. Quien solo es driver ve
+      <strong>Mi vehículo</strong>, Escanear, <strong>Documentos</strong> y Menú.
     </p>
     <div class="tabla-caja">
       <table>
         <thead><tr><th>Sección</th><th>Qué se hace</th></tr></thead>
         <tbody>
-          <tr><td>Inicio</td><td>El saludo, las cifras del día, los próximos siete días y bloques que se ordenan o se esconden con «Ordenar el inicio». La lupa busca en rodajes, presupuestos, vehículos, material, aparatos y líneas; la campana abre los avisos.</td></tr>
+          <tr><td>Inicio</td><td>El saludo, las cifras del día, los próximos siete días y bloques que se ordenan o se esconden con «Ordenar el inicio». La lupa busca en rodajes, presupuestos, personas, vehículos, material, aparatos y líneas; la campana abre los avisos.</td></tr>
           <tr><td>Escanear</td><td>Lee la pegatina QR. De un vehículo o un MiFi: «Me lo llevo» o «Lo devuelvo», para la casa o para un rodaje. De cualquier cosa: «Apuntar un problema». Si la cámara no puede, se escribe el código.</td></tr>
           <tr><td>Mi vehículo</td><td>Para el driver: elegir su vehículo, llevárselo y devolverlo, las fotos de salida y de entrada, los kilómetros, el combustible, los daños y los papeles.</td></tr>
-          <tr><td>Reservas</td><td>Reservar vehículos y espacios paso a paso: qué, qué mes, cuáles y de cuándo a cuándo. Y el calendario del mes.</td></tr>
-          <tr><td>Flota</td><td>General, Vehículos con su mapa, ITV y Calendario. En cada vehículo: problemas, fotos, kilómetros, estado, citas y resultado de la ITV, taller e historial.</td></tr>
-          <tr><td>Almacén</td><td>El material, IT (aparatos, líneas, MiFi, tareas, licencias y correos) y Medidas y peso. Sacar a un rodaje y devolver, dar parte de avería, poner o ver su pegatina QR.</td></tr>
-          <tr><td>Fichar horas (In-shoot)</td><td>Apuntar un día de rodaje: entrada, salida, comida, plus de conducción y nota. Desde el menú o desde el inicio.</td></tr>
-          <tr><td>Menú</td><td>Todo lo demás según tus permisos: taller, presupuestos y clientes, economía, la gente, horas de todo el equipo, usuarios y permisos, actividad, ajustes de la casa y tu cuenta.</td></tr>
+          <tr><td>Calendario</td><td>Reservar vehículos y espacios paso a paso: qué, qué mes, cuáles y de cuándo a cuándo. El mes o la semana, y el filtro «Mío» con lo tuyo.</td></tr>
+          <tr><td>Casa</td><td>Material, Flota e IT en una sola pestaña. El material: sacar a un rodaje y devolver, dar parte de avería, poner o ver su pegatina QR, y Medidas y peso. La flota: General, Vehículos con su mapa, ITV y Calendario, y en cada vehículo problemas, fotos, kilómetros, estado, ITV, taller e historial. IT: aparatos, líneas, MiFi, tareas y correos.</td></tr>
+          <tr><td>Fichar horas (In-shoot)</td><td>Apuntar un día de rodaje: entrada, salida, comida, plus de conducción y nota. Desde el menú o desde el inicio, con tu registro de días debajo para mirarlo o compartirlo en PDF.</td></tr>
+          <tr><td>Menú</td><td>Todo lo demás según tus permisos: taller, presupuestos, economía, la gente, horas de todo el equipo, usuarios y permisos, actividad, ajustes de la casa y tu cuenta.</td></tr>
         </tbody>
       </table>
     </div>
     <ul>
       <li><strong>Los presupuestos se miran, no se hacen.</strong> En la app se ven
         enteros, con sus líneas, sus versiones y lo que ha pasado con ellos, se exportan
-        en PDF y se comparten en el chat. Crearlos y enviarlos es cosa de la web.</li>
+        en PDF y se comparten en el chat. Crearlos es cosa de la web.</li>
+      <li><strong>Compartir</strong>: en la ficha de un material, de un vehículo o de un
+        presupuesto, el botón de compartir lo manda <strong>en un chat de Bulx</strong>
+        (como tarjeta viva) o <strong>por otro sitio</strong>.</li>
       <li><strong>Sin cobertura</strong> se puede seguir apuntando: llevarse y devolver,
         partes, horas, kilómetros y cambios en una ficha que ya existe. Se guarda en el
         teléfono y se sube solo cuando vuelve la red. Lo nuevo, las fotos, el chat y las
         reservas necesitan conexión.</li>
       <li><strong>Avisos en el móvil</strong>: se encienden desde la campana o desde Tu
-        cuenta. Suenan con los mensajes de tus conversaciones y, de tus áreas, con lo
-        urgente y cuando un cliente acepta un presupuesto o pide cambios.</li>
+        cuenta. Suenan con los mensajes de tus conversaciones, con lo urgente de tus
+        áreas, con tus incidencias de Soporte IT, con los apuntes de tu agenda que
+        tienen aviso y cuando te toca hacer un cierre.</li>
+      <li><strong>Widgets</strong> para la pantalla del iPhone: Fichar (ficha la
+        entrada sin abrir la app), La casa, Salen hoy y Mi agenda. Se añaden como
+        cualquier widget, manteniendo pulsada la pantalla de inicio.</li>
+      <li><strong>Apple Watch</strong>: con la app en el iPhone, desde el reloj se ficha
+        y se ven tus horas.</li>
       <li><strong>En el iPad</strong> se usa en cualquier orientación y aprovecha el
         ancho de la pantalla.</li>
     </ul>
@@ -398,19 +571,31 @@
       <table>
         <thead><tr><th>Nivel</th><th>Qué puedes</th></tr></thead>
         <tbody>
-          <tr><td>Ninguno</td><td>Esa parte no te aparece en la barra lateral ni en la app.</td></tr>
-          <tr><td>Lectura</td><td>Mirar. No hay botones de guardar.</td></tr>
+          <tr><td>Ninguno</td><td>Esa parte no te aparece en la barra lateral ni en la app, y el buscador no la encuentra.</td></tr>
+          <tr><td>Lectura</td><td>Mirar. Los botones de crear, editar y borrar no salen.</td></tr>
           <tr><td>Edición</td><td>Crear y cambiar.</td></tr>
           <tr><td>Total</td><td>Además, borrar.</td></tr>
         </tbody>
       </table>
     </div>
     <p>
-      Y aparte hay seis <strong>capacidades</strong> que se dan o no se dan: <em>ver
-      precios</em>, <em>importar</em>, <em>exportar</em>, <em>enviar</em>,
-      <em>contabilizar</em> y <em>entregar y devolver MiFi</em>. Por eso puede pasar que
-      dos personas vean el mismo presupuesto y solo una vea los importes.
+      Y aparte hay <strong>permisos extra</strong> que se dan o no se dan, como
+      <em>ver precios e importes</em>, <em>importar Excel</em>, <em>exportar PDF y
+      Excel</em> o <em>entregar y devolver MiFi</em>. Por eso puede pasar que dos
+      personas vean el mismo presupuesto y solo una vea los importes. Dos más,
+      <em>Anuncios</em> y <em>Biblioteca de correos</em>, solo los tiene un
+      administrador al que se le dan aparte.
     </p>
+    <p>Hay cosas que tiene todo el mundo, sin pedirlas:</p>
+    <ul>
+      <li><strong>Mi agenda</strong>, el <strong>chat</strong> y tu cuenta.</li>
+      <li>Apuntar tus días en <strong>In-house</strong>.</li>
+      <li>Pedir ayuda a IT en <a href="soporte.html#pedir-ayuda">Soporte IT</a> y seguir
+        cómo va.</li>
+      <li>Si eres quien <a href="cuentas.html#quien-cierra">cierra un
+        departamento</a>, hacer su cierre aunque no tengas permiso de Proyectos o
+        Material.</li>
+    </ul>
     <p>
       Quién tiene qué se cambia en <a href="personas.html#permisos">Crew</a>, y cada uno
       ve lo suyo en <a href="personas.html#mi-perfil">Mi Perfil</a>.
@@ -426,8 +611,9 @@
         Guardar se lee cómo va: «Guardando…», «Guardado» con la hora, o «No se está
         guardando» si choca con lo que ha cambiado otra persona. En ese caso pulsa
         Guardar y decide.</li>
-      <li><strong>Las páginas de crear y editar</strong> tienen <strong>Guardar</strong> y
-        <strong>Cancelar</strong>: hasta que no guardas, no queda nada.</li>
+      <li><strong>Las páginas de crear y la edición de una ficha</strong> tienen
+        <strong>Guardar</strong> y <strong>Cancelar</strong>: hasta que no guardas, no
+        queda nada.</li>
       <li><strong>Los ajustes de la casa</strong> se acumulan y se aplican con
         <strong>Guardar cambios</strong>.</li>
     </ul>
@@ -438,6 +624,10 @@
         verdad: lo que escribas a partir de ese momento se puede perder. Avisa a quien
         lleve el sistema y, mientras, no metas nada importante. Cuando se arregla, sale
         una banda verde diciéndolo.
+      </p>
+      <p>
+        No es lo mismo que «Bulx está arrancando», que solo dura unos segundos y se
+        arregla solo (ver <a href="#arrancando">aquí arriba</a>).
       </p>
     </div>
 

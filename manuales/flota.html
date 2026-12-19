@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="La flota en Bulx: vehículos, ITV y seguro, el calendario de ocupación, salidas y revisiones con fotos, tareas y órdenes de taller.">
+<meta name="description" content="La flota en Bulx: vehículos y su ficha, papeles, ITV y seguro, renting, el calendario de flota y de reservas, salidas y revisiones con fotos, el tablero de ITV y las órdenes de taller.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
 <title>Flota · Manuales de Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/flota.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bulx.es/manuales/flota.html">
 <meta property="og:title" content="Flota · Manuales de Bulx">
-<meta property="og:description" content="La flota en Bulx: vehículos, ITV y seguro, el calendario de ocupación, salidas y revisiones con fotos, tareas y órdenes de taller.">
+<meta property="og:description" content="La flota en Bulx: vehículos y su ficha, papeles, ITV y seguro, renting, el calendario de flota y de reservas, salidas y revisiones con fotos, el tablero de ITV y las órdenes de taller.">
 <meta property="og:image" content="https://bulx.es/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,15 +30,17 @@
 
 <div class="marco">
   <nav class="indice">
-    <p class="indice-tit">04 · Flota</p>
+    <p class="indice-tit">05 · Flota</p>
     <ol>
       <li><a href="#menu">Dónde está cada cosa</a></li>
       <li><a href="#vehiculos">Los vehículos</a></li>
       <li><a href="#categorias">Las categorías</a></li>
       <li><a href="#ficha">La ficha de un vehículo</a></li>
+      <li><a href="#ficha-inventario">Un vehículo, una ficha</a></li>
       <li><a href="#itv">ITV y seguro</a></li>
       <li><a href="#documentos">Papeles, fotos e historial</a></li>
       <li><a href="#pegatina">La pegatina de la puerta</a></li>
+      <li><a href="#no-sale">Cuando un vehículo no puede salir</a></li>
       <li><a href="#general">El General de Flota</a></li>
       <li><a href="#calendario">El calendario de flota</a></li>
       <li><a href="#calendario-reservar">Reservar un vehículo</a></li>
@@ -49,11 +51,12 @@
       <li><a href="#salidas">Salidas y revisiones</a></li>
       <li><a href="#tareas">Tareas / ITV</a></li>
       <li><a href="#taller">Mantenimiento</a></li>
+      <li><a href="#numeros">Cuánto trabaja cada vehículo</a></li>
       <li><a href="#borrar">Dar de baja un vehículo</a></li>
       <li><a href="#app">Desde el iPhone y el iPad</a></li>
     </ol>
     <p class="indice-tit">Siguiente</p>
-    <ol><li><a href="material.html">05 · Material</a></li></ol>
+    <ol><li><a href="material.html">06 · Material</a></li></ol>
   </nav>
 
   <main class="texto">
@@ -70,58 +73,69 @@
       En la barra lateral, el grupo <strong>Flota</strong> tiene cinco pantallas:
       <strong>General</strong>, <strong>Vehículos</strong>, <strong>Calendario de
       Flota</strong>, <strong>Salidas y revisiones</strong> y <strong>Tareas /
-      ITV</strong>. Los grupos salen recogidos al entrar; se abren pulsando su
-      nombre.
+      ITV</strong>. Los grupos se abren y se cierran pulsando su nombre.
     </p>
-    <div class="nota">
-      <span class="nota-tit">Mantenimiento se ha mudado a Material</span>
-      <p>
-        La pantalla de <a href="#taller">Mantenimiento</a> —las órdenes de taller— ya
-        no va suelta arriba del todo: ahora es la última entrada del grupo
-        <strong>Material</strong>. Sigue sirviendo para vehículos, material e IT, y
-        sigue llevando su contador de pendientes.
-      </p>
-    </div>
     <p>
-      El calendario donde producción reserva las furgonetas y los espacios no está
-      en Flota sino en <strong>Producción → Calendario</strong>: es el
-      <a href="#calendario-produccion">calendario de reservas</a>.
+      Hay tres cosas de la flota que viven en otro sitio:
+    </p>
+    <ul>
+      <li><strong>Mantenimiento</strong> —las <a href="#taller">órdenes de
+        taller</a>— va arriba del todo en la barra lateral, suelto, junto a
+        Dashboard, Mi agenda y Estadísticas. Sirve igual para vehículos, material
+        e IT, y lleva su contador de pendientes.</li>
+      <li>El calendario donde producción reserva las furgonetas y los espacios
+        está en <strong>Producción › Calendario de reservas</strong>: es el
+        <a href="#calendario-produccion">calendario de reservas</a>.</li>
+      <li>Las cifras de uso —días en rodaje, ocupación, lo que ha ganado cada
+        vehículo— están en <strong>Estadísticas › Vehículos</strong>. Ver
+        <a href="#numeros">Cuánto trabaja cada vehículo</a>.</li>
+    </ul>
+    <p>
+      Casi todas las pantallas de Flota llevan arriba el mismo <strong>menú de
+      sección</strong> que el resto de Bulx: pestañas subrayadas con su cuenta,
+      una sola barra con el buscador y botones que abren una ventanita
+      (<strong>Estado</strong>, <strong>Filtros</strong>, <strong>Más</strong>).
+      Lo que filtras sale debajo como una etiqueta con su <strong>×</strong> para
+      quitarlo.
     </p>
 
     <h2 id="vehiculos">Los vehículos</h2>
     <p>
-      <strong>Flota → Vehículos.</strong> Arriba, tres botones:
+      <strong>Flota › Vehículos.</strong> Arriba, las <a href="#categorias">categorías</a>
+      como pestañas —<strong>Todos</strong>, <strong>Camión Pesado</strong>,
+      <strong>Camión Ligero</strong>, <strong>Vitos</strong>…—, cada una con su
+      cuenta. Solo salen las que tienen algo dentro.
     </p>
+    <p>Debajo, una sola barra:</p>
     <ul>
-      <li><strong>Equipo de Rodaje</strong> — la matriz de quién va en cada vehículo,
-        por proyecto. Es la vista que se pone en la
-        <a href="sistema.html#pantalla">pantalla de la oficina</a>.
-        <strong>← Volver a vehículos</strong> regresa a la lista.</li>
-      <li><strong>Apuntar ITV</strong> — atajo para citar una ITV sin abrir la ficha
-        (ver <a href="#itv">ITV y seguro</a>).</li>
-      <li><strong>+ Añadir vehículo</strong> — el alta. Solo el nombre es
+      <li>el <strong>buscador</strong>, que mira nombre, matrícula, marca, modelo y
+        código;</li>
+      <li><strong>Estado</strong>, que filtra por lo que pide atención y dice
+        cuántos hay de cada: <strong>Disponibles</strong>, <strong>En el
+        taller</strong>, <strong>ITV próxima</strong> y <strong>Seguro
+        próximo</strong>. «Próxima» quiere decir dentro de los días de aviso que
+        se ponen en <a href="sistema.html#ajustes">Ajustes › Flota</a> (45 si
+        nadie los cambia);</li>
+      <li><strong>Lista</strong> o <strong>Cuadrícula</strong>;</li>
+      <li><strong>Más</strong>, con <strong>Equipo de Rodaje</strong> —la matriz de
+        quién va en cada vehículo, rodaje a rodaje, que es la vista que se pone en
+        la <a href="sistema.html#pantalla">pantalla de la oficina</a>— y
+        <strong>Apuntar ITV</strong>, para citar una ITV sin abrir la ficha (ver
+        <a href="#itv">ITV y seguro</a>);</li>
+      <li><strong>+ Añadir vehículo</strong>, el alta. Solo el nombre es
         obligatorio.</li>
     </ul>
     <p>
-      Debajo va una sola barra con las <strong>categorías</strong> —cada una con su
-      cuenta— y el buscador, que mira nombre, matrícula, marca, modelo y código.
-      Si hay algo que pide atención, salen además unos avisos que también filtran:
-      <em>«2 en el taller»</em>, <em>«1 con ITV en 45 días»</em>, <em>«3 con seguro
-      en 45 días»</em>. Los días de aviso se cambian en
-      <a href="sistema.html#ajustes">Ajustes → Flota</a>.
-    </p>
-    <p>
       Una línea dice qué se está viendo —«Mostrando 4 de 26», con los filtros
-      puestos— y el botón <strong>Quitar filtros</strong> los quita todos de una
-      vez. Más abajo hay dos bloques plegados: <strong>Flota en proyectos</strong>,
-      con los rodajes y sus vehículos, y <strong>Avisos de documentación</strong>,
-      con la ITV, el seguro y la tarjeta de transporte vencidos o a punto.
+      puestos— y <strong>Quitar filtros</strong> los quita todos de una vez. Más
+      abajo hay dos bloques plegados: <strong>Flota en proyectos</strong>, con los
+      rodajes y sus vehículos, y <strong>Avisos de documentación</strong>, con la
+      ITV, el seguro y la tarjeta de transporte vencidos o a punto.
     </p>
     <p>
-      La flota se ve en <strong>Lista</strong> o en <strong>Cuadrícula</strong>. En la
-      lista, las cabeceras ordenan: Vehículo, Matrícula, Tipo, Documentación, KM y
-      Estado. Cada fila trae <strong>Editar</strong>, <strong>Taller →</strong> (o
-      <strong>← Disponible</strong> si ya está en el taller) y
+      En la lista, las cabeceras ordenan: Vehículo, Matrícula, Tipo, Documentación,
+      KM y Estado. Cada fila trae <strong>Editar</strong>, <strong>Taller
+      →</strong> (o <strong>← Disponible</strong> si ya está en el taller) y
       <strong>Borrar</strong>. Con el botón derecho sale el mismo menú, con
       <strong>Apuntar ITV</strong> además.
     </p>
@@ -130,11 +144,10 @@
       <span class="nota-tit">La etiqueta dice si puedes contar con él</span>
       <p>
         Un vehículo reservado lleva su rodaje <strong>y las fechas</strong>:
-        «En rodaje · Campaña Solsticio · 2–8 sep» si está fuera ahora, o
-        «Reservado · Serie Levante · 20–30 oct» si es para más adelante.
-        «En proyecto» quiere decir que alguien lo añadió a mano en la ficha del
-        proyecto, sin días en el calendario. Si no tiene reservas, la etiqueta dice
-        su estado: <strong>Disponible</strong>, <strong>En servicio</strong>,
+        «En rodaje · Campaña Solsticio · 2–8 sep» si está fuera hoy, o
+        «Reservado · Serie Levante · 20–30 oct» si es para más adelante. Un rodaje
+        que ya terminó no lo ocupa. Si no tiene reservas, la etiqueta dice su
+        estado: <strong>Disponible</strong>, <strong>En servicio</strong>,
         <strong>En reparación</strong> o <strong>Baja</strong>.
       </p>
     </div>
@@ -143,7 +156,8 @@
     <p>
       Un vehículo no se clasifica a mano: la categoría se deduce de su tipo y su
       modelo, en un solo sitio, para que la misma furgoneta no se llame de dos
-      maneras según dónde la mires.
+      maneras según dónde la mires. El campo <strong>Tipo</strong> de la ficha usa
+      estos mismos nombres.
     </p>
     <div class="tabla-caja">
       <table>
@@ -154,7 +168,7 @@
           <tr><td>Camión Ligero</td><td>El resto de las furgonetas.</td></tr>
           <tr><td>Coches</td><td>Turismos de la casa.</td></tr>
           <tr><td>Coches Privados</td><td>Turismos marcados como privados. No son flota de producción y no se puede contar con ellos para un rodaje.</td></tr>
-          <tr><td>Otros</td><td>Lo que no cae en ninguna, como un quad. Este botón solo sale si hay algo dentro.</td></tr>
+          <tr><td>Otros</td><td>Lo que no cae en ninguna, como un quad. Esta pestaña solo sale si hay algo dentro.</td></tr>
         </tbody>
       </table>
     </div>
@@ -166,30 +180,81 @@
     <h2 id="ficha">La ficha de un vehículo</h2>
     <p>
       Un clic en la fila —o en la tarjeta, en cuadrícula— la abre en su propia
-      pestaña, con el nombre del vehículo. Arriba van su estado y tres botones:
-      <strong>En reparación</strong> (que pasa a <strong>Marcar disponible</strong>
-      cuando ya lo está), <strong>Editar</strong> y <strong>Eliminar</strong>.
-      Debajo, tres pestañas: <strong>Información</strong>, <strong>Documentos /
-      Fotos</strong> e <strong>Historial servicio</strong>.
+      pestaña, con el nombre del vehículo. Es <strong>una sola pantalla</strong>,
+      igual que la ficha de un artículo de <a href="material.html#ficha">Inventario</a>:
+      todo a la vista, sin pestañas.
     </p>
-    <p>En <strong>Información</strong> está todo lo que se pregunta de un vehículo:</p>
+    <p>
+      Arriba, <strong>← Volver</strong>, el nombre, la categoría, la marca, el
+      modelo, la matrícula y el estado. A la derecha, <strong>En el
+      inventario</strong> (si el vehículo tiene ficha en Inventario y tú puedes
+      verla) y, con permiso de edición en Flota, <strong>En reparación</strong>
+      (que pasa a <strong>Marcar disponible</strong> cuando ya lo está),
+      <strong>Editar</strong> y <strong>Eliminar</strong>.
+    </p>
+    <p>En la fila de arriba, tres paneles:</p>
     <ul>
-      <li>un aviso de <strong>Proyecto activo</strong> o <strong>Próximo
-        proyecto</strong>, con sus fechas;</li>
-      <li><strong>Ficha técnica</strong>: código, matrícula, tipo, marca y modelo
-        —de ahí sale el logo que ves en las listas—, año, kilómetros y precio por
-        día;</li>
-      <li><strong>Documentación</strong>: próxima ITV, seguro, tarjeta de transporte
-        y la cita de ITV si la hay, en rojo o en ámbar según lo cerca que estén;</li>
-      <li>las notas, <a href="#pegatina">la pegatina de la puerta</a> y la tabla de
-        <strong>Proyectos</strong> por los que ha pasado.</li>
+      <li>la <strong>foto</strong> en grande, con las demás en pequeño debajo para
+        pasar de una a otra;</li>
+      <li><strong>Ficha</strong>: cuatro cifras —<strong>Días en rodaje</strong>,
+        <strong>Salidas</strong>, <strong>Precio / día</strong> y
+        <strong>Kilómetros</strong>—, una línea con lo facturado («Facturado
+        2.400 € · 16 días en 4 rodajes») y los datos: nombre, tipo, matrícula,
+        marca, modelo, año, kilómetros, precio por día y notas. Si es de renting,
+        sale también la cuota al mes;</li>
+      <li><strong>Papeles</strong>: arriba, lo próximo que caduca (o «Hay un papel
+        caducado»), y debajo la próxima ITV, el seguro, la tarjeta de transporte y
+        la cita de ITV si la hay. En naranja lo que caduca pronto y en rojo lo
+        caducado.</li>
     </ul>
     <p>
-      <strong>Editar</strong> abre el formulario completo: tipo, nombre, marca,
-      modelo, matrícula, año, kilómetros, precio por día, estado, las fechas de los
-      papeles, la cita de ITV (día, hora y estación), una ITV aproximada para
-      cuando solo se sabe el año, notas y la foto de portada.
+      En la fila de abajo, cuatro más: <strong>Rodajes</strong> (los presupuestos
+      aceptados con su línea, los que aún no se han aceptado aparte, las salidas
+      con la pegatina y lo que tiene en el calendario de flota),
+      <strong>Historial de servicio</strong>, <strong>Pegatina de la
+      puerta</strong> y <strong>Fotos y papeles</strong>. Se explican más abajo.
     </p>
+    <div class="truco">
+      <span class="truco-tit">Se escribe en la propia casilla</span>
+      <p>
+        Los datos y las fechas de los papeles se cambian pulsando en la casilla y
+        escribiendo: <strong>se guarda solo al salir de ella</strong>, y solo ese
+        dato. <strong>Editar</strong> abre el formulario entero, que es donde están
+        además el estado, la cita de ITV (día, hora y estación), una ITV aproximada
+        para cuando solo se sabe el año, la foto de portada y el
+        <strong>renting</strong>.
+      </p>
+    </div>
+    <p>
+      El bloque <strong>Renting</strong> del formulario es solo para un vehículo que
+      no es en propiedad: <strong>Cuota al mes (€)</strong>,
+      <strong>Desde</strong>, <strong>Hasta</strong> y <strong>Compañía</strong>.
+      Sin cuota no hay renting. Con él, las cuotas cuentan como su gasto en
+      <a href="cuentas.html#rentabilidad">Rentabilidad</a> y en Estadísticas, en
+      lugar de un precio de compra.
+    </p>
+
+    <h2 id="ficha-inventario">Un vehículo, una ficha</h2>
+    <p>
+      Un vehículo que se alquila en los presupuestos tiene además su ficha en
+      <a href="material.html#inventario">Inventario</a>, en el departamento de
+      vehículos. No son dos cosas: <strong>es la misma ficha vista desde dos
+      sitios</strong>.
+    </p>
+    <ul>
+      <li>Lo que comparten —nombre, código, matrícula, marca, modelo, año, precio,
+        estado, notas y renting— <strong>lo manda Flota</strong>. Si alguien lo
+        cambia desde Inventario, se guarda primero en el vehículo y vuelve
+        copiado.</li>
+      <li>Las <strong>fotos son las mismas</strong>: una que se sube en un lado
+        sale en el otro, quitarla la quita de los dos y la portada se
+        comparte.</li>
+      <li>Desde la ficha del vehículo, <strong>En el inventario</strong> lleva a
+        la suya; desde Inventario, <strong>Ficha del vehículo</strong> trae aquí,
+        que es donde están los papeles, el historial y la pegatina.</li>
+      <li>Un vehículo <strong>solo se da de baja desde Flota</strong>. En
+        Inventario no se puede.</li>
+    </ul>
 
     <h2 id="itv">ITV y seguro</h2>
     <p>
@@ -202,10 +267,13 @@
         <strong>ese día se bloquea en el calendario</strong> para que producción lo
         vea antes de reservar. Si el día ya estaba cogido por un rodaje, no se
         pisa.</li>
-      <li>Cuando pasa el día, la cita aparece en <a href="#tareas">Tareas / ITV</a>
-        para cerrarla con <strong>Apto</strong> o <strong>No apto</strong>.</li>
-      <li>Con <strong>Apto</strong>, Bulx pregunta hasta cuándo vale y propone un año
-        desde la cita. Con <strong>No apto</strong>, pregunta qué ha fallado.</li>
+      <li>Cuando pasa el día, el vehículo aparece en
+        <a href="#tareas">Tareas / ITV</a>, en la columna <strong>¿Pasó la
+        ITV?</strong>, para decir cómo fue.</li>
+      <li>Con <strong>Pasó</strong>, Bulx pregunta hasta cuándo vale y propone las
+        fechas de siempre (6 meses, 1 año, 2 años). Con <strong>No pasó</strong>,
+        pregunta qué ha fallado y deja pedir la siguiente cita en el mismo
+        paso.</li>
       <li>El resultado <strong>se escribe solo en el historial de servicio</strong>,
         con la fecha de la cita, los kilómetros y el centro. No hay que apuntarlo
         dos veces.</li>
@@ -213,11 +281,13 @@
     <p>
       Además de la ITV, la ficha lleva el <strong>seguro</strong> y la
       <strong>tarjeta de transporte</strong>. Las tres fechas alimentan los avisos de
-      Vehículos, el General de Flota, <a href="#taller">Mantenimiento</a> y la
+      Vehículos, el General de Flota, Tareas / ITV,
+      <a href="#taller">Mantenimiento</a> y la
       <a href="sistema.html#pantalla">pantalla de oficina</a>. Cuándo empieza a
-      avisar y cuándo se pone en rojo se decide en <strong>Ajustes → Flota →
+      avisar y cuándo se pone en rojo se decide en <strong>Ajustes › Flota ›
       Avisos de la flota</strong>: «Avisar con» (45 días si nadie lo cambia) y
-      «Urgente cuando falten».
+      «Urgente cuando falten». Y con un papel caducado, el vehículo
+      <a href="#no-sale">no puede salir</a>.
     </p>
     <div class="ojo">
       <span class="ojo-tit">Una fecha con un año imposible</span>
@@ -230,49 +300,56 @@
 
     <h2 id="documentos">Papeles, fotos e historial</h2>
     <p>
-      La pestaña <strong>Documentos / Fotos</strong> empieza por <strong>Los
-      papeles del coche</strong>: cuatro huecos fijos —<strong>Permiso de
-      circulación</strong>, <strong>Ficha técnica</strong>, <strong>ITV</strong> y
-      <strong>Seguro</strong>— que salen siempre, estén o no. Cada uno dice «Subido
-      el …» o «No está subido», con <strong>Ver</strong> y <strong>Subir</strong> o
-      <strong>Cambiar</strong>. Si falta alguno, lo dice debajo: sin la foto no se
-      pueden enseñar desde el móvil si te paran en carretera.
+      El panel <strong>Fotos y papeles</strong> de la ficha tiene tres partes:
+    </p>
+    <ul>
+      <li><strong>Las cuatro vistas</strong>: delantera, trasera, lateral izquierdo
+        y lateral derecho. Se pulsa la ranura y se elige la imagen; una nueva
+        sustituye a la anterior y la cruz la quita (Bulx pregunta antes, porque se
+        quita también de su ficha de inventario).</li>
+      <li>La <strong>Galería</strong>: las fotos sueltas —un desperfecto, un
+        detalle—, las que se hacen desde la app y las que se suben en su ficha de
+        Inventario.</li>
+      <li><strong>Papeles del coche</strong>: cuatro huecos fijos
+        —<strong>Permiso de circulación</strong>, <strong>Ficha técnica</strong>,
+        <strong>ITV</strong> y <strong>Seguro</strong>— que salen siempre, estén o
+        no. Cada uno dice «Subido el …» o «No está subido». Sin la foto no se
+        pueden enseñar desde el móvil si te paran en carretera.</li>
+    </ul>
+    <p>
+      <strong>Subir un documento</strong> añade cualquier otro papel: la póliza, el
+      parte de un golpe, una factura (PDF o imagen, hasta 12 MB). Cada uno se puede
+      ver, descargar o eliminar; eliminar pide nivel total en Flota.
     </p>
     <p>
-      Debajo, las <strong>fotos del vehículo por ranuras</strong>: <strong>Foto
-      delantera</strong>, <strong>Foto trasera</strong>, <strong>Lateral
-      izquierdo</strong> y <strong>Lateral derecho</strong>. Se pulsa la ranura y se
-      elige la imagen; una nueva sustituye a la anterior, y la cruz de la foto la
-      quita. Las fotos sueltas que se hacen desde la app —un desperfecto, un
-      detalle— van a la <strong>galería</strong> del vehículo, que se ve en la
-      ficha de la app.
+      El <strong>Historial de servicio</strong> es la vida del vehículo, por fecha.
+      Junta tres cosas:
     </p>
-    <p>
-      <strong>+ Subir documento</strong> añade cualquier otro papel: la póliza, el
-      parte de un golpe, una factura (PDF, imagen o Word). Cada uno se puede
-      <strong>Ver</strong>, <strong>Descargar</strong> o <strong>Eliminar</strong>;
-      eliminar pide nivel total en Flota.
-    </p>
-    <p>
-      El <strong>Historial servicio</strong> es la vida del vehículo.
-      <strong>+ Añadir entrada</strong> pide fecha, tipo, descripción, kilómetros,
-      coste y taller, y trae una <strong>plantilla rápida</strong> para lo de siempre
-      (cambio de aceite, revisión completa, ITV, ruedas, frenos…). Una entrada ya
-      escrita se puede <strong>Editar</strong> para corregirla; borrarla pide nivel
-      total. Las ITV entran aquí solas.
-    </p>
+    <ul>
+      <li>lo apuntado a mano: el <strong>+</strong> del panel pide fecha, tipo,
+        descripción, kilómetros, coste y taller, y trae una <strong>plantilla
+        rápida</strong> para lo de siempre (cambio de aceite, revisión completa,
+        ITV, ruedas, frenos…). Una entrada se puede <strong>Editar</strong>;
+        borrarla pide nivel total. Las ITV entran aquí solas;</li>
+      <li>las <strong>órdenes de taller</strong> de ese vehículo en
+        <a href="#taller">Mantenimiento</a>, que se abren allí (si tienes permiso
+        para verlas);</li>
+      <li>las <strong>citas de ITV y taller del calendario de flota</strong> del
+        último año y del que viene, con los días seguidos juntos.</li>
+    </ul>
 
     <h2 id="pegatina">La pegatina de la puerta</h2>
     <p>
       Cada vehículo tiene un QR para pegar en la puerta. Está en su ficha, en el
-      bloque <strong>Pegatina de la puerta</strong>, con tres botones:
+      panel <strong>Pegatina de la puerta</strong>, con tres botones:
       <strong>Ver e imprimir</strong>, <strong>Descargar el QR</strong> y
       <strong>Cambiar el código</strong>. Cambiarlo deja la pegatina vieja sin
       efecto y solo hay que reimprimir esa.
     </p>
     <p>
       Quien la escanea con el móvil <strong>no necesita cuenta en Bulx</strong>. Ve
-      quién tiene el vehículo y puede apuntar cuatro cosas:
+      quién tiene el vehículo, los rodajes que tiene en estas semanas y si hoy le
+      toca taller o ITV, y puede apuntar cuatro cosas:
     </p>
     <ul>
       <li><strong>Me lo llevo</strong> — a qué rodaje, quién es y, si lo sabe, hasta
@@ -287,16 +364,50 @@
     </ul>
     <p>
       Lo que se apunta llega a la ficha. Un parte sin cerrar sale arriba, en
-      «Tiene un parte sin cerrar», con el botón <strong>Ya está</strong>; cerrarlo
+      «Tiene un parte sin cerrar», con el botón para darlo por resuelto; cerrarlo
       no lo borra, solo lo saca de lo pendiente. El resto queda en <strong>Lo
       apuntado desde la pegatina</strong>. A quién se le manda un correo con cada
       movimiento se decide en
-      <a href="sistema.html#avisos-qr">Ajustes → Avisos por correo</a>.
+      <a href="sistema.html#avisos-qr">Ajustes › Avisos</a>.
     </p>
+    <p>
+      La pegatina de la puerta es una de las etiquetas de
+      <a href="material.html#fichas-qr">Códigos QR</a>: quien la lee con Bulx
+      abierto llega a <a href="material.html#escanear">Escanear</a> con el vehículo
+      ya leído.
+    </p>
+
+    <h2 id="no-sale">Cuando un vehículo no puede salir</h2>
+    <p>
+      Bulx no deja sacar por la pegatina ni por la app un vehículo que no debería
+      circular, y dice por qué:
+    </p>
+    <ul>
+      <li>la ITV, el seguro o la tarjeta de transporte <strong>caducados</strong>,
+        o que caducan antes de la fecha de vuelta;</li>
+      <li>un parte abierto de «<em>no, está parado</em>»;</li>
+      <li>una orden de taller de prioridad <strong>Crítica</strong> sin
+        cerrar.</li>
+    </ul>
+    <p>
+      Solo quien lleva la flota (<strong>nivel total en Flota</strong>) puede
+      sacarlo igualmente, y tiene que escribir por qué: esa salida queda apuntada
+      como forzada, con su nombre. Los vehículos que no pueden salir se cuentan
+      aparte de los libres en el Inicio, en Flota y en el calendario de reservas.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Lo que la app manda dos veces se hace una</span>
+      <p>
+        Si un conductor pulsa dos veces o la app reintenta por mala cobertura, la
+        salida, el parte o la avería se apuntan una sola vez. Y la app ya no pisa
+        sin avisar los días que un vehículo tiene para otro rodaje o para el
+        taller.
+      </p>
+    </div>
 
     <h2 id="general">El General de Flota</h2>
     <p>
-      <strong>Flota → General.</strong> La portada de la flota. Debajo del título,
+      <strong>Flota › General.</strong> La portada de la flota. Debajo del título,
       una línea con cuántos vehículos hay, cuántos están libres hoy y cuántos se
       han reservado este mes. Después, cuatro tarjetas que llevan a su sitio:
     </p>
@@ -306,41 +417,49 @@
       <li><strong>Alertas legales</strong> — ITV y seguros caducados y a 30 días, y
         las citas por cerrar;</li>
       <li><strong>Taller y averías</strong> — lo que está en el taller y los partes
-        sin cerrar;</li>
+        sin cerrar, con aviso de los que están parados por un parte. Lleva a
+        Mantenimiento;</li>
       <li><strong>Documentación</strong> — cuántos tienen todos los papeles
         escaneados.</li>
     </ul>
     <p>
       Luego, el mismo <a href="#calendario">calendario de flota</a> en pequeño, con
       <strong>Abrir en grande</strong>. Y dos columnas con lo que hay que hacer:
-      <strong>ITV y documentación</strong> —cada vencimiento con su botón:
-      <strong>Pedir cita</strong>, <strong>Apuntar cita</strong>, <strong>Cerrar
-      cita</strong> o <strong>Subir documento</strong>, y debajo los papeles sin
-      escanear— y una caja con dos pestañas: <strong>Partes de avería</strong>, lo
-      que apuntan los conductores desde la pegatina, con <strong>Ver parte</strong>
-      y <strong>Mandar a taller</strong>; y <strong>Más utilizados</strong>, los
-      vehículos que más días han estado en rodaje, <strong>Este año</strong> o
-      <strong>Siempre</strong>. Pulsar uno abre su ficha.
     </p>
+    <ul>
+      <li><strong>ITV y documentación</strong> — cada vencimiento con su botón:
+        <strong>Pedir cita</strong>, <strong>Apuntar cita</strong>,
+        <strong>Cerrar cita</strong> o <strong>Subir documento</strong>, que abre
+        la ficha del vehículo para subir el papel. Debajo, los <strong>papeles
+        sin escanear</strong>;</li>
+      <li>una caja con dos pestañas: <strong>Partes de avería</strong>, lo que
+        apuntan los conductores desde la pegatina —en rojo los que son
+        <strong>Grave</strong> o <strong>Parado</strong>—, con <strong>Ver
+        parte</strong> y <strong>Mandar a taller</strong> (abre una orden de
+        Mantenimiento ya rellena); y <strong>Más utilizados</strong>, los
+        vehículos que más días han estado en rodaje, <strong>Este año</strong> o
+        <strong>Siempre</strong>. Pulsar uno abre su ficha.</li>
+    </ul>
 
     <h2 id="calendario">El calendario de flota</h2>
     <p>
-      <strong>Flota → Calendario de Flota.</strong> Una fila por vehículo y una
-      barra por cada reserva. <strong>Aquí es donde se decide de verdad quién tiene
-      cada coche.</strong> Producción y flota miran el mismo sitio al mismo tiempo,
-      y lo que reserva uno lo ve el otro.
+      <strong>Flota › Calendario de Flota.</strong> Una fila por vehículo y una
+      barra por cada reserva. <strong>Aquí es donde se decide quién tiene cada
+      coche cada día.</strong> Producción y flota miran el mismo sitio al mismo
+      tiempo, y lo que reserva uno lo ve el otro.
     </p>
-    <p>Arriba, de izquierda a derecha:</p>
+    <p>Arriba, el menú de sección:</p>
     <ul>
-      <li><strong>Día / Semana / Mes</strong> — cuánto se ve de una vez (diez días,
-        cuatro semanas o tres meses). Se recuerda la última que usaste;</li>
+      <li><strong>Día / Semana / Mes</strong> como pestañas — cuánto se ve de una
+        vez (diez días, cuatro semanas o tres meses). Se recuerda la última que
+        usaste;</li>
       <li><strong>‹ Hoy ›</strong> y el periodo que estás mirando. Las flechas del
         teclado también mueven el calendario, y en un trackpad basta con deslizar a
         los lados;</li>
       <li>un filtro por tipo —<strong>Todos los vehículos</strong>, furgonetas,
-        camiones, turismos…— y el buscador, que encuentra un vehículo, una matrícula
-        o un proyecto;</li>
-      <li><strong>+ Nueva reserva</strong>.</li>
+        camiones, turismos…— en su ventanita, y el buscador, que encuentra un
+        vehículo, una matrícula o un proyecto;</li>
+      <li><strong>+ Nueva reserva</strong>, en amarillo.</li>
     </ul>
     <p>
       La leyenda dice qué es cada color: <strong>Confirmado</strong>,
@@ -348,21 +467,23 @@
       <strong>Terminado</strong>. Cada reserva de un rodaje va en el color del
       proyecto y, si cabe, con el conductor escrito dentro. A la izquierda de cada
       fila van el nombre, la matrícula y los avisos que impiden salir: «ITV
-      caducada», «ITV en 12 d», «Seguro vencido». Pulsar el nombre abre la ficha.
+      caducada», «ITV en 12 d», «Seguro vencido», o el estado si está en el
+      taller. Pulsar el nombre abre la ficha.
     </p>
     <div class="ojo">
-      <span class="ojo-tit">Lo que se reserva aquí aparece en cuatro sitios a la vez</span>
+      <span class="ojo-tit">Reservar no mete el vehículo en el proyecto</span>
       <p>
-        Al dar un vehículo a un proyecto, entra solo en
-        <a href="proyectos.html#flota">la flota de ese proyecto</a>, con su
-        conductor, y lo usan las <a href="#salidas">salidas</a>, las revisiones y
-        la pantalla de la oficina. Si se le quitan todos los días, sale de la flota
-        del proyecto.
+        Lo que se reserva aquí lo ven al momento el calendario de reservas, el
+        General, las <a href="#salidas">salidas</a> y revisiones, Tareas / ITV y la
+        pantalla de la oficina. Pero <strong>no toca la flota del
+        proyecto</strong>: reservar días ya no añade el vehículo a la pestaña
+        Flota del proyecto, ni quitarlos lo saca, ni cambia su conductor.
       </p>
       <p>
-        Al revés no funciona: un vehículo añadido a mano en la ficha del proyecto
-        <em>no genera días</em> aquí, y el calendario tampoco lo quita. El
-        calendario manda.
+        La flota de un proyecto se lleva desde el propio proyecto, en
+        <a href="proyectos.html#flota">su pestaña Flota</a>, donde además se decide
+        si se cobra. Si las reservas, el material y el presupuesto aceptado no
+        cuadran, el proyecto lo avisa.
       </p>
     </div>
 
@@ -370,8 +491,10 @@
     <ol class="pasos">
       <li><strong>Arrastra</strong> sobre un hueco de la fila del vehículo —o pulsa
         un solo día—. También vale <strong>+ Nueva reserva</strong>.</li>
-      <li>Se abre un panel a la derecha, «Reservar un vehículo», con el vehículo y
-        las fechas ya puestos. Se pueden cambiar.</li>
+      <li>Se abre un panel a la derecha, «Reservar vehículos», con el vehículo y
+        las fechas ya puestos. Se pueden cambiar, y se pueden <strong>marcar
+        varios vehículos</strong> para reservarlos a la vez en las mismas
+        fechas.</li>
       <li>En <strong>Para qué</strong>, elige el proyecto. Salen agrupados en
         <strong>En marcha</strong> y <strong>Previstos</strong>; los terminados
         no se ofrecen.</li>
@@ -396,13 +519,14 @@
       Un vehículo puede estar ocupado sin ir a ningún rodaje. En <strong>Para
       qué</strong>, al final, está el grupo <strong>Sin proyecto</strong> con
       <strong>ITV</strong> y <strong>Taller / mantenimiento</strong>. Esos días se
-      pintan como una barra de <strong>ITV / taller</strong>, con una llave inglesa:
-      no dicen «este coche sale», dicen «este coche no sale».
+      pintan como una barra de <strong>ITV / taller</strong>: no dicen «este coche
+      sale», dicen «este coche no sale».
     </p>
     <p>
       Una cita apuntada con <a href="#itv">Apuntar ITV</a> crea sola su día de ITV.
       La fecha de validez de la ficha, en cambio, no pinta nada: se ve como aviso
-      en la fila del vehículo.
+      en la fila del vehículo. Desde Tareas / ITV, <strong>Ver</strong> lleva a
+      la fila y al día en el calendario, y lo marca un momento.
     </p>
     <div class="ojo">
       <span class="ojo-tit">Bloquear es cosa de flota</span>
@@ -451,11 +575,16 @@
             <td>Vehículos, Tareas / ITV, el General y los calendarios. Además, bloquear por ITV o taller.</td>
             <td>Flota</td>
           </tr>
+          <tr>
+            <td><strong>Salidas y revisiones</strong></td>
+            <td>Las fotos de salida y entrada. Es el área de los conductores.</td>
+            <td>Conductores</td>
+          </tr>
         </tbody>
       </table>
     </div>
     <p>
-      En <a href="personas.html#permisos">Sistema → Crew</a>, la plantilla
+      En <a href="personas.html#permisos">Crew</a>, la plantilla
       <strong>Producción</strong> ya lleva el calendario compartido, y la de
       <strong>Responsable de flota</strong> lleva las dos áreas. Para alguien de
       fuera que solo tenga que reservar, hay un
@@ -465,9 +594,8 @@
 
     <h2 id="calendario-produccion">El calendario de reservas</h2>
     <p>
-      <strong>Producción → Calendario</strong> (la pantalla se llama
-      <strong>Calendario de reservas</strong>). A producción no le importan los
-      camiones: le importan las <strong>Vitos</strong> y los
+      <strong>Producción › Calendario de reservas.</strong> A producción no le
+      importan los camiones: le importan las <strong>Vitos</strong> y los
       <strong>espacios</strong> —oficinas, vestuario y maquillaje, estudio,
       talleres—. Esta pantalla es eso, en un solo calendario, y funciona igual que
       el de flota: las mismas barras, el mismo panel, Día / Semana / Mes.
@@ -477,8 +605,8 @@
       <p>
         Los vehículos que se reservan aquí se guardan donde los guarda Flota, así que
         una Vito reservada desde producción aparece al momento en el calendario de
-        flota, en el General, en la ficha del proyecto, en Salidas y en la pantalla
-        de la oficina. Y al contrario.
+        flota, en el General, en Salidas y en la pantalla de la oficina. Y al
+        contrario.
       </p>
     </div>
     <p>Lo que tiene de distinto:</p>
@@ -488,9 +616,9 @@
         <strong>Vehículos y espacios</strong>, <strong>Solo vehículos</strong> y
         <strong>Solo espacios</strong>;</li>
       <li>solo salen los vehículos que se hayan <strong>añadido al
-        calendario</strong> —las Vitos, si nadie ha tocado la lista—. El botón
-        <strong>Todos los vehículos</strong> trae la flota entera un momento, sin
-        cambiar la lista;</li>
+        calendario</strong> —las Vitos, si nadie ha tocado la lista—. En
+        <strong>Más</strong>, <strong>Todos los vehículos</strong> trae la flota
+        entera un momento, sin cambiar la lista;</li>
       <li>en un espacio, el dato opcional es <strong>Quién lo usa</strong> —una
         persona o un departamento— en vez del conductor;</li>
       <li>un espacio puede reservarse por día entero o con <strong>mañana y tarde
@@ -501,13 +629,13 @@
     <div class="ojo">
       <span class="ojo-tit">Lo que sale en el calendario lo eliges tú</span>
       <p>
-        <strong>Añadir al calendario</strong> abre un buscador sobre los vehículos y
-        las fichas de <a href="material.html#inventario">Material</a> que aún no
-        están dentro. Un vehículo añadido pasa a salir aquí; una ficha de Material
-        —una oficina, una sala— se convierte en un espacio reservable
+        <strong>Más › Añadir al calendario</strong> abre un buscador sobre los
+        vehículos y las fichas de <a href="material.html#inventario">Material</a>
+        que aún no están dentro. Un vehículo añadido pasa a salir aquí; una ficha
+        de Material —una oficina, una sala— se convierte en un espacio reservable
         <em>enlazado</em> a ella: no se duplica, y si en el inventario la renombran,
-        aquí cambia sola. Antes de añadir se puede marcar <strong>Separar mañana y
-        tarde</strong>.
+        aquí cambia sola. Antes de añadir se puede marcar que se separen mañana y
+        tarde.
       </p>
       <p>
         Mientras nadie toque la lista, salen las Vitos. En cuanto se añade o se
@@ -515,23 +643,23 @@
       </p>
     </div>
     <ol class="pasos">
-      <li><strong>+ Espacio a mano</strong> es para lo que no existe en Material:
-        nombre, grupo, capacidad (pax) y si se separa mañana y tarde. El grupo
-        agrupa las filas, así que conviene reutilizar los que ya existan.</li>
+      <li><strong>Más › + Espacio a mano</strong> es para lo que no existe en
+        Material: nombre, grupo, capacidad (pax) y si se separa mañana y tarde. El
+        grupo agrupa las filas, así que conviene reutilizar los que ya
+        existan.</li>
       <li>Para reservar, arrastra sobre la fila y elige el proyecto, igual que en
         el <a href="#calendario-reservar">calendario de flota</a>.</li>
       <li>El menú de cada fila —pulsando el nombre o con el <strong>botón
-        derecho</strong>— cambia cómo se reserva (<strong>Separar mañana y
-        tarde</strong> o <strong>Juntar en un solo día</strong>; las reservas que ya
-        había se convierten, no se pierden), el nombre, el grupo, o quita el
-        recurso del calendario. En un vehículo, abre su ficha o lo quita de este
-        calendario sin tocar sus reservas. Un espacio que viene de Material no se
-        borra del inventario.</li>
+        derecho</strong>— cambia cómo se reserva (separar mañana y tarde o juntar
+        en un solo día; las reservas que ya había se convierten, no se pierden), el
+        nombre, el grupo, o quita el recurso del calendario. En un vehículo, abre
+        su ficha o lo quita de este calendario sin tocar sus reservas. Un espacio
+        que viene de Material no se borra del inventario.</li>
     </ol>
 
     <h2 id="salidas">Salidas y revisiones</h2>
     <p>
-      <strong>Flota → Salidas y revisiones.</strong> La revisión es la
+      <strong>Flota › Salidas y revisiones.</strong> La revisión es la
       <strong>foto del estado</strong> de un vehículo al salir y al volver. Sirve para
       reclamar un daño con pruebas, así que se hace en serio. Arriba, dos botones
       grandes: <strong>Me llevo un vehículo</strong> (fotos de salida) y
@@ -559,7 +687,7 @@
     </p>
     <p>
       Arriba de la pantalla está <strong>el parte del día</strong>: cuántos
-      vehículos tiene hoy el calendario de rodaje, cuántos han fichado y cuáles
+      vehículos tiene hoy el calendario de flota, cuántos han fichado y cuáles
       siguen <strong>sin parte de salida</strong>, que es a quien hay que llamar.
       También avisa de los que están fuera sin estar en el calendario. Quien lleva
       la flota ve además el historial, con filtros por tipo y por estado:
@@ -577,32 +705,39 @@
 
     <h2 id="tareas">Tareas / ITV</h2>
     <p>
-      <strong>Flota → Tareas / ITV.</strong> Arriba va el <strong>panel de
-      ITV</strong>, con su botón <strong>Apuntar ITV</strong>. Reúne todo lo que hay
-      pendiente en cinco grupos:
+      <strong>Flota › Tareas / ITV.</strong> Arriba va el <strong>tablero de la
+      ITV</strong>, pensado para que quien lleva el taller vea de un vistazo qué
+      toca hoy, sin bajar.
     </p>
-    <ul>
-      <li><strong>Sin cita apuntada</strong> — las que ya caducaron o están a punto y
-        nadie ha pedido hora. Si ya caducó, se puede decir <strong>Sí, la
-        pasó</strong> o <strong>No la pasó</strong>; si no, <strong>Apuntar
-        cita</strong>;</li>
-      <li><strong>Ya ha pasado el día</strong> — citas cuyo día ya pasó, para
-        cerrarlas con <strong>Apto</strong> o <strong>No apto</strong>;</li>
-      <li><strong>Bloqueado en el calendario y ya pasó</strong> — días de ITV
-        pintados que nadie ha cerrado;</li>
-      <li><strong>Apuntadas</strong> — las citas por venir, con
-        <strong>Cambiar</strong> y <strong>Anular</strong>;</li>
-      <li><strong>Días bloqueados en el calendario</strong> — ITV y taller, con
-        <strong>Ver en el calendario</strong> y <strong>Quitar</strong>.</li>
-    </ul>
+    <p>
+      Primero, una franja de resumen: <strong>ITV de la flota</strong> con cuántos
+      vehículos la tienen en regla («14 / 29 · en regla 48 %»), una barra con un
+      tramo por vehículo en su color —en regla, caduca pronto, caducada, sin
+      fecha—, cuántos piden algo y el botón <strong>Apuntar ITV</strong>. Debajo,
+      cuatro columnas, una por lo que pide cada vehículo:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Columna</th><th>Qué hay</th><th>Qué se hace</th></tr></thead>
+        <tbody>
+          <tr><td><strong>¿Pasó la ITV?</strong></td><td>Citas cuyo día ya pasó y días de ITV del calendario que nadie ha cerrado.</td><td><strong>Pasó</strong> (y hasta cuándo vale) o <strong>No pasó</strong> (qué falló y, si quieres, la siguiente cita).</td></tr>
+          <tr><td><strong>Caducadas sin cita</strong></td><td>ITV vencidas y sin hora pedida. No deberían salir.</td><td><strong>Pedir cita</strong>, o «¿Ya fue?» <strong>Sí</strong> / <strong>No pasó</strong>.</td></tr>
+          <tr><td><strong>Caducan pronto</strong></td><td>Las que vencen dentro de los días de aviso.</td><td><strong>Pedir cita</strong>.</td></tr>
+          <tr><td><strong>Próximas</strong></td><td>Las citas apuntadas y, debajo, los días de ITV y taller del calendario.</td><td><strong>Cambiar</strong> o <strong>Anular</strong> la cita; <strong>Ver</strong> o <strong>Quitar</strong> el día bloqueado.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Al decir que pasó, la fila se pone verde, se pliega y el contador de arriba
+      sube.
+    </p>
     <div class="ojo">
       <span class="ojo-tit">Esta pantalla y el calendario van de la mano</span>
       <ul>
         <li><strong>Apuntar una cita bloquea el día</strong> en el calendario
           compartido. Si el día ya estaba cogido por un rodaje, no se pisa;</li>
-        <li>decir <strong>«apto»</strong> o <strong>«sí, la pasó»</strong> quita del
-          calendario los días de ITV <em>que ya han pasado</em>. Los de mañana en
-          adelante se quedan;</li>
+        <li>decir que <strong>pasó</strong> quita del calendario los días de ITV
+          <em>que ya han pasado</em>. Los de mañana en adelante se quedan;</li>
         <li><strong>anular una cita</strong> se lleva su bloqueo, para que no quede un
           día marcado como ITV sin ninguna ITV detrás.</li>
       </ul>
@@ -617,18 +752,23 @@
 
     <h2 id="taller">Mantenimiento</h2>
     <p>
-      En la barra lateral está dentro del grupo <strong>Material</strong>, pero sirve
-      igual para vehículos, material e IT: es el sitio de las <strong>órdenes de
-      taller</strong>. La abre quien tenga Flota o Material. Arriba, las cifras:
-      órdenes abiertas, en taller, esperando pieza, fuera de plazo, ITV vencidas y
-      el gasto del mes y del año. Debajo, tres pestañas:
+      <strong>Mantenimiento</strong> está arriba del todo en la barra lateral, con
+      su contador de pendientes. Sirve igual para vehículos, material e IT: es el
+      sitio de las <strong>órdenes de taller</strong>. La abre quien tenga Flota o
+      Material.
+    </p>
+    <p>
+      Arriba, el menú de sección con tres pestañas, y debajo las cifras en una
+      franja: órdenes abiertas, en taller, esperando pieza, fuera de plazo, ITV
+      vencidas y el gasto del mes y del año.
     </p>
     <ul>
-      <li><strong>Órdenes</strong> — el trabajo abierto y su historial, con buscador,
-        filtros por tipo y por activo, y <strong>Activas</strong>,
-        <strong>Abiertas</strong>, <strong>En taller</strong>, <strong>Esperando
-        pieza</strong>, <strong>Cerradas</strong> o <strong>Todas</strong>. Doble
-        clic abre la orden;</li>
+      <li><strong>Órdenes</strong> — el trabajo abierto y su historial. Una sola
+        barra: el buscador (vehículo, avería o taller) y <strong>Filtros</strong>,
+        con el estado (<strong>Activas</strong>, <strong>Abiertas</strong>,
+        <strong>En taller</strong>, <strong>Esperando pieza</strong>,
+        <strong>Cerradas</strong> o <strong>Todas</strong>), el tipo de trabajo y
+        el tipo de activo. Doble clic abre la orden;</li>
       <li><strong>Vencimientos</strong> — la ITV, el seguro y la tarjeta de transporte
         que caducan pronto o ya han caducado, con <strong>Abrir orden</strong> y
         <strong>Ver ficha</strong>;</li>
@@ -651,18 +791,58 @@
     <p>
       Una orden <strong>En taller</strong> o <strong>Esperando pieza</strong> deja el
       activo como no disponible, y sale en Parados ahora. Al cerrarla, vuelve a
-      estar libre. Dentro de cada orden se van añadiendo notas de seguimiento.
-      Lo que se gasta en las órdenes es lo que sale en
-      <a href="presupuestos.html#economia">Economía</a> como gasto de taller.
+      estar libre. Una orden <strong>Crítica</strong> sin cerrar impide además que
+      salga (ver <a href="#no-sale">Cuando un vehículo no puede salir</a> y, para
+      el material, <a href="material.html#mantenimiento">Mantenimiento y
+      avisos</a>). Dentro de cada orden se van añadiendo notas de seguimiento, y
+      las de un vehículo salen en su <a href="#documentos">historial de
+      servicio</a>. Lo que se gasta en las órdenes es el gasto de taller que
+      cuentan <a href="cuentas.html#economia">Economía</a> y Estadísticas.
+    </p>
+
+    <h2 id="numeros">Cuánto trabaja cada vehículo</h2>
+    <p>
+      Las cifras de uso de la flota están en
+      <a href="cuentas.html#estadisticas">Estadísticas › Vehículos</a>: días en
+      rodaje, ocupación, rodajes, kilómetros de las salidas con revisión, daños,
+      días parados, taller, renting, conductores y clientes, con el periodo que
+      elijas. Al pulsar un vehículo se ve su detalle.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Lo que cuenta son los días</span>
+      <p>
+        En cada rodaje, los días de un vehículo son lo mayor entre los días
+        marcados en el calendario de flota y lo que dicen el cierre del rodaje, el
+        presupuesto aceptado o el material del proyecto (unidades × días). Solo
+        cuentan los días del periodo que ya han pasado. La ficha del vehículo en
+        Estadísticas dice de dónde sale cada día.
+      </p>
+    </div>
+    <p>
+      Quien tiene Economía y puede ver precios ve además <strong>Lo que ha
+      ganado</strong> cada vehículo: sus días en rodaje por la tarifa diaria de su
+      ficha, menos el descuento de cada rodaje, y <strong>Le queda</strong>,
+      después de restar el taller y el renting del periodo. Sale rodaje a rodaje,
+      y los vehículos que han salido sin tarifa salen aparte: conviene ponérsela
+      en la ficha. <strong>Abrir la ficha del vehículo</strong> lleva a su ficha de
+      Flota.
+    </p>
+    <p>
+      En el Inicio, la tarjeta <strong>Días de vehículo</strong> cuenta los días
+      de las últimas cuatro semanas frente a las cuatro anteriores y abre el
+      calendario de flota. Al acabar un rodaje, la flota también se cierra: en los
+      <a href="cuentas.html#cierres">cierres de rodaje</a>, el departamento de
+      vehículos sale como <strong>Flota</strong>. Y si un vehículo se paga solo o
+      no se ve en <a href="cuentas.html#rentabilidad">Rentabilidad</a>.
     </p>
 
     <h2 id="borrar">Dar de baja un vehículo</h2>
     <p>
       Requiere nivel <strong>total</strong> en Flota, y se hace con
-      <strong>Borrar</strong> en la fila o en el menú del botón derecho. Si el
-      vehículo está en algún proyecto en curso o tiene días futuros en el
-      calendario, la aplicación <strong>no lo borra sin más</strong>: te lo dice y
-      te da dos salidas.
+      <strong>Borrar</strong> en la fila, en el menú del botón derecho o con
+      <strong>Eliminar</strong> en la ficha. Si el vehículo está en algún proyecto
+      en curso o tiene días futuros en el calendario, la aplicación <strong>no lo
+      borra sin más</strong>: te dice en qué está y te da dos salidas.
     </p>
     <ul>
       <li><strong>Poner un sustituto</strong>: los días del calendario y las líneas de
@@ -673,10 +853,10 @@
     </ul>
     <p>
       Al borrar se limpian sus días de calendario, sus asignaciones a proyectos y
-      los artículos de inventario que colgaban de él. <strong>Las revisiones no se
-      tocan</strong>: son pruebas de estado y siguen valiendo aunque el vehículo se
-      haya vendido. Si solo va a estar parado una temporada, no hace falta borrarlo:
-      basta con mandarlo al taller o ponerle el estado Baja.
+      su ficha de Inventario. <strong>Las revisiones no se tocan</strong>: son
+      pruebas de estado y siguen valiendo aunque el vehículo se haya vendido. Si
+      solo va a estar parado una temporada, no hace falta borrarlo: basta con
+      mandarlo al taller o ponerle el estado Baja.
     </p>
 
     <h2 id="app">Desde el iPhone y el iPad</h2>
@@ -701,7 +881,7 @@
       abre su ficha. El mapa sigue los filtros de la lista.
     </p>
     <p>
-      La base se pone en la web, en <strong>Ajustes → Flota → Base de la
+      La base se pone en la web, en <strong>Ajustes › Flota › Base de la
       flota</strong> (latitud y longitud, o <strong>Usar dónde estoy ahora</strong>),
       o desde la propia app escribiendo la dirección. Las dos cosas son de quien
       lleva los ajustes de la casa.
@@ -725,11 +905,13 @@
     <p>
       Al final se elige si es para <strong>un rodaje</strong> (con conductor o quién
       lo usa), un <strong>bloqueo</strong> —taller o ITV en vehículos, no disponible
-      en espacios— o dejarlo <strong>libre</strong>, y se confirma deslizando. En el
-      primer paso está también el <strong>Calendario general</strong>: todo lo
-      reservado, mes a mes, con los filtros Todo, Vehículos y Espacios. Tocar un día
-      enseña lo que hay cogido y lo que queda libre, y tocar una reserva permite
-      cambiarla. Los espacios nuevos se crean en la web.
+      en espacios— o dejarlo <strong>libre</strong>, y se confirma deslizando. Si
+      las fechas pisan días que el vehículo ya tiene para otro rodaje o para el
+      taller, la app avisa antes de guardar. En el primer paso está también el
+      <strong>Calendario general</strong>: todo lo reservado, mes a mes, con los
+      filtros Todo, Vehículos y Espacios. Tocar un día enseña lo que hay cogido y lo
+      que queda libre, y tocar una reserva permite cambiarla. Los espacios nuevos
+      se crean en la web.
     </p>
 
     <h3>La ficha en la app</h3>
@@ -767,14 +949,15 @@
       su vehículo —el que tiene fuera o el que le da el calendario—, hace las
       <strong>fotos de salida</strong> y <strong>de entrada</strong>, pulsa
       <strong>Me lo llevo</strong> (para un rodaje o para la casa) y <strong>Lo
-      devuelvo</strong>, da un parte si algo va mal y enseña los papeles. No ve el
-      resto de la flota ni nada de dinero. Quien tiene más permisos encuentra
-      <strong>Mi vehículo</strong> en el Menú.
+      devuelvo</strong>, da un parte si algo va mal y enseña los papeles. Si el
+      vehículo <a href="#no-sale">no puede salir</a>, la app se lo dice y no le
+      deja llevárselo. No ve el resto de la flota ni nada de dinero. Quien tiene
+      más permisos encuentra <strong>Mi vehículo</strong> en el Menú.
     </p>
 
     <a class="siguiente" href="material.html">
       <span class="siguiente-et">Siguiente</span>
-      <span class="siguiente-nom">05 · Material</span>
+      <span class="siguiente-nom">06 · Material</span>
     </a>
 
     <div class="pie">

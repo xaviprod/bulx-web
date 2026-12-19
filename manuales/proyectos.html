@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="El proyecto en Bulx: ficha, subproyectos, contactos de producción, equipo de rodaje, material y flota asignada.">
+<meta name="description" content="El proyecto en Bulx: TVC o Film, la ficha con sus partes, el material, Finanzas, la flota, el chat del rodaje y los cierres.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
 <title>Proyectos · Manuales de Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/proyectos.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bulx.es/manuales/proyectos.html">
 <meta property="og:title" content="Proyectos · Manuales de Bulx">
-<meta property="og:description" content="El proyecto en Bulx: ficha, subproyectos, contactos de producción, equipo de rodaje, material y flota asignada.">
+<meta property="og:description" content="El proyecto en Bulx: TVC o Film, la ficha con sus partes, el material, Finanzas, la flota, el chat del rodaje y los cierres.">
 <meta property="og:image" content="https://bulx.es/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,10 +34,10 @@
     <ol>
       <li><a href="#lista">La lista</a></li>
       <li><a href="#crear">Crear un proyecto</a></li>
+      <li><a href="#tvc-film">TVC o Film</a></li>
       <li><a href="#ficha">La ficha</a></li>
-      <li><a href="#roles">Los tres roles de producción</a></li>
-      <li><a href="#subproyectos">Subproyectos</a></li>
-      <li><a href="#contactos">Contactos</a></li>
+      <li><a href="#estados">Los estados</a></li>
+      <li><a href="#subproyectos">Las partes del rodaje</a></li>
       <li><a href="#material">Material del proyecto</a></li>
       <li><a href="#finanzas">Finanzas</a></li>
       <li><a href="#flota">La flota del proyecto</a></li>
@@ -45,6 +45,7 @@
       <li><a href="#equipo">Equipo de rodaje</a></li>
       <li><a href="#calendario">El calendario de proyectos</a></li>
       <li><a href="#chat">El chat del rodaje</a></li>
+      <li><a href="#cierres">Después del rodaje: los cierres</a></li>
       <li><a href="#app">En el iPhone y el iPad</a></li>
       <li><a href="#finalizar">Finalizar un proyecto</a></li>
       <li><a href="#borrar">Borrar un proyecto</a></li>
@@ -57,198 +58,295 @@
     <h1>Proyectos</h1>
     <p class="entradilla">
       El proyecto es el rodaje, y de él cuelga todo lo demás: el material que
-      lleva, los coches, la gente y el dinero. Si algo no aparece donde esperas,
-      casi siempre es que está colgado de otro proyecto o de otro subproyecto.
+      lleva, los coches, la gente y el dinero. El camino es siempre el mismo:
+      <strong>Material → Presupuesto → PDF</strong>. Si algo no aparece donde
+      esperas, casi siempre es que está en otra parte del rodaje.
     </p>
 
     <h2 id="lista">La lista</h2>
     <p>
-      <strong>Producción → Proyectos.</strong> Arriba a la derecha,
-      <strong>+ Nuevo proyecto</strong>. Debajo, una sola barra: qué proyectos ves
-      —<strong>En marcha</strong>, <strong>Anteriores</strong> (los finalizados) o
-      <strong>Calendario</strong>—, el buscador (proyecto, cliente o line
-      producer), <strong>Más filtros</strong> y la vista, en tarjetas o en tabla.
-      En En marcha sale además un calendario plegable con los próximos tres meses y
-      un enlace a <strong>Ver completo</strong>.
+      <strong>Producción › Proyectos.</strong> Arriba a la derecha,
+      <strong>+ Nuevo proyecto</strong>. Debajo, el menú de la sección: tres
+      pestañas —<strong>En marcha</strong>, <strong>Anteriores</strong> (los
+      finalizados) y <strong>Calendario</strong>—, el buscador (proyecto o
+      cliente), <strong>Filtros</strong> y la vista, en tarjetas o en tabla. En En
+      marcha sale además un calendario plegable con lo que viene y un enlace a
+      <strong>Ver completo</strong>.
     </p>
     <p>
       Cada proyecto es una <strong>tarjeta</strong> con su color, el cliente, el
       estado, en qué punto está (empieza el…, N días restantes, debía terminar
-      hace…), la barra de fechas, el line producer y los contadores de material,
-      vehículos, personas e importe presupuestado (el importe, solo si puedes ver
+      hace…), la barra de fechas y los contadores de material, vehículos,
+      personas e importe presupuestado (el importe, solo si puedes ver
       presupuestos). <strong>Pulsar la tarjeta abre el proyecto</strong>; es lo
       único que hace. Editar, Finalizar y Eliminar están en el menú del botón
-      derecho, y Editar y Finalizar también en la vista de tabla.
+      derecho, y Editar y Finalizar también en la vista de tabla, que lleva lo
+      presupuestado de cada proyecto.
     </p>
     <p>
-      «Más filtros» cruza año, estado, orden y un criterio que es el que de verdad
-      se usa: <strong>con o sin flota asignada</strong>, con equipo o con
+      <strong>Filtros</strong> abre una ventanita con el año, el estado, el orden y
+      <strong>Solo los que…</strong>: con o sin flota asignada, con equipo o con
       presupuestos. Sirve para la pregunta «¿a qué rodaje le falta todavía ponerle
-      coches?».
+      coches?». Lo que pones sale como etiquetas con su ×.
     </p>
 
     <h2 id="crear">Crear un proyecto</h2>
     <p>
-      <strong>+ Nuevo proyecto</strong> abre una página propia con cinco bloques y, a
-      la derecha, la tarjeta del proyecto <strong>tal como va a quedar</strong>, que
-      cambia con cada cosa que escribes.
+      <strong>+ Nuevo proyecto</strong> abre una página propia con cuatro bloques y,
+      a la derecha, la tarjeta del proyecto <strong>tal como va a quedar</strong>,
+      que cambia con cada cosa que escribes.
     </p>
     <div class="tabla-caja">
       <table>
         <thead><tr><th>Bloque</th><th>Qué se pone</th></tr></thead>
         <tbody>
-          <tr><td>1 · Lo básico</td><td>El nombre (lo único obligatorio), el cliente (sugiere los de otros proyectos) y el color con el que se verá en toda la web.</td></tr>
+          <tr><td>1 · Lo básico</td><td>El nombre, <a href="#tvc-film">TVC o Film</a> (los dos obligatorios), el cliente (opcional; sugiere los de otros proyectos) y el color con el que se verá en toda la web.</td></tr>
           <tr><td>2 · Fechas</td><td>Inicio y fin previsto, con atajos: empieza hoy, el lunes que viene, 1 o 2 semanas, 1 mes. Sale el recuento de días.</td></tr>
-          <tr><td>3 · Equipo de producción</td><td>Line Producer, Production Manager y Production Coordinator con su correo. Al escribir el nombre de alguien de otro proyecto, su correo viene solo.</td></tr>
-          <tr><td>4 · Departamentos</td><td>Las ramas del árbol de Material como fichas que se encienden. Cada una se crea como subproyecto a la vez que el proyecto.</td></tr>
-          <tr><td>5 · Notas</td><td>Lo que conviene que sepa quien abra el proyecto.</td></tr>
+          <tr><td>3 · Departamentos</td><td>Opcional, y sale <strong>sin nada marcado</strong>. Si no lo sabes, no marques nada: al añadir material, cada cosa va sola a la parte de su departamento.</td></tr>
+          <tr><td>4 · Notas</td><td>Lo que conviene que sepa quien abra el proyecto.</td></tr>
         </tbody>
       </table>
     </div>
     <p>
-      <strong>Crear proyecto</strong> (o ⌘/Ctrl + Enter) lo crea, crea sus
-      departamentos y abre su ficha.
+      Abajo, Bulx dice lo que falta («Falta el nombre», «Falta elegir si es TVC o
+      Film»). <strong>Crear proyecto</strong> (o ⌘/Ctrl + Enter) no se deja pulsar
+      hasta que está todo; cuando lo pulsas, crea el proyecto y abre su ficha.
+    </p>
+
+    <h2 id="tvc-film">TVC o Film</h2>
+    <p>
+      Cada proyecto es <strong>TVC</strong> (anuncios, branded y contenido corto) o
+      <strong>Film</strong> (películas y series). No se cobran igual, así que las
+      cuentas los separan: <a href="cuentas.html#economia">Economía</a>,
+      Rentabilidad y Estadísticas filtran por TVC o Film.
+    </p>
+    <p>
+      En la ficha sale arriba, junto al estado, como un botón de dos posiciones. Se
+      cambia con un clic (pregunta antes). Los proyectos de antes que no lo tienen
+      salen con <strong>¿TVC o Film?</strong>: pulsa el que toque.
     </p>
 
     <h2 id="ficha">La ficha</h2>
     <p>
-      La ficha se abre en una pestaña propia. Arriba, el nombre, el estado, el
-      cliente, las fechas y los días que quedan, y a la derecha
-      <strong>Editar</strong> (y <strong>Eliminar</strong>, con nivel total). Debajo,
-      la franja de cifras: <strong>presupuestado</strong>, <strong>aceptado</strong>,
-      cuántos presupuestos, cuántos subproyectos y cuántos vehículos, con la barra de
-      progreso de las fechas.
+      La ficha se abre en una pestaña propia, con <strong>Todos los
+      proyectos</strong> arriba para volver. En la cabecera, el nombre, TVC o Film,
+      el selector de partes, el estado, el cliente, las fechas y los días que
+      quedan, y a la derecha <strong>Editar</strong>. El punto junto al nombre es el
+      color del proyecto; si le has puesto imagen de fondo, va detrás del nombre.
     </p>
-    <p>Y cinco pestañas:</p>
+    <p>
+      Debajo, una <strong>fila de tarjetas grandes</strong>: cada una es la puerta a
+      su sección y lleva su cifra dentro. Al bajar por la página, arriba aparece la
+      misma fila en pequeño, para cambiar de sección sin volver a subir.
+    </p>
     <div class="tabla-caja">
       <table>
-        <thead><tr><th>Pestaña</th><th>Qué hay</th></tr></thead>
+        <thead><tr><th>Tarjeta</th><th>Qué hay dentro</th></tr></thead>
         <tbody>
-          <tr><td>General</td><td>Los datos del proyecto, los contactos y los subproyectos.</td></tr>
-          <tr><td>Equipment</td><td>El material planificado para el rodaje.</td></tr>
-          <tr><td>Finanzas</td><td>Los presupuestos de este proyecto, y sacar uno nuevo del material.</td></tr>
-          <tr><td>Flota</td><td>Los vehículos asignados y sus días.</td></tr>
-          <tr><td>Transporte</td><td>Cuántos bultos, kilos y metros cúbicos salen para el rodaje.</td></tr>
+          <tr><td>Resumen</td><td>En qué punto está el proyecto, cuatro cifras y las partes del rodaje.</td></tr>
+          <tr><td>Material</td><td>Lo que se lleva el rodaje.</td></tr>
+          <tr><td>Finanzas</td><td>Los presupuestos del proyecto, sin IVA, y hacer uno nuevo.</td></tr>
+          <tr><td>Flota</td><td>Los vehículos del rodaje y sus días.</td></tr>
+          <tr><td>Transporte</td><td>Peso y volumen de lo que sale para el rodaje.</td></tr>
         </tbody>
       </table>
     </div>
     <p>
-      <strong>Editar</strong> abre el formulario del proyecto: nombre, los tres roles
-      con su correo, fechas, estado, color, notas y flota. Si cambias las fechas y el
-      rodaje pasa a durar otros días, Bulx pregunta antes de guardar si pone esos
-      días a todo el material.
+      El <strong>Resumen</strong> empieza por <strong>En qué punto está</strong>:
+      Material → Presupuesto → Aceptado → Rodaje, con lo hecho marcado y
+      <strong>un botón amarillo para lo siguiente</strong> («Añadir material»,
+      «Hacer el presupuesto», «Revisar el presupuesto»…). Luego, cuatro cifras: el
+      rodaje (días y fechas), lo presupuestado, lo aceptado y el material. Y al
+      final, las <a href="#subproyectos">partes del rodaje</a>.
     </p>
     <div class="truco">
-      <span class="truco-tit">Material y dinero son dos cosas</span>
+      <span class="truco-tit">Los colores no cambian de un proyecto a otro</span>
       <p>
-        <strong>Equipment</strong> es lo que el rodaje va a llevar.
-        <strong>Finanzas</strong> es lo que se cobra por ello. Se decide primero el
-        material y el presupuesto sale de ahí. Por eso en la cabecera del proyecto
-        <strong>no hay un botón de crear presupuesto</strong>: se elige el material,
-        se pulsa <strong>Pasar a Finanzas</strong> y ahí se decide qué parte se cobra.
+        <strong>Amarillo</strong> es lo que toca hacer ahora. <strong>Negro</strong>
+        es dónde estás o lo que has elegido. El color del proyecto solo dice de
+        quién es. Y cada departamento tiene su color fijo en toda la web: Cámara
+        siempre en azul, Luces en naranja… Así uno se guía sin leer.
       </p>
     </div>
-
-    <h2 id="roles">Los tres roles de producción</h2>
+    <div class="ojo">
+      <span class="ojo-tit">«No coincide»</span>
+      <p>
+        Si el presupuesto aceptado, el material y las reservas del calendario dicen
+        cosas distintas (el presupuesto cobra 2 trípodes y Material lleva 1, el
+        rodaje se alarga y el presupuesto sigue cobrando los días de antes), el
+        Resumen lo avisa en una franja con dos arreglos: <strong>Poner el material
+        como el presupuesto</strong> (pregunta antes) y <strong>Hacer versión
+        nueva</strong> del presupuesto.
+      </p>
+    </div>
     <p>
-      En los datos del proyecto se apuntan tres personas: <strong>Line
-      Producer</strong>, <strong>Production Manager</strong> y <strong>Production
-      Coordinator</strong>. No es decoración: son los destinatarios que salen delante
-      al <a href="presupuestos.html#enviar">enviar un presupuesto</a>.
-    </p>
-    <p>
-      Rellena también su correo. Sin correo, el nombre aparece en la lista de envío
-      pero no se le puede mandar.
-    </p>
-
-    <h2 id="subproyectos">Subproyectos</h2>
-    <p>
-      Un subproyecto es <strong>una parte del rodaje con su material y sus
-      presupuestos</strong>: Cámara, Iluminación, Segunda unidad. Se administran en la
-      pestaña <strong>General</strong>, abajo.
-    </p>
-    <ol class="pasos">
-      <li><strong>+ Nuevo</strong> para crear uno a mano.</li>
-      <li>O <strong>Desde el árbol de material</strong>, que crea de golpe uno por
-        cada rama del material: el atajo para el reparto típico por
-        departamentos.</li>
-      <li>Al abrir uno se ven sus presupuestos y sus acciones:
-        <strong>+ Presupuesto aquí</strong>, <strong>Renombrar</strong> y
-        <strong>Borrar</strong>.</li>
-    </ol>
-    <p>
-      Para trabajar dentro de uno, <strong>se elige en el selector de arriba</strong>,
-      al lado del nombre del proyecto. Eso cambia el contexto de toda la ficha: el
-      material, el dinero y lo que añadas pasan a ser de ese subproyecto. Un aviso
-      dice «Ahora ves solo…» o «Ahora ves el proyecto completo».
+      <strong>Editar</strong> abre el formulario del proyecto: nombre, cliente,
+      fechas, estado, color, notas, la imagen de fondo de la cabecera (se sube una
+      o se busca entre fotos libres) y la flota. Si cambias las fechas y el rodaje
+      pasa a durar otros días, Bulx pregunta antes de guardar si pone esos días a
+      todo el material, y avisa de lo que cobra el presupuesto aceptado y de las
+      reservas que se quedan fuera.
     </p>
     <div class="nota">
-      <span class="nota-tit">Lo que no está en ningún subproyecto</span>
+      <span class="nota-tit">Bulx comprueba lo que guardas</span>
       <p>
-        Un presupuesto puede colgar del proyecto sin estar en ningún subproyecto, y
-        cuenta igual en el total. El material, no: si el proyecto tiene subproyectos,
-        el material suelto sale como <strong>Sin colocar</strong>, en ámbar, porque no
-        entra en el presupuesto de ninguno. <strong>Colocar todo en…</strong> lo
-        reparte de una vez.
+        No se guarda una fecha que no existe (un 31 de febrero), un rodaje que
+        acaba antes de empezar ni un porcentaje fuera de 0 a 100. En vez de guardar
+        mal, Bulx dice qué falla.
       </p>
     </div>
 
-    <h2 id="contactos">Contactos</h2>
+    <h2 id="estados">Los estados</h2>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Estado</th><th>Qué significa</th></tr></thead>
+        <tbody>
+          <tr><td>En marcha</td><td>El rodaje está vivo: se prepara o se está rodando. Sale en <strong>En marcha</strong>.</td></tr>
+          <tr><td>Pendiente</td><td>Previsto, todavía sin confirmar. En el calendario sale en <strong>Previstos</strong>.</td></tr>
+          <tr><td>Finalizado</td><td>Terminado. Pasa a <strong>Anteriores</strong> y se conserva entero (ver <a href="#finalizar">Finalizar</a>).</td></tr>
+          <tr><td>Cancelado</td><td>No se hizo. Se pone desde la app.</td></tr>
+        </tbody>
+      </table>
+    </div>
     <p>
-      La agenda del rodaje: rol, nombre, correo y teléfono, con
-      <strong>Correo</strong> y <strong>Llamar</strong> a un clic. Se edita con
-      <strong>Editar</strong> en la cabecera del bloque, y no se guarda nada hasta
-      que pulsas Guardar: si cancelas, el proyecto se queda como estaba.
+      Algunos proyectos antiguos traen el estado <strong>cerrado</strong>: Bulx lo
+      trata como terminado.
     </p>
+
+    <h2 id="subproyectos">Las partes del rodaje</h2>
+    <p>
+      Una parte es <strong>un departamento del rodaje con su material y sus
+      presupuestos</strong>: Cámara, Luces, Grip, Vehículos… (antes se llamaban
+      subproyectos). <strong>No hace falta crearlas</strong>: al añadir material,
+      cada cosa va sola a la parte de su departamento, y si no existe se crea.
+    </p>
+    <p>
+      En el <strong>Resumen</strong>, cada parte es una tarjeta de su color con su
+      material, sus presupuestos y si tiene algo aceptado. Para algo que no es un
+      departamento (Rodaje Madrid, 2.ª unidad), <strong>+ Parte nueva</strong>.
+      <strong>Desde el árbol de material</strong> crea de golpe las que elijas.
+      Cada parte tiene <strong>Renombrar</strong> y <strong>Borrar</strong>; solo se
+      borra una parte vacía: si tiene material o presupuestos, primero se mueven.
+    </p>
+    <p>
+      <strong>Pulsar una parte</strong> (en el Resumen, en Material o en el
+      selector de la cabecera) hace que veas solo lo suyo: el material y lo que
+      añadas pasan a ser de esa parte. Un aviso dice «Ahora ves solo…». Para
+      volver a verlo todo, <strong>Todo el proyecto</strong>.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Lo que no está en ninguna parte</span>
+      <p>
+        Si queda material suelto, el Resumen dice cuántas cosas están sin parte y
+        ofrece <strong>Colocarlas en Material</strong>. Un presupuesto sí puede ser
+        del proyecto entero: en el Resumen sale como «Del proyecto entero».
+      </p>
+    </div>
 
     <h2 id="material">Material del proyecto</h2>
     <p>
-      Pestaña <strong>Equipment</strong>. Dos paneles: a la izquierda, las categorías
-      del <a href="material.html#inventario">inventario</a> y el catálogo de tarifas,
+      Tarjeta <strong>Material</strong>. Arriba, el camino: <strong>1
+      Material → 2 Presupuesto → 3 PDF</strong>, con dónde estás y el botón para
+      pasar al siguiente (<strong>Hacer el presupuesto</strong>, o <strong>Ver el
+      presupuesto</strong> si ya hay uno). Debajo, las partes del rodaje como
+      botones grandes, con <strong>Todo el proyecto</strong> y <strong>+ Parte
+      nueva</strong>.
+    </p>
+    <p>
+      Luego, dos paneles: a la izquierda, las categorías del
+      <a href="material.html#inventario">inventario</a> y el catálogo de tarifas,
       con un buscador; a la derecha, lo que lleva el rodaje.
     </p>
     <ol class="pasos">
-      <li>Marca en la izquierda lo que haga falta, de una categoría o de varias.</li>
-      <li>Di la cantidad, los días (de serie, los del rodaje), el subproyecto y, si
-        quieres, un grupo.</li>
-      <li><strong>Añadir</strong> lo pasa a la derecha.</li>
+      <li>Busca a la izquierda y marca lo que haga falta, de una categoría o de
+        varias.</li>
+      <li>Pulsa <strong>Añadir</strong>. Viendo todo el proyecto, cada cosa va sola
+        a la parte de su departamento y a su grupo. Con una parte elegida, Bulx
+        pregunta <strong>¿En qué grupo lo pongo?</strong>: uno de los que ya hay o
+        uno nuevo. Nada queda suelto.</li>
+      <li>Los días son, de serie, los del rodaje. Cantidad, días y precio se
+        cambian en la línea.</li>
     </ol>
     <p>
-      A la derecha, el material va por subproyecto y por grupo, con código, cantidad,
-      días, precio por día y total. Al marcar líneas sale una barra para
-      <strong>moverlas a otro subproyecto</strong>, <strong>ponerlas en un
-      grupo</strong> o <strong>quitarlas</strong>. Cada subproyecto tiene además
-      <strong>Mover todo a…</strong>, para arreglar de una vez un material puesto en
-      el sitio equivocado.
+      A la derecha, el material va por parte y por grupo, con código, cantidad,
+      días, precio por día y total. Cada línea lleva un asa (⋮⋮) para
+      <strong>ordenarla arrastrando</strong> dentro de su grupo. Al marcar líneas
+      sale una barra para <strong>moverlas</strong> a otra parte, ponerlas en otro
+      grupo o quitarlas. Lo que se mueve es exactamente lo que tienes marcado
+      delante.
     </p>
-    <p>
-      Arriba, <strong>Pasar a Finanzas</strong> y <strong>Packing list</strong>, el
-      Excel que viaja con el material (pregunta de qué subproyecto, si hay varios).
-      Al final, plegado, el material ya contabilizado y los alquileres del rodaje.
-    </p>
+    <div class="ojo">
+      <span class="ojo-tit">¿Hay bastante?</span>
+      <p>
+        Bulx cuenta lo que piden otros rodajes esos mismos días. Si no llega, la
+        línea sale en rojo («no queda», «solo 2 libres»). No se bloquea nada: baja la
+        cantidad, alquílalo fuera o habla con el otro rodaje.
+      </p>
+    </div>
 
     <h2 id="finanzas">Finanzas</h2>
     <p>
-      Pestaña <strong>Finanzas</strong>. Arriba, los presupuestos del proyecto
-      agrupados por estado —Borradores, Enviados, Aceptados, Rechazados— con lo que
-      suma cada grupo. Abrir uno lo enseña dentro del propio proyecto.
+      Tarjeta <strong>Finanzas</strong>. Todas las cifras van <strong>sin
+      IVA</strong>; si un presupuesto lleva IVA, el total con IVA sale debajo, en
+      pequeño. Finanzas mira siempre el proyecto entero, aunque estés dentro de una
+      parte.
     </p>
     <p>
-      Debajo, <strong>Cobrar el material</strong>: eliges <strong>una</strong> opción
-      —el rodaje entero, un subproyecto o el material sin subproyecto—, cada una con
-      sus líneas, su importe y una barra con su parte del total. <strong>Crear
-      presupuesto</strong> lo saca con esas líneas, agrupadas por subproyecto, y lo
-      abre. El cliente es el del proyecto.
+      Si el proyecto aún no tiene presupuestos, sale directamente <strong>Nuevo
+      presupuesto</strong>. Si ya tiene, arriba va <strong>Presupuestos de este
+      proyecto</strong> (cuántos y cuánto) con <strong>+ Hacer otro
+      presupuesto</strong> en amarillo, que abre lo mismo.
+    </p>
+    <ol class="pasos">
+      <li><strong>Qué entra en el presupuesto.</strong> Empieza sin nada marcado.
+        Marca <strong>Todo el proyecto</strong> o solo las partes que quieras, una
+        o varias: cada una sale con lo que lleva dentro y su importe. Recién
+        marcado «Todo el proyecto», pulsar una parte se queda solo con esa. Si
+        solo hay una parte, ya viene marcada.</li>
+      <li><strong>Qué grupos entran</strong>, solo si alguna parte tiene más de un
+        grupo.</li>
+      <li>El botón grande dice lo que va a salir (las partes, las líneas y el
+        importe) y avisa de las líneas sin precio, que saldrían a 0 €.
+        <strong>Crear presupuesto</strong> lo saca, con una sección por parte, y lo
+        abre en la <a href="presupuestos.html#hoja">hoja del presupuesto</a>.</li>
+    </ol>
+    <p>
+      <strong>Cancelar</strong> cierra «Nuevo presupuesto» sin crear nada. Si el
+      proyecto no tiene material, Finanzas lo dice y ofrece <strong>Añadir
+      material</strong> o un <strong>Presupuesto en blanco</strong>.
     </p>
     <p>
-      Si el proyecto aún no tiene material, Finanzas lo dice y ofrece
-      <strong>empezar uno en blanco</strong>. El resto está en
-      <a href="presupuestos.html#crear">Presupuestos · Montar uno</a>.
+      La lista va por estado: <strong>Aceptados</strong>,
+      <strong>Rechazados</strong> y, al final, <strong>Borradores</strong> (sin
+      aceptar todavía). Cada fila lleva el número, la parte o partes, la fecha y el
+      importe; <strong>Dice que sí</strong>, para apuntar que el cliente lo ha
+      aceptado; y la papelera. Marcando varias se eliminan de golpe. Lo eliminado
+      va a <strong>En la papelera</strong>, al final, con <strong>Restaurar</strong>.
     </p>
+    <div class="nota">
+      <span class="nota-tit">Lo presupuestado no cuenta dos veces</span>
+      <p>
+        Si hay un presupuesto de todo el rodaje y otro solo de Cámara, la Cámara
+        cuenta una vez. Lo aceptado cuenta siempre entero; de lo demás, lo más
+        reciente que no repita material. El que no suma lleva la etiqueta
+        <strong>No suma</strong>, y el que suma a medias, <strong>Cuenta solo…</strong>
+        con lo que cuenta.
+      </p>
+    </div>
+    <div class="truco">
+      <span class="truco-tit">El tutorial</span>
+      <p>
+        Abajo a la derecha de cada proyecto, <strong>¿Cómo se hace un
+        presupuesto?</strong>: un minuto que va señalando cada sitio, del material
+        al PDF, sin crear nada de verdad. Si no lo quieres, <strong>No volver a
+        mostrar este botón</strong>; vuelve desde Proyectos con <strong>Tutorial del
+        presupuesto</strong>.
+      </p>
+    </div>
 
     <h2 id="flota">La flota del proyecto</h2>
     <p>
-      Pestaña <strong>Flota</strong>. Los vehículos del rodaje, agrupados por
+      Tarjeta <strong>Flota</strong>. Los vehículos del rodaje, agrupados por
       categoría —Camión Pesado, Camión Ligero, Vitos, Coches…— y cada uno con su logo
       de marca, su matrícula, el conductor y los días que tiene en el calendario.
       <strong>Ver calendario</strong> lleva al calendario de flota.
@@ -258,25 +356,30 @@
       (<code>12–13 sep, 18 sep</code>), porque no es lo mismo tener el camión el
       rodaje entero que dos días y volver el 18.
     </p>
+    <ol class="pasos">
+      <li><strong>+ Añadir vehículo</strong>: eliges el vehículo y, si lo sabes,
+        quién lo conduce.</li>
+      <li>Marca <strong>Cobrarlo también</strong> si va en el presupuesto, y di en
+        qué parte (o una parte nueva, «Vehículos»). Se añade al material con su
+        precio. Un vehículo sin ficha en Material no se puede cobrar desde aquí: se
+        pone en el presupuesto con «Otro concepto».</li>
+      <li>La ✕ de cada vehículo lo quita de la Flota. Si también estaba en el
+        material para cobrarlo, ahí sigue: se quita desde Material.</li>
+    </ol>
     <div class="ojo">
-      <span class="ojo-tit">Dónde se asignan los vehículos de verdad</span>
+      <span class="ojo-tit">La Flota la llevan las personas</span>
       <p>
-        <strong>En el <a href="flota.html#calendario">calendario de flota</a>.</strong>
-        Al dar un vehículo a un proyecto en el calendario, aparece solo en esta
-        pestaña con sus días. Al revés no: añadir un vehículo a mano desde Editar
-        <em>no le crea días</em>, porque inventar fechas de reserva podría pisar el
-        rodaje de otro.
-      </p>
-      <p>
-        Por eso un vehículo puede salir aquí como <strong>«sin días en el
-        calendario»</strong>. El aviso de abajo dice cuántos están así y lleva al
-        calendario a ponerles fechas.
+        Reservar un vehículo en el <a href="flota.html#calendario">calendario de
+        flota</a> no lo mete solo en el proyecto, y quitarlo de allí no lo saca.
+        Los que están reservados para el rodaje pero no en su Flota salen abajo,
+        en <strong>Reservados en el calendario</strong>, con <strong>Añadir a la
+        Flota</strong>.
       </p>
     </div>
 
     <h2 id="transporte">Transporte</h2>
     <p>
-      Pestaña <strong>Transporte</strong>. Contesta lo que pregunta el cliente antes
+      Tarjeta <strong>Transporte</strong>. Contesta lo que pregunta el cliente antes
       de cargar: cuántos <strong>bultos</strong>, cuántos <strong>kilos</strong> y
       cuántos <strong>metros cúbicos</strong> salen para el rodaje. Al lado, si el
       total está completo («Listo para mandar») o qué le falta.
@@ -290,19 +393,19 @@
         <a href="material.html#kits">material que lleva material dentro</a>).</li>
     </ul>
     <p>
-      Desde aquí sale el mismo <strong>Packing list</strong> que en Equipment, y
-      <strong>Esta tabla en Excel</strong>, para hacer cuentas.
+      <strong>Esta tabla en Excel</strong> la saca para hacer cuentas.
     </p>
 
     <h2 id="equipo">Equipo de rodaje</h2>
     <p>
-      Quién va en cada vehículo. En la web se monta desde <strong>Flota → Vehículos
-      → Equipo de Rodaje</strong>: una cuadrícula con los proyectos en columnas y los
+      Quién va en cada vehículo. En la web se monta desde <strong>Flota › Vehículos
+      › Equipo de Rodaje</strong>: una cuadrícula con los proyectos en columnas y los
       puestos en filas, y en cada casilla la persona y el vehículo que lleva.
     </p>
     <p>
       Es lo que enseña la <a href="sistema.html#pantalla">pantalla de producción</a>,
-      porque es lo que más se consulta de pie y sin teclado.
+      porque es lo que más se consulta de pie y sin teclado. Y es quien entra en el
+      <a href="#chat">chat del rodaje</a>.
     </p>
 
     <h2 id="calendario">El calendario de proyectos</h2>
@@ -314,20 +417,77 @@
     </p>
     <ul>
       <li>Arriba se elige el zoom (<strong>Día</strong>, <strong>Semana</strong> o
-        <strong>Mes</strong>), se salta a <strong>Hoy</strong> y se busca por proyecto
-        o cliente.</li>
+        <strong>Mes</strong>), se salta a <strong>Hoy</strong> o se va adelante y
+        atrás, y se busca por proyecto o cliente.</li>
       <li><strong>Pulsar una barra</strong> abre la ficha del proyecto.</li>
       <li><strong>Arrastrar sobre la fila</strong> de un proyecto le pone esas fechas,
-        después de confirmarlo. Así se colocan también los que no tenían.</li>
+        después de confirmarlo. Así se colocan también los que no tenían. Si el
+        presupuesto aceptado o las reservas dejan de cuadrar, Bulx lo avisa.</li>
     </ul>
 
     <h2 id="chat">El chat del rodaje</h2>
     <p>
-      Cada rodaje en marcha puede tener su conversación. En el chat,
-      <strong>Nueva conversación → De un rodaje</strong>, eliges el rodaje y quién
-      entra, y <strong>Entrar en el chat del rodaje</strong>. Para pasarle a alguien
-      el acceso a un proyecto, el clip tiene <strong>Un rodaje</strong>: sale como una
-      tarjeta con su color y su estado, y quien la pulsa abre la ficha.
+      <strong>Cada rodaje tiene su chat, solo.</strong> Se abre tres semanas antes
+      de empezar y sigue al terminar. Dentro está la gente de la ficha que entra en
+      Bulx: el equipo, los contactos de producción, quien lleva la producción y los
+      conductores de la flota. Si cambia la ficha, cambia el chat: entra quien se
+      añade y sale quien se quita. A quien metiste a mano no se le toca, y quien se
+      sale del chat no vuelve a entrar.
+    </p>
+    <p>
+      Arriba del chat, una franja con <strong>lo de hoy</strong>: en qué punto va
+      («Día 6 de 9», «Empieza mañana», «Hoy no se rueda», «Terminó el…»), las
+      fechas, quién lleva la producción, la flota del día y, si puedes ver
+      presupuestos, el presupuesto. <strong>Abrir el rodaje</strong> lleva a la
+      ficha. La franja se pliega pulsándola.
+    </p>
+    <p>Y Bulx escribe lo que pasa, en gris y una sola vez:</p>
+    <ul>
+      <li>La víspera: <strong>«Mañana empieza el rodaje…»</strong>, con el equipo y
+        la flota.</li>
+      <li>Cada día de rodaje: <strong>«Hoy, día 5 de 10»</strong>, con las
+        furgonetas del día y quién conduce. El último día, que mañana toca
+        devolver el material y las furgonetas.</li>
+      <li>Si cambian las fechas, las nuevas y las de antes.</li>
+      <li>Quién entra y sale del chat, y por qué.</li>
+      <li>Cada presupuesto que se acepta, con su tarjeta.</li>
+      <li>Al acabar el rodaje, <strong>quién cierra cada departamento</strong>
+        (ver <a href="#cierres">los cierres</a>).</li>
+    </ul>
+    <p>
+      Solo la víspera y el cambio de fechas avisan al móvil; lo demás se lee al
+      abrir el chat, sin despertar a nadie.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Pasar un rodaje a alguien</span>
+      <p>
+        En cualquier conversación, el clip tiene <strong>Un rodaje</strong>: sale
+        como una tarjeta con su color y su estado, y quien la pulsa abre la ficha.
+        Para un rodaje que todavía no tiene chat, <strong>Nueva conversación › De
+        un rodaje</strong>.
+      </p>
+    </div>
+
+    <h2 id="cierres">Después del rodaje: los cierres</h2>
+    <p>
+      Al acabar el rodaje, cada departamento apunta lo que salió de verdad: es el
+      <a href="cuentas.html#cierres">cierre de rodaje</a>, en <strong>Cuentas ›
+      Cierres de rodaje</strong>. Cada departamento tiene a alguien que lo cierra.
+    </p>
+    <ul>
+      <li>El día después de terminar, desde las 9, a esa persona le llega al
+        móvil <strong>«Juanfran, te toca el cierre de cámara»</strong>, uno por
+        cada departamento que tuvo algo y sigue sin cerrar. A los tres días, un
+        recordatorio, y ya.</li>
+      <li>En la web le sale una ventana al entrar: <strong>Hacer el
+        cierre</strong> o <strong>Más tarde</strong> (la calla hasta mañana). Y un
+        aviso en la campana que abre ese cierre.</li>
+      <li>En el chat del rodaje, Bulx escribe quién cierra cada departamento.</li>
+    </ul>
+    <p>
+      Quien es responsable puede cerrar su departamento aunque no tenga permiso de
+      Proyectos ni de Material. Todo, en <a href="cuentas.html#te-toca">«Te toca
+      el cierre»</a>.
     </p>
 
     <h2 id="app">En el iPhone y el iPad</h2>
@@ -348,7 +508,7 @@
       <span class="nota-tit">Lo que se queda en la web</span>
       <p>
         Los presupuestos se miran en la app, pero
-        <a href="presupuestos.html#app">crearlos y enviarlos se hace en la web</a>.
+        <a href="presupuestos.html#app">crearlos y editarlos se hace en la web</a>.
       </p>
     </div>
 
@@ -357,8 +517,9 @@
       <strong>Es lo que se hace el 99 % de las veces.</strong> Con el botón derecho
       sobre un proyecto en marcha, o en la vista de tabla, <strong>Finalizar</strong>:
       el rodaje pasa a <strong>Anteriores</strong> y se conserva entero —sus
-      presupuestos, su material, su equipo y su historia—. En la app es
-      <strong>Dar por terminado</strong>.
+      presupuestos, su material, su equipo y su historia—. También se puede
+      cambiar el estado desde <strong>Editar</strong>. En la app es <strong>Dar por
+      terminado</strong>.
     </p>
     <p>
       Un rodaje que ha terminado no es un rodaje que sobre. Finalizar lo quita de en
@@ -367,36 +528,37 @@
 
     <h2 id="borrar">Borrar un proyecto</h2>
     <p>
-      <strong>Eliminar</strong>, en la cabecera de la ficha o con el botón derecho en
-      la lista. Solo aparece con nivel <strong>total</strong> en Proyectos.
+      <strong>Eliminar</strong>, con el botón derecho sobre el proyecto en la lista.
+      Solo aparece con nivel <strong>total</strong> en Proyectos.
     </p>
     <ol class="pasos">
       <li>Primer aviso. Aquí se acaba si lo has pulsado sin querer, y te recuerda
         que probablemente lo que quieres es <a href="#finalizar">Finalizar</a>.</li>
       <li>Si del proyecto cuelga algo, Bulx <strong>no borra todavía</strong>: te
-        enumera qué hay —presupuestos, subproyectos, líneas de material, personas
-        del equipo, vehículos, días de calendario, revisiones y contactos—.</li>
+        enumera qué hay —presupuestos, partes, líneas de material, personas del
+        equipo, vehículos, días de calendario, revisiones y contactos—.</li>
       <li>Para seguir hay que <strong>escribir la palabra <code>BORRAR</code></strong>.
         Cualquier otra cosa cancela.</li>
     </ol>
     <div class="ojo">
-      <span class="ojo-tit">Lo que cuelga NO se borra: se descuelga</span>
+      <span class="ojo-tit">Lo que cuelga no siempre se borra</span>
       <p>
-        Los <strong>presupuestos y las revisiones</strong> se quedan sin proyecto en
-        vez de desaparecer. Un presupuesto aceptado no puede esfumarse porque alguien
-        borre un rodaje, y una revisión con fotos vale como prueba aunque el proyecto
-        ya no esté.
+        Los <strong>presupuestos sin aceptar van a la papelera</strong>, de donde se
+        pueden restaurar. Los <strong>aceptados se quedan, sin proyecto</strong>: un
+        presupuesto aceptado no puede esfumarse porque alguien borre un rodaje. Las
+        <strong>revisiones</strong> también se quedan, porque una revisión con fotos
+        vale como prueba aunque el proyecto ya no esté.
       </p>
       <p>
         Los <strong>días del calendario de flota se liberan</strong>, así que esos
         vehículos vuelven a estar disponibles. Y lo que vivía dentro del proyecto
-        —subproyectos, contactos, equipo, material— sí se va con él.
+        —partes, contactos, equipo, material— sí se va con él.
       </p>
     </div>
 
     <a class="siguiente" href="presupuestos.html">
       <span class="siguiente-et">Siguiente</span>
-      <span class="siguiente-nom">03 · Presupuestos y dinero</span>
+      <span class="siguiente-nom">03 · Presupuestos</span>
     </a>
 
     <div class="pie">

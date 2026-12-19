@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Los presupuestos en Bulx: crearlos desde el material del rodaje, versiones, enviarlos al cliente, su aceptación, los recordatorios y la economía. La factura se hace fuera de Bulx.">
+<meta name="description" content="Los presupuestos en Bulx: sacarlos del material del rodaje, la hoja del presupuesto, el PDF, la aceptación del cliente, las versiones y la papelera. Todo sin IVA; la factura se hace fuera de Bulx.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
-<title>Presupuestos y dinero · Manuales de Bulx</title>
+<title>Presupuestos · Manuales de Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/presupuestos.html">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://bulx.es/manuales/presupuestos.html">
-<meta property="og:title" content="Presupuestos y dinero · Manuales de Bulx">
-<meta property="og:description" content="Los presupuestos en Bulx: crearlos desde el material del rodaje, versiones, enviarlos al cliente, su aceptación, los recordatorios y la economía. La factura se hace fuera de Bulx.">
+<meta property="og:title" content="Presupuestos · Manuales de Bulx">
+<meta property="og:description" content="Los presupuestos en Bulx: sacarlos del material del rodaje, la hoja del presupuesto, el PDF, la aceptación del cliente, las versiones y la papelera. Todo sin IVA; la factura se hace fuera de Bulx.">
 <meta property="og:image" content="https://bulx.es/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,422 +30,313 @@
 
 <div class="marco">
   <nav class="indice">
-    <p class="indice-tit">03 · Presupuestos y dinero</p>
+    <p class="indice-tit">03 · Presupuestos</p>
     <ol>
       <li><a href="#lista">La lista</a></li>
-      <li><a href="#clientes">Clientes</a></li>
-      <li><a href="#crear">Montar un presupuesto</a></li>
+      <li><a href="#crear">Hacer un presupuesto</a></li>
+      <li><a href="#hoja">La hoja del presupuesto</a></li>
       <li><a href="#catalogo">El catálogo de tarifas</a></li>
       <li><a href="#documento">Ver el documento</a></li>
-      <li><a href="#versiones">Versiones y aceptación</a></li>
-      <li><a href="#enviar">Enviar</a></li>
-      <li><a href="#recordar">Recordar al cliente</a></li>
+      <li><a href="#aceptar">Cuando el cliente dice que sí</a></li>
+      <li><a href="#versiones">Versiones</a></li>
+      <li><a href="#enviar">Mandarlo al cliente</a></li>
       <li><a href="#estados">Los estados</a></li>
-      <li><a href="#contabilizar">Contabilizar</a></li>
-      <li><a href="#anular">Anular</a></li>
+      <li><a href="#lo-que-cuenta">Lo aceptado es lo que cuenta</a></li>
+      <li><a href="#anular">Eliminar y la papelera</a></li>
       <li><a href="#factura">Y la factura</a></li>
       <li><a href="#plantillas">Plantillas y PDF</a></li>
       <li><a href="#app">En el iPhone y el iPad</a></li>
       <li><a href="#economia">Economía</a></li>
     </ol>
     <p class="indice-tit">Siguiente</p>
-    <ol><li><a href="flota.html">04 · Flota</a></li></ol>
+    <ol><li><a href="cuentas.html">04 · Cuentas y estadísticas</a></li></ol>
 </nav>
 
   <main class="texto">
-    <h1>Presupuestos y dinero</h1>
+    <h1>Presupuestos</h1>
     <p class="entradilla">
-      Un presupuesto sale del material del rodaje, se le manda al cliente con un
-      enlace y el cliente lo acepta o pide cambios desde ahí. <strong>Nada cambia
-      de estado sin que alguien de la casa lo confirme.</strong> La factura se hace
-      fuera de Bulx.
+      Un presupuesto siempre va dentro de su proyecto y sale de su material. Se
+      monta en una sola hoja, se descarga en PDF y se manda desde tu correo.
+      Cuando el cliente dice que sí, se apunta, y <strong>desde ese momento
+      cuenta</strong>. Todas las cifras van sin IVA. La factura se hace fuera de
+      Bulx.
     </p>
 
     <h2 id="lista">La lista</h2>
     <p>
-      <strong>Producción → Presupuestos.</strong> Arriba, tres botones:
-      <strong>Catálogo</strong>, <strong>Ajustes PDF</strong> y
-      <strong>+ Nuevo presupuesto</strong>.
+      <strong>Producción › Presupuestos.</strong> Arriba a la derecha,
+      <strong>+ Nuevo presupuesto</strong>. Debajo, el menú de la sección:
     </p>
-    <p>Debajo, cuatro cifras que dicen qué hay que hacer hoy:</p>
-    <div class="tabla-caja">
-      <table>
-        <thead><tr><th>Cifra</th><th>Qué cuenta</th></tr></thead>
-        <tbody>
-          <tr><td>En el aire</td><td>Enviados que esperan respuesta, con lo que suman.</td></tr>
-          <tr><td>Aceptado este año</td><td>Los aceptados con fecha de este año, y su importe.</td></tr>
-          <tr><td>Borradores</td><td>A medias, sin enviar.</td></tr>
-          <tr><td>Caducados</td><td>Enviados a los que ya les pasó la fecha de validez.</td></tr>
-        </tbody>
-      </table>
-    </div>
+    <ul>
+      <li><strong>Pestañas</strong>: Todos, Sin aceptar, Aceptados, Rechazados y
+        Papelera, cada una con su cuenta.</li>
+      <li><strong>El buscador</strong>: número, cliente o proyecto.</li>
+      <li><strong>Más</strong>, para quien administra: <strong>Catálogo</strong> y
+        <strong>Ajustes del PDF</strong>.</li>
+      <li><strong>Tres cifras sin IVA</strong>, que también filtran: lo que está sin
+        aceptar (espera al cliente), lo aceptado (cuenta en Economía) y lo
+        rechazado.</li>
+    </ul>
     <p>
-      Y <strong>Lo que pide atención</strong>, en dos columnas.
-      <strong>Ha contestado el cliente</strong> recoge las respuestas que llegan
-      desde el enlace, cada una con su botón <strong>Revisar</strong>.
-      <strong>Se está enfriando</strong> recoge los caducados y los enviados que
-      llevan más días sin respuesta de los que marca Ajustes; en estos últimos hay
-      un botón <strong>Recordar</strong> que le reenvía el enlace al cliente.
+      En <strong>Todos</strong>, la lista va por tramos: primero lo que espera al
+      cliente, luego lo aceptado y lo rechazado. Cada fila lleva el número (y la
+      versión, si es una v2), el proyecto con su punto de color, el cliente y la
+      parte, la fecha y cuántas líneas tiene, el importe sin IVA y el estado en
+      palabras. A la derecha, el botón con lo que toca: <strong>Editar</strong> si
+      está sin aceptar, <strong>Ver</strong> si no. El botón de tres puntos tiene
+      <strong>Descargar PDF</strong> y <strong>Mover a la papelera</strong>.
     </p>
-    <p>
-      Después vienen el buscador (cliente, número o proyecto) y los filtros por
-      estado: Todos, Borrador, Enviado, Aceptado, Rechazado y
-      <strong>Anulados</strong>. La columna que manda es el
-      <strong>proyecto</strong>, con su color y su subproyecto debajo; el cliente
-      va al lado. La fila se tiñe de verde si está contabilizada.
-    </p>
-    <p>
-      Cada fila tiene <strong>Abrir</strong> y un botón de tres puntos con el resto:
-      enviar, marcar como aceptado o rechazado, contabilizar, exportar el PDF y
-      anular. Lo mismo sale con el botón derecho sobre la fila.
-    </p>
-    <div class="nota">
-      <span class="nota-tit">Los anulados no salen por defecto</span>
+    <div class="truco">
+      <span class="truco-tit">Todo se abre dentro de su proyecto</span>
       <p>
-        A propósito: así ninguna cifra tiene que acordarse de descontarlos. Están
-        en su propio filtro, que hace de papelera.
+        Abrir un presupuesto desde la lista lo abre en la tarjeta
+        <a href="proyectos.html#finanzas">Finanzas</a> de su proyecto, con la ruta
+        arriba (<em>Proyecto › Finanzas › PRE-2026-104</em>): un borrador, directo
+        en la hoja; uno aceptado, en el documento. <strong>← Presupuestos</strong>
+        te devuelve a la lista. Es la misma pantalla llegues por donde llegues.
       </p>
     </div>
 
-    <h2 id="clientes">Clientes</h2>
+    <h2 id="crear">Hacer un presupuesto</h2>
     <p>
-      <strong>Producción → Clientes.</strong> A quién se presupuesta. Arriba, cuántos
-      clientes hay, cuántos tienen presupuestos abiertos y cuánto se ha aceptado
-      este año. Debajo, la tabla con el NIF, el contacto, cuántos documentos tiene
-      cada uno, lo aceptado del año y el plazo de pago.
+      Se hace <strong>desde el proyecto, con su material</strong>. Hay dos puertas
+      y llevan al mismo sitio:
     </p>
-    <p>
-      La ficha de un cliente lleva sus <strong>datos fiscales</strong> (razón
-      social, NIF, domicilio, país e idioma), sus <strong>condiciones y
-      contacto</strong> (forma y plazo de pago, correo) y la lista de sus
-      documentos. Arriba, <strong>Editar</strong> y <strong>+ Presupuesto</strong>,
-      que crea uno ya a su nombre.
-    </p>
-    <p>
-      No hace falta darlos de alta antes. En el constructor el cliente se elige de
-      la lista y su NIF, su domicilio y su forma de pago vienen solos. Si escribes
-      uno que no existe, Bulx avisa de que creará su ficha al guardar y deja
-      <strong>completar datos</strong> sin salir.
-    </p>
-
-    <h2 id="crear">Montar un presupuesto</h2>
-    <p>Se puede empezar desde tres sitios:</p>
     <ul>
-      <li><strong>Desde el proyecto</strong>, en la pestaña
-        <a href="proyectos.html#finanzas">Finanzas</a>: eliges qué parte del
-        material cobras y pulsas <strong>Crear presupuesto</strong>. Nace con las
-        líneas, colgado del proyecto y, si toca, del subproyecto. Es el camino
-        normal.</li>
-      <li><strong>Desde Presupuestos → + Nuevo presupuesto</strong>: nace vacío y
-        hay que elegirle el proyecto.</li>
-      <li><strong>Desde la ficha de un cliente → + Presupuesto</strong>: nace con
-        ese cliente puesto.</li>
+      <li><strong>Desde el proyecto</strong>, en la tarjeta
+        <a href="proyectos.html#finanzas">Finanzas</a>: marcas <strong>Todo el
+        proyecto</strong> o las partes que quieras y pulsas <strong>Crear
+        presupuesto</strong>. Sale con las líneas del material, con sus
+        cantidades, días y precios, una sección por parte.</li>
+      <li><strong>Desde Presupuestos › + Nuevo presupuesto</strong>: pregunta
+        <strong>¿Para qué proyecto es?</strong> y te lleva directo a crearlo en su
+        Finanzas. Si es para un rodaje que aún no existe, <strong>Es para un
+        proyecto nuevo</strong>: primero se crea el proyecto.</li>
     </ul>
     <p>
-      El constructor tiene dos mitades. A la izquierda, el
-      <strong>material</strong>: el árbol de categorías del inventario y, al final,
-      <strong>Servicios y personal</strong>, que es el catálogo de tarifas. Marcas
-      varias cosas, pulsas <strong>Añadir</strong> y pasan todas de una vez. Si
-      añades algo que ya estaba, suma un día. A la derecha, lo que lleva el
-      presupuesto.
+      Si prefieres empezar de cero, en Finanzas está <strong>Presupuesto en
+      blanco</strong>. El cliente sale del proyecto.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Primero el material</span>
+      <p>
+        Un presupuesto se saca de lo que lleva el rodaje. Si el proyecto aún no
+        tiene material, Finanzas lo dice y te lleva a
+        <a href="proyectos.html#material">Material</a>. Las líneas sin precio
+        saldrían a 0 €: Bulx lo avisa antes de crear.
+      </p>
+    </div>
+
+    <h2 id="hoja">La hoja del presupuesto</h2>
+    <p>
+      Crear y editar es <strong>una sola pantalla</strong>, de arriba abajo:
     </p>
     <ol class="pasos">
-      <li><strong>El proyecto</strong> es lo único obligatorio para guardar. Si el
-        proyecto tiene subproyectos, al lado se elige a cuál pertenece; el
-        <strong>+</strong> crea uno nuevo ahí mismo.</li>
-      <li>Al lado, la <strong>fecha del documento</strong> y el
-        <strong>número</strong>. La fecha sale tal cual en el PDF. El número se pone
-        solo al guardar, pero puedes escribir uno propio.</li>
-      <li>Añade el material. Cada línea lleva <strong>una sola casilla, y son
-        días</strong>, con su precio por día. Con − y + se cambian; bajar de uno
-        quita la línea. El lápiz cambia el nombre de la línea solo en este
-        presupuesto.</li>
-      <li><strong>Más datos del documento</strong> despliega el resto: cliente, a la
-        atención de quién, la referencia del cliente (pedido, PO), válido hasta,
-        forma de pago, NIF y domicilio del cliente, un texto de presentación que
-        sale antes de las líneas, notas y las condiciones de este documento (si se
-        dejan vacías salen las generales de Ajustes).</li>
-      <li><strong>Guardar y enviar</strong>, el botón principal, guarda y abre el
-        envío de una vez. <strong>Exportar PDF</strong> es solo para cuando quieras
-        el archivo.</li>
+      <li><strong>Para quién.</strong> Lo que sale arriba del documento: el
+        proyecto y la parte, el cliente (sale del proyecto; cámbialo solo si es
+        otro), a la atención de quién, la referencia del cliente (pedido, PO), la
+        fecha del documento, hasta cuándo vale, la forma de pago y el número (se
+        pone solo, pero puedes escribir uno propio). Plegados, los
+        <strong>Datos fiscales del cliente</strong>: NIF y domicilio, si los
+        pide.</li>
+      <li><strong>Qué se cobra.</strong> Arriba, el buscador (nombre o código) y
+        <strong>Ver el catálogo</strong>: marcas lo que quieras y pulsas
+        <strong>Añadir</strong>. <strong>Otro concepto</strong> es para lo que no
+        está en el catálogo (un transporte, unas dietas) y
+        <strong>Sección</strong>, un título para agrupar líneas. Debajo, las
+        líneas: concepto, cantidad, días, precio por día, descuento e importe,
+        <strong>todo editable en su sitio</strong>. Intro baja a la línea de
+        abajo; las flechas suben y bajan la línea; la × la quita, y durante unos
+        segundos sale <strong>Deshacer</strong>.</li>
+      <li><strong>Textos del documento</strong>, plegados y opcionales: la
+        presentación que sale antes de las líneas, las notas y las condiciones de
+        este documento (si se dejan vacías salen las generales de Ajustes).</li>
     </ol>
+    <p>
+      A la derecha, siempre a la vista: el <strong>Total del presupuesto</strong>
+      sin IVA, con el descuento, el IVA y la retención; <strong>Cómo se
+      ve</strong>, con la plantilla y el fondo del PDF; y los botones
+      <strong>Descargar PDF</strong>, <strong>Ver como el cliente</strong> y
+      <strong>El cliente ha dicho que sí</strong>. En el móvil, el total y el PDF
+      van en una barra fija abajo.
+    </p>
+    <div class="truco">
+      <span class="truco-tit">Cambiar varias líneas a la vez</span>
+      <p>
+        Con dos líneas o más sale <strong>Cambiar a la vez</strong>: escribe los
+        días, la cantidad o el descuento por línea y pulsa Intro (o
+        <strong>Aplicar</strong>). Se pone en las líneas marcadas o, si no hay
+        ninguna marcada, en todas.
+      </p>
+    </div>
     <div class="truco">
       <span class="truco-tit">Lo que el rodaje ya está usando</span>
       <p>
-        Si el proyecto tiene material que todavía no está en el presupuesto
+        Si la parte del presupuesto tiene material que todavía no está en él
         —también lo que entró escaneando QR—, encima de las líneas sale el aviso
-        con cuántas líneas son y lo que suman, y un botón para
-        <strong>traerlas</strong>. No entra solo: un presupuesto que ya tiene el
-        cliente no puede cambiar por debajo.
+        con un botón para <strong>traer las líneas</strong>. No entra solo: un
+        presupuesto que ya tiene el cliente no puede cambiar por debajo.
       </p>
     </div>
+    <div class="ojo">
+      <span class="ojo-tit">Las líneas a 0 €</span>
+      <p>
+        Una línea sin precio sale marcada en la hoja, porque el cliente la verá a
+        0 € en el PDF. Antes de descargar, Bulx avisa: <strong>Ponerle
+        precio</strong> te lleva a la línea, o <strong>Descargar igual</strong>.
+      </p>
+    </div>
+
+    <h3 id="descuentos">Descuento, IVA y retención</h3>
+    <p>
+      Hay dos descuentos, y se pueden combinar. El de <strong>cada línea</strong>
+      se escribe en su casilla <strong>Dto.</strong>, o en varias a la vez con
+      «Cambiar a la vez». El <strong>Descuento</strong> del total se aplica sobre
+      la suma de todas las líneas. En el documento sale una columna
+      <strong>Dto.</strong> solo si alguna línea lo lleva.
+    </p>
+    <p>
+      Junto al total también van el <strong>IVA</strong> y la <strong>Retención
+      IRPF</strong>, que se resta del total. Los tres son porcentajes de 0 a 100: lo
+      que se sale no entra.
+    </p>
     <div class="ojo">
       <span class="ojo-tit">Nacen sin IVA</span>
       <p>
         Un presupuesto nuevo nace con el IVA, la validez, la retención y la forma de
-        pago de <a href="sistema.html#numeracion">Ajustes → Presupuestos</a>, y de
+        pago de <a href="sistema.html#numeracion">Ajustes › Presupuestos</a>, y de
         fábrica el IVA es 0. Con IVA 0 la fila del IVA no sale en el documento. Si un
-        trabajo lo lleva, se cambia en ese presupuesto desde
-        <strong>Personalizar presupuesto</strong>.
+        trabajo lo lleva, se cambia en ese presupuesto, junto al total.
       </p>
     </div>
 
-    <h3 id="personalizar">Personalizar presupuesto</h3>
-    <p>
-      Mientras metes material no hay nada a mano que reordene el documento. Todo
-      eso está detrás del botón <strong>Personalizar presupuesto</strong>:
-      <strong>+ Sección</strong> para agrupar líneas bajo un título,
-      <strong>+ Línea libre</strong> para lo que no está en ninguna lista, subir y
-      bajar, la unidad, el descuento de cada línea, el IVA y la plantilla del PDF.
-      <strong>Volver al material</strong> deja el modo normal.
-    </p>
-
-    <h3 id="descuentos">Descuentos</h3>
-    <p>
-      Hay dos, y se pueden combinar. El <strong>descuento global</strong> está en los
-      totales («Descuento global %») y se aplica sobre la suma de todas las líneas.
-      El <strong>descuento por líneas</strong> se pone a las que elijas: marca sus
-      casillas (o la de la cabecera para todas) y, en la barra que aparece, pulsa
-      <strong>Aplicar descuento…</strong>. Las líneas con descuento llevan una
-      etiqueta con el porcentaje, y desde la misma barra se quita. En el documento
-      sale una columna <strong>Dto.</strong> solo si alguna línea lo lleva.
-    </p>
-    <p>
-      En los totales también está la <strong>retención IRPF</strong>, que se resta
-      del total.
-    </p>
-
     <h3 id="guardado">Se guarda solo</h3>
     <p>
-      El constructor guarda mientras trabajas: al lado de Guardar pone
-      <strong>Guardando…</strong>, <strong>Guardado</strong> con la hora o
-      <strong>Sin guardar</strong>. Un presupuesto nuevo no se crea hasta que tiene
-      proyecto y al menos una línea.
+      La hoja guarda mientras escribes. Un presupuesto nuevo se guarda en cuanto
+      tiene proyecto y al menos una línea. Si falla la conexión, lo reintenta, y
+      antes de salir con cambios sin guardar te pregunta.
     </p>
     <p>
       Si otra persona tiene el mismo presupuesto abierto, arriba sale quién es. Si
-      los dos tocáis las líneas, el guardado automático se para y pone
-      <strong>No se está guardando</strong>: pulsa Guardar y decide qué hacer, para
-      que nadie borre el trabajo del otro sin darse cuenta.
+      los dos tocáis las líneas, el guardado automático se para y avisa, para que
+      nadie borre el trabajo del otro sin darse cuenta.
     </p>
 
     <h2 id="catalogo">El catálogo de tarifas</h2>
     <p>
-      Botón <strong>Catálogo</strong>. Son los conceptos que cobras y que no son
-      material físico: personal, servicios, dietas. Cada uno con categoría, nombre,
-      descripción, unidad (día, hora, unidad, sesión, proyecto o minuto) y precio
-      por defecto. <strong>+ Añadir ítem</strong> crea uno.
+      <strong>Presupuestos › Más › Catálogo</strong>. Son los conceptos que cobras y
+      que no son material físico: personal, servicios, dietas. Cada uno con
+      categoría, nombre, descripción, unidad (día, hora, unidad, sesión, proyecto o
+      minuto) y precio por defecto. <strong>+ Añadir ítem</strong> crea uno.
     </p>
     <p>
-      En el constructor aparecen al final del árbol, en <strong>Servicios y
-      personal</strong>. El material del <a href="material.html#inventario">inventario</a>
-      no hace falta meterlo aquí: entra con el precio por día de su ficha.
+      En la hoja y en Material aparecen junto al resto, al buscar o al abrir el
+      catálogo. El material del <a href="material.html#inventario">inventario</a> no
+      hace falta meterlo aquí: entra con el precio por día de su ficha.
     </p>
 
     <h2 id="documento">Ver el documento</h2>
     <p>
-      Abrir un presupuesto enseña <strong>el documento tal como lo recibe el
-      cliente</strong>, con su plantilla y su fondo. Arriba, el número, el cliente y
-      el proyecto, el estado y el total. Los botones cambian con el estado:
+      <strong>Ver como el cliente</strong> (desde la hoja) o abrir uno aceptado
+      enseña <strong>el documento tal como lo recibe el cliente</strong>, con su
+      plantilla y su fondo. Arriba, el número, el cliente y el proyecto, el estado
+      y el total. Los botones cambian con el estado:
     </p>
     <div class="tabla-caja">
       <table>
         <thead><tr><th>Estado</th><th>Botones</th></tr></thead>
         <tbody>
-          <tr><td>Borrador</td><td>Editar, PDF, Enviar.</td></tr>
-          <tr><td>Enviado</td><td>Aceptar…, Recordar, Nueva versión, PDF, Rechazado…, Reenviar.</td></tr>
-          <tr><td>Aceptado</td><td>PDF, Nueva versión, Enviar copia, Contabilizar.</td></tr>
-          <tr><td>Rechazado</td><td>Nueva versión, PDF, Enviar copia.</td></tr>
+          <tr><td>Sin aceptar</td><td>Editar, Aceptar…, Descargar PDF.</td></tr>
+          <tr><td>Aceptado</td><td>Descargar PDF, Nueva versión.</td></tr>
+          <tr><td>Rechazado</td><td>Nueva versión, Aceptar…, Descargar PDF.</td></tr>
+          <tr><td>Versión sustituida</td><td>Ir a la versión actual, Descargar PDF.</td></tr>
         </tbody>
       </table>
     </div>
     <p>
-      Además: <strong>Fechas…</strong>, que cambia la fecha, la validez y la
-      referencia sin abrir el constructor (mientras no esté aceptado);
-      <strong>Duplicar</strong>,
-      que crea una copia en borrador con número nuevo, para repetir la oferta a otro
-      cliente; y <strong>Anular</strong>, para quien tiene nivel total.
+      El resto va en la <strong>rueda de ajustes</strong>: <strong>Fecha y
+      validez</strong> (mientras no esté aceptado), <strong>Versión nueva</strong>,
+      <strong>Duplicar</strong> (una copia con número nuevo, en borrador; también de
+      uno aceptado), <strong>Quitar la aceptación</strong> y
+      <strong>Eliminar</strong>.
     </p>
-    <p>
-      Debajo del documento, la <strong>línea de tiempo</strong>: creado, cada envío
-      (a quién, quién lo mandó y un enlace a lo que recibió el cliente), cada vez que
-      el cliente lo abre, los recordatorios, las versiones, la respuesta del
-      cliente, la aceptación, la contabilización y lo que falta por hacer. Se ven los
-      cuatro últimos pasos; el resto, con <strong>Ver anteriores</strong>.
-    </p>
-    <div class="truco">
-      <span class="truco-tit">Desde el proyecto, sin salir del proyecto</span>
-      <p>
-        Un presupuesto abierto desde la pestaña Finanzas de un proyecto se enseña en
-        la misma pestaña, con una miga arriba (<em>Proyecto › Finanzas ›
-        PRE-2026-104</em>). Editar, enviar o aceptar se hace desde ahí, y pulsar el
-        nombre del proyecto en la miga te devuelve al proyecto.
-      </p>
-    </div>
     <h3 id="chat">Pasarlo por el chat</h3>
     <p>
       En el chat, el clip tiene <strong>Un presupuesto</strong>: sale como una
       tarjeta con el número, el cliente, el proyecto y el estado de hoy, y quien la
-      pulsa lo abre. Con el chat abierto, también puedes arrastrar una fila de la
-      lista hasta una conversación.
+      pulsa lo abre. Cuando se acepta un presupuesto, sale también en el
+      <a href="proyectos.html#chat">chat del rodaje</a>.
     </p>
 
-    <h2 id="versiones">Versiones y aceptación</h2>
+    <h2 id="aceptar">Cuando el cliente dice que sí</h2>
     <p>
-      Un presupuesto enviado ya no tiene Editar: si el cliente pide cambios,
-      <strong>Nueva versión</strong> pide la fecha y la validez nuevas, crea la v2
-      con todo copiado y <strong>te la abre para editarla</strong>. La v1 se queda
-      tal como se mandó.
+      La aceptación <strong>la apunta alguien de la casa</strong>. Se puede hacer
+      desde tres sitios, con la misma ventana:
     </p>
-    <p>
-      La nueva <strong>lleva la versión en el número</strong>: la v2 de PRE-2026-104
-      es <strong>PRE-2026-104-v2</strong>, en la pestaña, en el PDF, en el correo y en
-      el enlace.
-    </p>
-    <p>En ningún momento hay que adivinar dónde estás:</p>
     <ul>
-      <li><strong>Editando</strong>: «Estás editando la versión 2», qué versión tiene
-        el cliente y de qué fecha, y lo que pidió si la versión nace de una petición
-        de cambios.</li>
-      <li><strong>En el documento</strong>: si es un borrador, que el cliente todavía
-        no la ha visto; si ya se mandó, que es la que tiene el cliente. Con enlaces
-        para <strong>verla</strong> y <strong>comparar</strong>.</li>
-      <li><strong>Al enviar</strong>, arriba: «Envías la versión 3. Es la que sustituye
-        a la v2». Si es el mismo documento otra vez, dice que es un reenvío.</li>
+      <li><strong>Dice que sí</strong>, en la fila del presupuesto, en Finanzas del
+        proyecto.</li>
+      <li><strong>El cliente ha dicho que sí</strong>, en la hoja.</li>
+      <li><strong>Aceptar…</strong>, en el documento.</li>
     </ul>
     <p>
+      La ventana dice el número y el importe sin IVA, y pide <strong>quién lo
+      acepta</strong>, <strong>cuándo</strong>, <strong>cómo</strong> (por correo,
+      PDF firmado, por teléfono, en persona, orden de compra) y notas. Es la huella
+      que se enseña si alguien dice «yo no acepté eso». Antes de aceptar avisa de
+      las líneas a 0 € y del material que no llega esas fechas; se puede
+      <strong>Aceptar igualmente</strong>.
+    </p>
+    <p>
+      Aceptado, el presupuesto queda <strong>bloqueado</strong>: los cambios van en
+      una <a href="#versiones">versión nueva</a>. Si se aceptó por error,
+      <strong>Quitar la aceptación</strong> (en la rueda) lo devuelve a borrador;
+      queda apuntado quién lo hizo.
+    </p>
+
+    <h2 id="versiones">Versiones</h2>
+    <p>
+      Si el cliente pide cambios, <strong>Versión nueva</strong> pide la fecha y la
+      validez, crea la v2 con todo copiado y <strong>te la abre para
+      editarla</strong>. La v1 se queda tal como estaba.
+    </p>
+    <ul>
+      <li>La nueva <strong>lleva la versión en el número</strong>: la v2 de
+        PRE-2026-104 es <strong>PRE-2026-104-v2</strong>, en la lista y en el
+        PDF.</li>
+      <li>Solo hay <strong>una versión nueva en marcha</strong> a la vez: si ya hay
+        una, Bulx te lleva a ella.</li>
+      <li>Un aceptado <strong>sigue contando hasta que aceptes su versión
+        nueva</strong>. Entonces la vieja queda sustituida.</li>
+    </ul>
+    <p>
+      En el documento, la barra <strong>Versiones</strong> salta de una a otra, y
       <strong>Comparar</strong> enseña qué líneas son nuevas, cuáles cambian y cuáles
       se han quitado, y la diferencia de total. Las versiones sustituidas no salen en
-      la lista ni suman en Economía, y su enlace avisa al cliente de que hay una más
-      nueva.
-    </p>
-    <p>
-      <strong>Aceptar…</strong> pide quién lo acepta, cuándo, cómo (por correo, desde
-      el enlace, PDF firmado, por teléfono, en persona, orden de compra) y notas. Es la
-      huella que se enseña si alguien dice «yo no acepté eso». Aceptado, el
-      presupuesto queda <strong>bloqueado</strong>: los cambios van en una versión
-      nueva. <strong>Rechazado…</strong> pide el motivo y queda en el historial.
-    </p>
-    <p>
-      Pasada la fecha de validez, un enviado sale como <strong>Caducado</strong> en la
-      lista y en el documento. Se reactiva con una versión nueva con fecha nueva.
+      la lista ni suman en ninguna cifra.
     </p>
 
-    <h2 id="enviar">Enviar</h2>
+    <h2 id="enviar">Mandarlo al cliente</h2>
     <p>
-      <strong>Enviar</strong> (o <strong>Guardar y enviar</strong> desde el
-      constructor) abre el envío. Delante salen los tres de producción del proyecto
-      —Line Producer, Production Manager y Production Coordinator— y en
-      <strong>Alguien más…</strong> los contactos del proyecto y la plantilla. También
-      se puede escribir cualquier correo a mano. El asunto y el texto vienen
-      rellenos.
+      <strong>Bulx no manda presupuestos por correo.</strong> Pulsa
+      <strong>Descargar PDF</strong> (en la hoja, en el documento o en el botón de
+      tres puntos de la lista): el archivo se descarga de un clic, con un nombre
+      claro («Presupuesto PRE-2026-130 - Serie Faro.pdf»), y lo mandas tú desde tu
+      correo, como siempre.
     </p>
     <p>
-      <strong>Registrar envío</strong> manda el correo desde el buzón de
-      <a href="sistema.html#correo-saliente">Ajustes → Correo saliente</a>, por Microsoft
-      365, y lo apunta. Al lado, <strong>Descargar PDF</strong> y <strong>Abrir en
-      mi correo</strong>, por si prefieres mandarlo tú. Hace falta la capacidad
-      <a href="personas.html#capacidades">Enviar presupuestos al cliente</a>.
+      Cuando el cliente conteste, lo apuntas en
+      <a href="#aceptar">Cuando el cliente dice que sí</a>, o haces una
+      <a href="#versiones">versión nueva</a> si pide cambios.
     </p>
+    <h3 id="qr">El QR del documento</h3>
     <p>
-      El correo va <strong>con la marca de tu productora</strong>: su logo, su nombre
-      y su color, de <a href="sistema.html#empresa">Ajustes → Empresa</a>. Bulx solo aparece en letra pequeña al pie.
-      Lleva el proyecto, el total, la validez y dos botones: <strong>Ver el
-      presupuesto</strong> y <strong>Aceptar o pedir cambios</strong>. No adjunta
-      el PDF: lleva el enlace.
-    </p>
-    <p>
-      Solo un borrador pasa a «enviado». Mandar uno aceptado no lo devuelve atrás:
-      por eso el botón se llama <strong>Reenviar</strong> mientras se espera
-      respuesta y <strong>Enviar copia</strong> cuando ya está decidido.
-    </p>
-
-    <h3 id="enlace">Lo que ve el cliente</h3>
-    <p>
-      El enlace abre la <strong>copia exacta</strong> del documento tal como se
-      mandó. El cliente no necesita cuenta. Arriba ve una portada con lo esencial
-      (proyecto, cliente, total, fecha, validez y si está pendiente, aceptado o hay
-      una versión más nueva), debajo el documento entero, y al final la caja
-      <strong>«¿Te encaja el presupuesto?»</strong>. Tiene <strong>Descargar
-      PDF</strong> e <strong>Imprimir</strong>, y una barra fija abajo con el total
-      que lleva a la caja.
-    </p>
-    <p>
-      En esa caja escribe su nombre y, si quiere, un comentario. Puede
-      <strong>aceptarlo</strong> (se le pide confirmar en la misma página) o
-      <strong>pedir cambios</strong>. Cada vez que abre el enlace queda apuntado:
-      en la línea de tiempo sale <strong>«El cliente abrió el documento»</strong>.
-      Si ya está aceptado, caducado o sustituido, la página lo dice y no deja
-      responder.
-    </p>
-
-    <h3 id="respuestas">Cuando el cliente responde, mandáis vosotros</h3>
-    <p>
-      La respuesta <strong>no cambia nada sola</strong>: queda pendiente de revisar y
-      el presupuesto sigue en «enviado» hasta que alguien de la casa decide.
-    </p>
-    <p>Para que no se pase, se ve en varios sitios a la vez:</p>
-    <ul>
-      <li>Una <strong>franja</strong> encima de las pestañas, en cualquier página, con
-        quién ha respondido y qué dice. Un clic abre el presupuesto.</li>
-      <li>La <strong>campana</strong> la cuenta como urgente.</li>
-      <li>En la <strong>lista</strong>, la fila lleva «El cliente acepta» o «Pide
-        cambios», y sale en <strong>Ha contestado el cliente</strong>.</li>
-      <li>En el <strong>documento</strong>, una cinta con lo que dijo y tres botones:
-        <strong>Confirmar aceptación</strong> (sale relleno con su nombre, la fecha y
-        sus notas), <strong>Nueva versión</strong> o <strong>Dar por vista</strong>,
-        que quita el aviso sin cambiar nada.</li>
-      <li>Un <strong>correo interno</strong>, con la marca de Bulx, a quien lo envió
-        (si no tiene correo, al buzón remitente), con el botón <strong>Abrir en
-        Bulx</strong>.</li>
-      <li>Un <strong>aviso en el móvil</strong>, en la app de Bulx, a quien lleva
-        presupuestos.</li>
-    </ul>
-    <p>
-      Con Bulx abierto en pantalla, se pregunta cada minuto si hay respuestas nuevas.
-      En la franja, <strong>Avisarme también en el escritorio</strong> añade el
-      aviso del navegador.
-    </p>
-    <div class="ojo">
-      <span class="ojo-tit">Si el correo no sale</span>
-      <p>
-        El intento queda en la línea de tiempo como <strong>Envío fallido</strong>, con
-        su motivo, y el estado no cambia. Lo más común: la aplicación no tiene el
-        permiso <strong>Mail.Send</strong> en Microsoft 365, o el buzón remitente no
-        existe. Si en Ajustes → Correo saliente el estado es «Solo se registra el
-        envío», se apunta pero no se manda nada.
-      </p>
-    </div>
-
-    <h2 id="recordar">Recordar al cliente</h2>
-    <p>
-      Para el presupuesto que nadie contesta. <strong>Recordar</strong> le reenvía al
-      cliente el mismo enlace, a los destinatarios del último envío, para que lo
-      acepte o pida cambios. Antes de mandarlo dice a quién va y cuántas veces se le
-      ha recordado ya. Está en el documento y en <strong>Se está enfriando</strong>,
-      y solo sale en un enviado que se mandó por correo, sin respuesta y sin
-      caducar. El recordatorio lleva también la marca de tu productora.
-    </p>
-    <p>
-      También puede hacerlo solo. En <a href="sistema.html#numeracion">Ajustes →
-      Presupuestos → Recordatorios de aceptación</a>:
-    </p>
-    <ul>
-      <li><strong>Recordar solo, por correo</strong>: apagado de fábrica. Encendido,
-        manda un recordatorio cuando un enviado lleva sin respuesta los días de
-        <strong>Recordar si no contestan en</strong> (en Seguimiento, 7 de fábrica).
-        Solo en horario de oficina, de lunes a viernes.</li>
-      <li><strong>Cuántos recordatorios como mucho</strong>: 2 de fábrica, uno cada
-        esos días.</li>
-      <li><strong>Si no contestan tras el último, cerrar la petición</strong>: pasados
-        otros tantos días, el presupuesto queda como rechazado («Cerrado sin
-        respuesta» en la línea de tiempo) y el enlace se lo dice al cliente. El último
-        recordatorio le avisa de la fecha.</li>
-    </ul>
-    <p>
-      La cuenta empieza en el último envío o recordatorio; si reenvías el
-      presupuesto, empieza de cero. No se recuerda lo caducado, lo que ya ha
-      contestado ni las versiones sustituidas.
+      Todas las plantillas llevan un QR único de cada presupuesto. Quien lo lee con
+      el móvil ve una página que dice si es <strong>auténtico</strong>, quién lo
+      emite, el número, las fechas, el cliente, el importe y el estado. Si el papel
+      no coincide con los datos de hoy, o el presupuesto ya no vale (anulado,
+      sustituido), la página lo dice. Un código que no existe sale como
+      <strong>No verificado</strong>.
     </p>
 
     <h2 id="estados">Los estados</h2>
@@ -453,131 +344,114 @@
       <table>
         <thead><tr><th>Estado</th><th>Qué significa</th></tr></thead>
         <tbody>
-          <tr><td>Borrador</td><td>Se está montando. No ha salido de casa.</td></tr>
-          <tr><td>Enviado</td><td>Está en manos del cliente, esperando respuesta.</td></tr>
-          <tr><td>Caducado</td><td>Enviado y con la validez vencida. Se reactiva con una versión nueva.</td></tr>
-          <tr><td>Aceptado</td><td>Dijo sí y alguien de la casa lo confirmó. Queda bloqueado.</td></tr>
-          <tr><td>Rechazado</td><td>Dijo no, o se cerró solo sin respuesta. Se queda como histórico.</td></tr>
-          <tr><td>Anulado</td><td>Retirado. No suma en ninguna cifra.</td></tr>
+          <tr><td>Sin aceptar</td><td>Un borrador: se está montando o espera la respuesta del cliente. Se edita.</td></tr>
+          <tr><td>Aceptado</td><td>El cliente dijo sí y alguien de la casa lo apuntó. Cuenta en todas las cifras y queda bloqueado.</td></tr>
+          <tr><td>Rechazado</td><td>Dijo no. Se queda como histórico; se puede aceptar si cambia de idea.</td></tr>
+          <tr><td>En la papelera</td><td>Eliminado. No cuenta en ninguna cifra y se puede restaurar.</td></tr>
         </tbody>
       </table>
     </div>
-
-    <h2 id="contabilizar">Contabilizar</h2>
     <p>
-      Contabilizar un presupuesto <strong>suma los días de alquiler a cada artículo
-      del inventario</strong> que lleva. Es lo que hace que un foco sepa cuántos días
-      ha trabajado y cuántas veces ha salido. En Economía, lo contabilizado cuenta
-      como «Facturado».
+      Los presupuestos que se mandaron con Bulx cuando aún enviaba correos salen
+      como <strong>Sin aceptar</strong>, y alguno puede salir como
+      <strong>Caducado</strong> si pasó su validez.
     </p>
-    <ul>
-      <li>Lo puede hacer quien tiene nivel <strong>total</strong> en Presupuestos o la
-        capacidad <a href="personas.html#capacidades">Contabilizar presupuestos</a>.</li>
-      <li>El presupuesto tiene que estar <strong>aceptado</strong>.</li>
-      <li><strong>Solo una vez.</strong> Uno ya contabilizado no se vuelve a
-        contabilizar, para que los días no se cuenten dos veces.
-        <strong>Descontabilizar</strong> lo deshace.</li>
-    </ul>
 
-    <h2 id="anular">Anular</h2>
+    <h2 id="lo-que-cuenta">Lo aceptado es lo que cuenta</h2>
     <p>
-      Los presupuestos <strong>no se borran: se anulan</strong>. Anular pide un motivo
-      (opcional), lo saca de las listas y de las cifras y lo lleva al filtro
-      Anulados, donde se puede <strong>Restaurar</strong>. Su número no se vuelve a
-      usar. Hace falta nivel total en Presupuestos.
+      No hay que hacer nada más después de aceptar: <strong>ya no existe el paso
+      de «Contabilizar»</strong>. Un presupuesto aceptado cuenta en
+      <a href="cuentas.html#economia">Economía</a>, en Finanzas del proyecto, en
+      Rentabilidad, en Estadísticas y en los días y veces que ha salido cada
+      material del <a href="material.html#inventario">inventario</a>.
     </p>
     <p>
-      Desde Anulados, <strong>Borrar del todo</strong> lo destruye de verdad. Pide
-      escribir <code>BORRAR</code> y no tiene vuelta atrás.
+      Deja de contar en cuanto se le quita la aceptación o se elimina, y los
+      contadores del material se ponen al día solos. Si un departamento hace el
+      <a href="cuentas.html#cierres">cierre del rodaje</a>, manda el cierre: las
+      líneas de ese departamento en el presupuesto dejan de contar, para que nada
+      salga dos veces.
     </p>
     <div class="nota">
-      <span class="nota-tit">Anular no devuelve el material</span>
+      <span class="nota-tit">Siempre sin IVA</span>
       <p>
-        Si el presupuesto estaba contabilizado, anularlo no le quita los días al
-        inventario. Bulx lo avisa al anular.
+        Finanzas, Presupuestos y Economía cuentan la base, sin IVA: es lo que se
+        vende. Donde un presupuesto lleva IVA, el importe con IVA sale debajo, en
+        pequeño.
       </p>
     </div>
 
+    <h2 id="anular">Eliminar y la papelera</h2>
+    <p>
+      Los presupuestos <strong>no se borran de primeras: van a la
+      papelera</strong>. <strong>Eliminar</strong> (en la rueda del documento, en la
+      papelera de cada fila de Finanzas o <strong>Mover a la papelera</strong> en la
+      lista) pide un motivo opcional y lo saca de las listas y de las cifras. Si
+      estaba aceptado, avisa de que deja de contar. Hace falta nivel total en
+      Presupuestos.
+    </p>
+    <p>
+      En la pestaña <strong>Papelera</strong> de la lista, o en <strong>En la
+      papelera</strong> al final de Finanzas, cada uno tiene
+      <strong>Restaurar</strong>. Su número no se vuelve a usar.
+    </p>
+    <p>
+      Desde la papelera de la lista, <strong>Borrar del todo</strong> lo destruye de
+      verdad. Pide escribir <code>BORRAR</code> y no tiene vuelta atrás.
+    </p>
+
     <h2 id="factura">Y la factura</h2>
     <p>
-      <strong>Bulx no hace facturas.</strong> Presupuesta, manda, recoge la
-      aceptación y contabiliza el material; la factura se hace fuera, con el
-      programa de siempre. El PDF y el número del presupuesto aceptado son lo que se
-      le pasa a quien factura.
+      <strong>Bulx no hace facturas.</strong> Presupuesta y recoge la aceptación; la
+      factura se hace fuera, con el programa de siempre. El PDF y el número del
+      presupuesto aceptado son lo que se le pasa a quien factura.
     </p>
 
     <h2 id="plantillas">Plantillas y PDF</h2>
     <p>
-      Dos plantillas, <strong>Sobria</strong> y <strong>Clásico</strong>. La que usa
-      cada presupuesto nuevo se elige en <a href="sistema.html#numeracion">Ajustes →
-      Diseño del documento</a>, y ahí mismo <strong>Editar diseño</strong> abre el
-      montador de bloques de esa plantilla.
+      La plantilla de cada presupuesto nuevo se elige en
+      <a href="sistema.html#numeracion">Ajustes › Documentos › Diseño del
+      documento</a>. Todos salen en A4.
     </p>
     <ul>
-      <li><strong>Formato de la hoja</strong>: A4 es lo normal. A3 solo si necesitas
-        el doble de superficie para un fondo a página completa.</li>
-      <li><strong>Fondo del documento</strong>: la imagen a página completa detrás de
-        todo. Acepta PDF —se convierte aquí mismo tomando la primera página— o
-        PNG/JPG.</li>
-      <li><strong>Aspecto del bloque</strong>: al pulsar un bloque en el editor se
-        cambian su fondo, el color del texto y el borde. Sale igual en el editor y en
-        el PDF.</li>
+      <li><strong>Predeterminadas</strong>, con el diseño cerrado de Bulx:
+        Editorial, Noche (la Editorial en oscuro), Galería y Ejecutiva. Solo ponen
+        vuestro logo.</li>
+      <li><strong>Personalizadas</strong>: Sobria y Clásico, que vienen de serie, y
+        las que montéis con el editor de bloques. Solo estas llevan el
+        <strong>fondo del documento</strong>, vuestro papel con membrete.</li>
     </ul>
     <p>
-      El botón <strong>Ajustes PDF</strong> de la lista abre los datos de la empresa
-      que salen en la cabecera, los colores, el pie, las condiciones y el fondo. Un
-      presupuesto suelto puede cambiar de plantilla desde
-      <strong>Personalizar presupuesto</strong>.
+      Un presupuesto suelto cambia de plantilla en la hoja, en <strong>Cómo se
+      ve</strong>, y lo que eliges es lo que sale: la plantilla no cambia sola.
+      <strong>Presupuestos › Más › Ajustes del PDF</strong> abre el fondo y la imagen
+      de los documentos.
     </p>
 
     <h2 id="app">En el iPhone y el iPad</h2>
     <p>
       La app de Bulx tiene <strong>Presupuestos</strong> en el menú y en la ficha de
-      cada rodaje. Sirve para <strong>mirar</strong>: la lista con sus filtros
-      (Enviados, Aceptados, Borradores, Rechazados), y en cada uno el documento, los
-      totales, las líneas, las versiones y <strong>Qué ha pasado</strong>, que es la
-      misma línea de tiempo de la web. Se puede exportar el PDF y compartirlo en el
-      chat.
+      cada rodaje. Sirve para <strong>mirar</strong>: la lista con sus filtros, y en
+      cada uno el documento, los totales, las líneas y las versiones. Se puede
+      exportar el PDF y compartirlo en el chat.
     </p>
     <p>
-      <strong>Crear, editar, enviar y aceptar presupuestos se hace en la web.</strong>
+      <strong>Crear, editar y aceptar presupuestos se hace en la web.</strong>
       La app también tiene Clientes y Economía.
     </p>
 
     <h2 id="economia">Economía</h2>
     <p>
-      <strong>Producción → Economía.</strong> Los números del negocio, con dos filtros
-      arriba: <strong>año</strong> y <strong>proyecto</strong>, y un botón para
-      sacarlo en Excel.
+      Economía ya no está en Producción: vive en <strong>Cuentas ›
+      Economía</strong>, junto a los cierres de rodaje, la rentabilidad y los días de
+      rodaje. Allí cuenta lo aceptado (y los cierres), sin IVA y con filtro de TVC o
+      Film. Todo está en <a href="cuentas.html#economia">Cuentas y estadísticas ·
+      Economía</a>.
     </p>
-    <div class="tabla-caja">
-      <table>
-        <thead><tr><th>Bloque</th><th>Qué contesta</th></tr></thead>
-        <tbody>
-          <tr><td>Ingreso firme</td><td>Lo contabilizado más lo aceptado, comparado con el año anterior, y cómo va mes a mes.</td></tr>
-          <tr><td>Embudo comercial</td><td>Cuánto hay facturado (contabilizado), aceptado, enviado y en borrador.</td></tr>
-          <tr><td>Facturado, Pendiente de cobro, En el aire</td><td>Cómo se mueve cada etapa en los últimos meses.</td></tr>
-          <tr><td>Margen tras el taller</td><td>El ingreso firme menos lo gastado en reparaciones de flota.</td></tr>
-          <tr><td>Movimiento mensual</td><td>Cada mes, por etapa, con el gasto de taller al lado.</td></tr>
-          <tr><td>Por cobrar</td><td>Aceptados sin contabilizar y enviados que llevan días sin respuesta.</td></tr>
-          <tr><td>Por proyecto y por cliente</td><td>Qué ha dejado cada rodaje y quién se lleva el ingreso.</td></tr>
-          <tr><td>Presupuestos</td><td>La tabla de lo que se está viendo, con filtros por estado.</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="nota">
-      <span class="nota-tit">Quién puede entrar aquí</span>
-      <p>
-        Economía es su propia área de permisos, separada de Presupuestos. Se puede dar
-        acceso a los presupuestos sin dar acceso a los números del negocio, y es lo
-        normal. Quien no tiene acceso a Mantenimiento ve Economía sin el gasto de
-        taller.
-      </p>
-    </div>
 
-    <a class="siguiente" href="flota.html">
+    <a class="siguiente" href="cuentas.html">
       <span class="siguiente-et">Siguiente</span>
-      <span class="siguiente-nom">04 · Flota</span>
+      <span class="siguiente-nom">04 · Cuentas y estadísticas</span>
     </a>
 
     <div class="pie">

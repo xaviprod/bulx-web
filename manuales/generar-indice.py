@@ -15,8 +15,9 @@
 import io, re, json
 
 PAGS = [('empezar.html','Empezar'), ('proyectos.html','Proyectos'),
-        ('presupuestos.html','Presupuestos'), ('flota.html','Flota'),
-        ('material.html','Material'), ('tecnologia.html','Tecnología'),
+        ('presupuestos.html','Presupuestos'), ('cuentas.html','Cuentas'),
+        ('flota.html','Flota'), ('material.html','Material'),
+        ('tecnologia.html','Tecnología'), ('soporte.html','Soporte IT'),
         ('personas.html','Personas'), ('sistema.html','Ajustes')]
 
 CLAVES = {
@@ -25,16 +26,14 @@ CLAVES = {
  'empezar.html#permisos': 'no veo no me aparece falta una sección oculto',
  'empezar.html#guardado': 'se pierde no guarda banda roja aviso',
  'proyectos.html#crear': 'nuevo rodaje empezar proyecto fechas cliente',
- 'proyectos.html#roles': 'line producer production manager coordinator correo destinatario',
  'proyectos.html#subproyectos': 'departamento cámara iluminación segunda unidad',
  'proyectos.html#flota': 'coches del proyecto vehículos asignados días sin días',
  'proyectos.html#equipo': 'crew quién va en cada coche matriz puestos',
  'presupuestos.html#crear': 'hacer un presupuesto nuevo líneas secciones iva',
  'presupuestos.html#factura': 'facturar convertir emitir cif domicilio',
- 'presupuestos.html#contabilizar': 'días de alquiler sumar inventario',
  'presupuestos.html#anular': 'borrar presupuesto eliminar factura',
  'presupuestos.html#plantillas': 'pdf diseño membrete fondo logo a3 a4',
- 'presupuestos.html#economia': 'márgenes facturación embudo cifras negocio gasto',
+ 'cuentas.html#economia': 'márgenes facturación embudo cifras negocio gasto',
  'flota.html#itv': 'seguro tarjeta de transporte caduca vencimiento apto no apto',
  'flota.html#salidas': 'fotos daños revisión estado combustible cuentakilómetros coche vehículo furgoneta camión antes y después',
  'flota.html#taller': 'avería reparación orden mantenimiento parado',
@@ -51,7 +50,7 @@ CLAVES = {
  'personas.html#empleados': 'plantilla trabajadores contacto departamento cargo',
  'personas.html#crew': 'usuarios dar acceso alta alguien nuevo persona entrar contraseña',
  'personas.html#permisos': 'qué puede hacer niveles lectura edición total área',
- 'personas.html#capacidades': 'ver precios importar exportar enviar contabilizar ocultar importes',
+ 'personas.html#capacidades': 'ver precios importar exportar enviar ocultar importes',
  'personas.html#contrasena': 'cambiar clave olvidada resetear',
  'personas.html#quitar': 'desactivar quitar acceso se va alguien',
  'personas.html#mi-perfil': 'mi foto mis datos mis dispositivos mi material',
@@ -61,6 +60,14 @@ CLAVES = {
  'sistema.html#empresa': 'cif nif domicilio iban forma de pago datos fiscales',
  'sistema.html#guardado': 'no se guarda banda roja dos servidores memoria se borran cosas desaparecen se pierden datos',
  'flota.html#calendario': 'asignar coche a rodaje ocupar días conductor reservar vehículo dar un coche camión furgoneta',
+ 'cuentas.html#te-toca': 'aviso notificación terminar rodaje me toca cerrar departamento cámara flota luces it',
+ 'cuentas.html#quien-cierra': 'responsable departamento jefe de cámara quién cierra asignar',
+ 'cuentas.html#cierres': 'cierre de rodaje lo que salió material usado facturar departamento',
+ 'cuentas.html#rentabilidad': 'beneficio amortizar compensa comprar material rinde',
+ 'cuentas.html#estadisticas': 'cifras récords ranking más usado ganado vehículo',
+ 'soporte.html#pedir-ayuda': 'incidencia ayuda it ordenador no funciona problema solicitud ticket',
+ 'soporte.html#sin-cuenta': 'sin usuario externo freelance pedir ayuda sin entrar',
+ 'soporte.html#panel': 'ticket asignar prioridad estado técnico',
  'presupuestos.html#enviar': 'mandar correo email cliente destinatario envío enviar presupuesto factura',
 }
 

@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Las cuentas en Bulx: cierres de rodaje por departamento y el aviso de «te toca el cierre», Economía, la rentabilidad del material, los días de rodaje, el recuento del inventario y Estadísticas.">
+<link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
+<title>Cuentas y estadísticas · Manuales de Bulx</title>
+<link rel="canonical" href="https://bulx.es/manuales/cuentas.html">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://bulx.es/manuales/cuentas.html">
+<meta property="og:title" content="Cuentas y estadísticas · Manuales de Bulx">
+<meta property="og:description" content="Las cuentas en Bulx: cierres de rodaje por departamento y el aviso de «te toca el cierre», Economía, la rentabilidad del material, los días de rodaje, el recuento del inventario y Estadísticas.">
+<meta property="og:image" content="https://bulx.es/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="barra">
+  <a class="marca" href="index.html" aria-label="Manuales de Bulx"><img src="../img/bulx-negro.png" alt="Bulx" width="84" height="25"><span>Manuales</span></a>
+  <div class="barra-der">
+    <a class="volver" href="index.html">Todos los manuales</a>
+    <button class="tema" type="button"></button>
+  </div>
+</header>
+
+<div class="marco">
+  <nav class="indice">
+    <p class="indice-tit">04 · Cuentas y estadísticas</p>
+    <ol>
+      <li><a href="#cierres">Cierres de rodaje</a></li>
+      <li><a href="#quien-cierra">Quién cierra cada departamento</a></li>
+      <li><a href="#te-toca">«Te toca el cierre»</a></li>
+      <li><a href="#hacer-cierre">Hacer un cierre</a></li>
+      <li><a href="#rentman">Lo importado de Rentman</a></li>
+      <li><a href="#economia">Economía</a></li>
+      <li><a href="#rentabilidad">Rentabilidad del material</a></li>
+      <li><a href="#dias-rodaje">Días de rodaje</a></li>
+      <li><a href="#recuento">Recuento del inventario</a></li>
+      <li><a href="#estadisticas">Estadísticas</a></li>
+    </ol>
+    <p class="indice-tit">Siguiente</p>
+    <ol><li><a href="flota.html">05 · Flota</a></li></ol>
+</nav>
+
+  <main class="texto">
+    <h1>Cuentas y estadísticas</h1>
+    <p class="entradilla">
+      Lo que ha dejado cada rodaje, cada artículo y cada vehículo. En el menú,
+      la sección <strong>Cuentas</strong> junta <strong>Cierres de rodaje</strong>,
+      <strong>Economía</strong>, <strong>Rentabilidad</strong>, <strong>Días de
+      rodaje</strong> y <strong>Recuento</strong>. <strong>Estadísticas</strong> va
+      arriba del todo, junto al Dashboard y Mi agenda. Todas las cifras van
+      <strong>sin IVA</strong>.
+    </p>
+
+    <h2 id="cierres">Cierres de rodaje</h2>
+    <p>
+      <strong>Cuentas › Cierres de rodaje.</strong> Al acabar un rodaje, cada
+      departamento apunta lo que salió de verdad: qué, cuántas unidades, cuántos
+      días y a qué precio por día. Eso es el <strong>cierre</strong>. Hay uno por
+      rodaje y departamento, y cierran <strong>Cámara, Luces, Grip, Flota, IT y
+      Facilities</strong> (cuáles de ellos, lo decide la casa: lo ves en
+      <a href="#quien-cierra">Quién cierra cada departamento</a>).
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Qué cuenta y qué no</span>
+      <p>
+        Solo cuentan los cierres <strong>cerrados</strong>. Uno a medias no cuenta.
+        Cuando un departamento está cerrado, <strong>manda el cierre</strong>: en
+        Economía entra como aceptado y en Rentabilidad cada artículo suma sus días y
+        su importe con descuento. Las líneas de ese departamento en los presupuestos
+        del mismo rodaje dejan de contar, para que nada salga dos veces. Los
+        departamentos sin cierre siguen contando por su presupuesto aceptado, como
+        siempre.
+      </p>
+    </div>
+    <p>
+      Arriba, tres pestañas: <strong>Por cerrar</strong> (rodajes terminados con
+      algo sin cerrar), <strong>Cerrados</strong> y <strong>Todos</strong>. Al lado,
+      el buscador por proyecto o cliente y, para quien administra, el botón
+      <strong>Más</strong>. Debajo, tres cifras: departamentos por cerrar, cerrados
+      este año y el total cerrado este año.
+    </p>
+    <p>
+      Si tienes algo pendiente, lo primero que ves es el bloque
+      <strong>Te toca</strong>, con tus cierres de rodajes ya terminados, del más
+      reciente al más viejo, y el botón <strong>Hacer el cierre</strong> (o
+      <strong>Seguir con el cierre</strong> si ya lo empezaste).
+    </p>
+    <p>
+      Después, la lista. Cada rodaje dice cuánto hace que terminó («Terminó hace 3
+      días», en rojo si pasa de una semana sin cerrar) y cuántos departamentos
+      lleva cerrados, con una barra. Debajo, <strong>una tarjeta por
+      departamento</strong> que tuvo algo en ese rodaje:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>La tarjeta dice</th><th>Qué significa</th></tr></thead>
+        <tbody>
+          <tr><td>Sin cerrar</td><td>Nadie ha empezado el cierre.</td></tr>
+          <tr><td>A medias</td><td>Está empezado pero no cerrado. Todavía no cuenta.</td></tr>
+          <tr><td>Un importe</td><td>Cerrado, con su total sin IVA.</td></tr>
+          <tr><td>Te toca a ti · Lo cierra Juanfran · Sin responsable</td><td>Quién tiene que hacerlo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Pulsar la tarjeta abre ese cierre. Si un departamento no sale porque Bulx no
+      sabía que estuvo en el rodaje, <strong>+ Otro departamento</strong> lo añade.
+    </p>
+
+    <h2 id="quien-cierra">Quién cierra cada departamento</h2>
+    <p>
+      <strong>Cierres de rodaje › Más › Quién cierra cada departamento.</strong>
+      Una persona por departamento. Es a quien le llega el aviso al acabar cada
+      rodaje. Lo elige quien administra la casa.
+    </p>
+    <ul>
+      <li>Esa persona <strong>puede hacer el cierre de su departamento</strong>
+        aunque no tenga permiso de Proyectos, Material ni Economía. Solo el suyo; por eso
+        le sale <strong>Cierres de rodaje</strong> en el menú.</li>
+      <li>En pantalla, «Vehículos» se llama <strong>Flota</strong>: el cierre de
+        los coches es «Cierre de Flota».</li>
+      <li>Si algún departamento se queda sin nadie, sale un aviso amarillo arriba
+        de la lista con <strong>Elegir quién cierra</strong>: sin responsable, a
+        nadie le llega el aviso.</li>
+    </ul>
+    <p>
+      En el mismo menú, <strong>Qué departamentos se cierran</strong>: una casa que
+      no cierra IT, por ejemplo, lo desmarca y deja de salirle «por cerrar». Los
+      cierres que ya estaban hechos siguen contando.
+    </p>
+
+    <h2 id="te-toca">«Te toca el cierre»</h2>
+    <p>
+      Cuando acaba un rodaje, Bulx avisa al responsable de cada departamento que
+      tuvo algo y no está cerrado. Por varias vías:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Dónde</th><th>Qué llega</th></tr></thead>
+        <tbody>
+          <tr><td>El móvil</td><td>El día después del último día de rodaje, desde las 9: <em>«Juanfran, te toca el cierre de cámara»</em>, con el rodaje y cuándo terminó. A los tres días, si sigue sin cerrar, un recordatorio. Y ya no insiste más. Solo avisa de rodajes terminados en la última semana.</td></tr>
+          <tr><td>La web, al entrar</td><td>Una ventana con lo mismo y, si hay más, «También te toca» con los demás. <strong>Hacer el cierre</strong> lo abre; <strong>Más tarde</strong> la calla hasta mañana.</td></tr>
+          <tr><td>La campana</td><td>«Te toca el cierre de Cámara», con el rodaje. Pulsarlo abre ese cierre. Pasados tres días sale como urgente.</td></tr>
+          <tr><td>El chat del rodaje</td><td>Bulx escribe «Rodaje terminado. Toca hacer los cierres» con quién cierra cada departamento.</td></tr>
+          <tr><td>Cierres de rodaje</td><td>El bloque <strong>Te toca</strong>, arriba del todo.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="truco">
+      <span class="truco-tit">El aviso se apaga solo</span>
+      <p>
+        En cuanto cierras el departamento, desaparece de la ventana, de la campana
+        y de «Te toca». No hay que marcar nada como leído.
+      </p>
+    </div>
+
+    <h2 id="hacer-cierre">Hacer un cierre</h2>
+    <p>
+      Arriba salen el rodaje, «Cierre de Cámara», si está cerrado o no y quién lo
+      cierra. Mientras está abierto, tres pasos:
+    </p>
+    <ol class="pasos">
+      <li><strong>Revisa lo que salió.</strong> Bulx ya ha puesto lo que sabe de
+        ese rodaje y ese departamento: el material del proyecto, las líneas de los
+        presupuestos aceptados y lo que salió con el QR. Quita lo que no salió y
+        añade lo que falte.</li>
+      <li><strong>Ajusta cantidades, días y precios.</strong></li>
+      <li><strong>Cierra</strong> con el botón de abajo. Desde ese momento cuenta
+        en Economía y Rentabilidad.</li>
+    </ol>
+    <p>
+      En una línea, encima de la lista: las fechas del <strong>Rodaje</strong> y el
+      <strong>Descuento general</strong>, que se aplica a todas las líneas.
+    </p>
+    <p>
+      <strong>Lo que salió</strong> es la lista: artículo, cantidad, días, € / día y
+      total. Debajo del nombre de cada línea, de dónde viene (Material del
+      proyecto, Presupuesto, QR, A mano). Para añadir:
+    </p>
+    <ul>
+      <li><strong>Añadir del inventario de Cámara…</strong>: busca y pulsa. Marca
+        <strong>Todo el inventario</strong> si lo que buscas es de otro
+        departamento. Si ya estaba en la lista, suma una unidad.</li>
+      <li><strong>Lo que dice Bulx</strong>: vuelve a traer lo que Bulx sabe del
+        rodaje y aún no está en la lista. Útil si has borrado algo sin querer.</li>
+      <li><strong>Línea a mano</strong>: para lo que no está en el inventario (un
+        alquiler a otra casa, un consumible).</li>
+    </ul>
+    <p>
+      El descuento por línea no sale de entrada. Si una línea lleva un descuento
+      distinto, pulsa <strong>Poner descuento a una línea</strong> y aparece la
+      columna; vacío quiere decir «el general».
+    </p>
+    <p>
+      Una línea sin artículo del inventario tiene <strong>Enlazar</strong>: dices qué
+      artículo es y sus días cuentan en Rentabilidad. Se puede hacer también con el
+      cierre ya cerrado, porque no cambia ningún importe (y
+      <strong>Desenlazar</strong> lo deshace).
+    </p>
+    <p>
+      Debajo, las <strong>Notas del cierre</strong>: roturas, faltas, lo que se
+      cobró aparte.
+    </p>
+    <p>
+      Abajo, fija mientras bajas, la barra con el <strong>Total sin IVA</strong>,
+      cuántas líneas y lo que sería sin descuento, y los botones
+      <strong>Borrar</strong> y <strong>Cerrar Cámara</strong> (o Cerrar Luces,
+      Cerrar Flota…). Antes de cerrar te enseña el total y te pide que lo
+      confirmes.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Se guarda solo</span>
+      <p>
+        Cada cambio se guarda medio segundo después; arriba pone «Guardando…» y
+        «Guardado». Si pones más días que los que duró el rodaje, Bulx te avisa:
+        casi siempre es un dedo de más.
+      </p>
+    </div>
+    <p>
+      Un cierre cerrado ya no se cambia. Para corregirlo, <strong>Reabrir</strong>:
+      mientras está abierto deja de contar en Economía y Rentabilidad, así que
+      vuelve a cerrarlo al acabar. <strong>Borrar</strong> tira la lista entera
+      (solo con el cierre abierto).
+    </p>
+
+    <h2 id="rentman">Lo importado de Rentman</h2>
+    <p>
+      Para quien administra, en <strong>Cierres de rodaje › Más</strong>:
+      <strong>Importar de Rentman</strong> trae los presupuestos de antes de Bulx
+      como proyectos finalizados con sus cierres ya cerrados. Antes de tocar nada
+      enseña qué haría: proyectos nuevos y los que ya estaban en Bulx, las líneas
+      enlazadas con el inventario y las que no. Volver a importar no duplica, y lo
+      hecho a mano no se toca.
+    </p>
+    <p>
+      <strong>Rentman: ajustar a lo facturado</strong> baja todas las líneas
+      importadas en la misma proporción hasta lo que se facturó de verdad. Primero
+      enseña cómo queda por departamento, y se puede deshacer.
+    </p>
+
+    <h2 id="economia">Economía</h2>
+    <p>
+      <strong>Cuentas › Economía.</strong> Los números del negocio: lo que han
+      aceptado los clientes, lo que está en el aire y lo que se está preparando.
+      Suma los presupuestos de Bulx y los cierres de rodaje, con la regla de antes:
+      donde hay cierre, manda el cierre.
+    </p>
+    <p>
+      Arriba, la barra de filtros, que vale para toda la pantalla:
+    </p>
+    <ul>
+      <li><strong>Departamento</strong>, como pestañas: Todos, Cámara, Luces, Grip,
+        Vehículos, IT y los demás que tengan algo. De cada presupuesto cuenta solo su
+        parte de ese departamento (con su descuento) y, de los cierres, los suyos.
+        La suma de los departamentos cuadra con «Todos».</li>
+      <li><strong>Periodo</strong>: el año, o todos los años.</li>
+      <li><strong>Filtros</strong>: producción (<strong>TVC</strong>,
+        <strong>Film</strong>, Sin elegir o Todo) y proyecto.</li>
+    </ul>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Bloque</th><th>Qué contesta</th></tr></thead>
+        <tbody>
+          <tr><td>Aceptado</td><td>La cifra grande: lo aceptado en el año, comparado con el anterior, y el mejor mes.</td></tr>
+          <tr><td>Todo lo presupuestado</td><td>Una barra partida: Aceptado → Enviado, sin respuesta → En preparación, con cuántos presupuestos (y cierres) hay en cada tramo.</td></tr>
+          <tr><td>Las tres tendencias</td><td>Aceptado, Enviado sin respuesta y En preparación de los últimos tres meses frente a los tres de antes.</td></tr>
+          <tr><td>Margen tras el taller</td><td>Lo aceptado menos lo gastado en reparaciones. Con un filtro de proyecto, departamento o TVC/Film no se calcula, porque el taller no está repartido por proyecto.</td></tr>
+          <tr><td>Movimiento mensual</td><td>Cada mes por etapa, con el taller al lado. Encima de cada columna, solo lo aceptado.</td></tr>
+          <tr><td>Sin respuesta</td><td>Los enviados que llevan días esperando.</td></tr>
+          <tr><td>Por proyecto y por cliente</td><td>Qué ha dejado cada rodaje y quién se lleva el ingreso. Lo aceptado sin un cliente de verdad sale aparte, con <strong>Poner cliente</strong>.</td></tr>
+          <tr><td>Proyectos con más descuento</td><td>Lo rebajado sobre tarifa, en euros y en %. Lleva a Estadísticas.</td></tr>
+          <tr><td>Presupuestos</td><td>La tabla: Todos, Aceptados, Enviados o Borradores.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      <strong>De dónde sale</strong>, junto a la cifra grande, abre debajo la lista
+      de todo lo que suma con los filtros puestos, por proyecto: cada presupuesto
+      de Bulx y cada cierre (hecho a mano o importado), con su departamento,
+      TVC/Film, fecha, estado e importe. Arriba, los totales por estado y una
+      línea que dice si <strong>cuadra con la cifra de arriba</strong>. Cada fila
+      se abre; un cierre se cambia con Reabrir.
+    </p>
+    <p>
+      <strong>Exportar Excel</strong> saca el informe con lo que se ve: resumen,
+      gráficos y hojas por mes, departamento, proyecto, cliente, material y cada
+      movimiento.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Cómo cuenta</span>
+      <p>
+        Un presupuesto cuenta en cuanto el cliente lo acepta y deja de contar si se
+        le quita la aceptación. Si un proyecto tiene varias versiones, no suma dos
+        veces. El cliente es el del proyecto; si no tiene, el del presupuesto
+        aceptado más grande.
+      </p>
+    </div>
+    <div class="nota">
+      <span class="nota-tit">Quién puede entrar aquí</span>
+      <p>
+        Economía es su propia área de permisos, separada de Presupuestos. Se puede
+        dar acceso a los presupuestos sin dar acceso a los números del negocio, y es
+        lo normal. Quien no tiene acceso a Mantenimiento ve Economía sin el gasto de
+        taller.
+      </p>
+    </div>
+
+    <h2 id="rentabilidad">Rentabilidad del material</h2>
+    <p>
+      <strong>Cuentas › Rentabilidad.</strong> Si cada cosa del inventario se paga
+      sola. Junta los días que ha salido (presupuestos aceptados, cierres, salidas
+      con QR, calendario de flota y salidas de vehículo, cada día una vez) con lo
+      que costó y lo que cuesta mantenerla. Las cuentas empiezan el 1 de enero de
+      2026, que es desde cuando Bulx tiene los presupuestos.
+    </p>
+    <p>
+      Arriba, la clase de material como pestañas (Material, Vehículos, Equipos IT,
+      Telefonía) y una barra con el buscador, <strong>Periodo</strong>,
+      <strong>Departamento</strong>, <strong>Filtros</strong>,
+      <strong>Orden</strong> y <strong>Más</strong>. En Periodo eliges qué mirar:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Vista</th><th>Pregunta</th></tr></thead>
+        <tbody>
+          <tr><td>Solo este año</td><td>¿Se paga sola cada cosa este año? Lo ingresado en el año frente a lo que le toca: una décima parte de la compra (se cuenta que dura 10 años) más el mantenimiento. Lo comprado hace más de 10 años solo carga el mantenimiento.</td></tr>
+          <tr><td>Desde 2026</td><td>¿Ha recuperado ya lo que costó? Todo lo ingresado desde 2026 frente a lo que había que recuperar.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Las columnas de «Solo este año», de izquierda a derecha:
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Columna</th><th>Qué es</th></tr></thead>
+        <tbody>
+          <tr><td>Compra</td><td>Lo que costó, por unidad. Si es de renting, la cuota del mes.</td></tr>
+          <tr><td>€ / día</td><td>Lo que se cobra por alquilarlo un día.</td></tr>
+          <tr><td>Mant. / año</td><td>Lo que cuesta mantenerlo. Lo pones tú; vacío cuenta como 0.</td></tr>
+          <tr><td>¿Se paga en 2026?</td><td>«Este año cubre su coste» o lo que le falta, en euros y en días de alquiler, con una barra.</td></tr>
+          <tr><td>Días 2026 · Días en total</td><td>Días distintos en rodaje. Pulsa la cifra y sale debajo de dónde viene cada día (presupuesto, cierre, QR, calendario de flota), con enlace.</td></tr>
+          <tr><td>Ingreso 2026</td><td>Lo presupuestado y cerrado de ese artículo, con el dinero repartido por días: lo rodado en enero del año siguiente cuenta en ese año.</td></tr>
+          <tr><td>Resultado 2026</td><td>Ingreso menos lo que le tocaba pagar ese año. Verde si sobra, rojo lo que falta.</td></tr>
+          <tr><td>¿Ha recuperado la compra?</td><td>Lo que ha dado desde 2026: «Sí · +X €» o «Aún no · faltan X €», con los días de alquiler que le faltan. Si no tiene precio o fecha de compra, lo dice.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      Pasa el ratón por el nombre de cualquier columna o cifra de arriba y sale la
+      explicación. Los días que salió sin presupuesto se valoran a su € / día pero
+      aparte, como estimación: no suman al ingreso.
+    </p>
+    <p>
+      <strong>Filtros</strong> tiene dos partes. <strong>Qué rodajes
+      cuentan</strong>: producción (TVC, Film), cliente, proyecto y fechas; cambia
+      las cifras. <strong>Qué material se ve</strong>: categoría, si ha recuperado la
+      compra, uso, datos que faltan, beneficio, año de compra y precio de compra.
+      Lo puesto sale como etiquetas con su ×.
+    </p>
+    <p>
+      En <strong>Orden</strong> eliges <strong>Todo junto</strong> o <strong>Por
+      departamento</strong>. En <strong>Más</strong>, <strong>Cambiar
+      precios</strong> (compra, € / día, mantenimiento y reventa, pulsando la cifra
+      y con Intro; necesita editar Material) y el <strong>Excel</strong> del año.
+    </p>
+
+    <h2 id="dias-rodaje">Días de rodaje</h2>
+    <p>
+      <strong>Cuentas › Días de rodaje.</strong> Para comprobar que los días que
+      cuenta Bulx son los que se rodó de verdad. Un día de rodaje es una fecha: dos
+      rodajes el mismo día son un día. Estos son los días que usan el Inicio, la app,
+      Rentabilidad y el Excel de Economía.
+    </p>
+    <p>
+      Arriba, las cifras del año (días de rodaje hasta ayer, por venir, sin
+      confirmar y proyectos revisados) y el año entero en cuadritos:
+      <strong>Rodaje</strong>, <strong>Por venir</strong> y, rayado, <strong>Solo
+      Rentman, no cuenta</strong>. Con ‹ › cambias de año.
+    </p>
+    <p>
+      Debajo, los proyectos del año uno a uno, con los días que cuentan y con
+      cuántos coinciden con otro rodaje. Pestañas: <strong>Por revisar</strong>,
+      <strong>De Rentman sin confirmar</strong>, <strong>Coinciden con
+      otro</strong>, <strong>Revisados</strong> y <strong>Todos</strong>.
+    </p>
+    <ol class="pasos">
+      <li>Pulsa <strong>Revisar</strong> en un proyecto. Sale su calendario, tres
+        meses a la vista: las fechas del proyecto con borde a trazos y, subrayadas,
+        las que ya tienen otro rodaje.</li>
+      <li>Marca solo los días en que se rodó. <strong>Marcar las fechas del
+        proyecto</strong> y <strong>Desmarcar todo</strong> ayudan a empezar.</li>
+      <li><strong>Confirmar N días</strong>. O <strong>No hubo rodaje</strong>.
+        <strong>Volver a las fechas del proyecto</strong> deshace lo confirmado.</li>
+    </ol>
+    <div class="nota">
+      <span class="nota-tit">Los de Rentman no cuentan hasta que se confirman</span>
+      <p>
+        Sus fechas salen del presupuesto y suelen incluir la preparación y la
+        devolución del material. Un proyecto creado en Bulx cuenta con sus fechas de
+        inicio y fin mientras no se marquen otras. Confirmar necesita editar
+        Proyectos.
+      </p>
+    </div>
+
+    <h2 id="recuento">Recuento del inventario</h2>
+    <p>
+      <strong>Cuentas › Recuento.</strong> Para el periodo de inventario: repasar
+      todo el material y completar las fichas. Cuenta solo material (sin vehículos,
+      MiFis, equipos de IT ni bajas), así que da otra cifra que el Inicio.
+    </p>
+    <p>
+      Pestañas: <strong>Por revisar</strong>, <strong>Revisados</strong>,
+      <strong>Con datos que faltan</strong> y <strong>Todo</strong>. En la barra, el
+      buscador (nombre, código o ubicación), <strong>Departamento</strong> (con lo
+      revisado de cada uno) y <strong>Les falta</strong>, para ver solo los que no
+      tienen, por ejemplo, peso. Las cifras: revisados este año, por revisar, fichas
+      completas y completitud media.
+    </p>
+    <p>
+      Cada artículo lleva su barra de completitud, sus días de rodaje y en qué
+      proyectos, y una píldora por cada dato que le falta: foto, ubicación, nº de
+      serie, precio por día, precio y fecha de compra, medidas, peso,
+      mantenimiento y reventa. Pulsa la píldora, escribe y se guarda; es el mismo
+      dato que leen Rentabilidad, Medidas y peso y los presupuestos. Las fotos se
+      suben desde la ficha.
+    </p>
+    <p>
+      <strong>Dar por revisado</strong> apunta la fecha de hoy y tu nombre. La fila
+      se queda en su sitio con <strong>Deshacer</strong> hasta que cambies de
+      filtro. <strong>Dar por revisados estos N</strong> lo hace con todos los que
+      se ven.
+    </p>
+
+    <h2 id="estadisticas">Estadísticas</h2>
+    <p>
+      <strong>Estadísticas</strong>, arriba en el menú. Todo lo que se puede
+      contar, en pestañas. Arriba, para todas, <strong>Periodo</strong> (este mes,
+      últimos 3 meses, este año, año pasado, todo o entre dos fechas) y
+      <strong>Filtros</strong> (cliente y TVC/Film). Lo puesto sale como etiquetas
+      con su ×. Cada pestaña solo sale si puedes ver su área.
+    </p>
+    <div class="tabla-caja">
+      <table>
+        <thead><tr><th>Pestaña</th><th>Qué enseña</th></tr></thead>
+        <tbody>
+          <tr><td>Resumen</td><td>Las cifras clave y lo mejor de cada pestaña: material y vehículos que más salen, mejores clientes, proyectos que más han dejado, más descuento y quién va más a rodar.</td></tr>
+          <tr><td>Explorar</td><td>Haz tu pregunta como una frase: [medida] de [conjunto] por [campo]. Salidas de material, presupuestos, días de vehículo, taller, cierres, crew, jornadas fichadas… En barras, tabla, cruce o en el tiempo, con CSV y preguntas guardadas. Hay muchas listas de un clic.</td></tr>
+          <tr><td>Récords</td><td>Lo que nadie pediría: un podio con los tres grandes y, por temas, la racha más larga de un vehículo, el día con más vehículos fuera, el material que coge polvo…</td></tr>
+          <tr><td>Material</td><td>Qué sale más, por días de uso (unidades × días). Podio, por departamento y por mes, y cuatro listas: lo que más sale, se queda corto, sale poco y no ha salido. Pulsa un artículo para ver sus rodajes y con qué suele ir.</td></tr>
+          <tr><td>Vehículos</td><td>Días en rodaje, ocupación, rodajes, km, daños, días parado, taller y conductores, con ficha por vehículo.</td></tr>
+          <tr><td>Clientes</td><td>Ingreso de cada uno, proyectos, días de rodaje, % de presupuestos aceptados y descuento.</td></tr>
+          <tr><td>Proyectos</td><td>Lo que ha dejado cada uno, por día de rodaje, TVC y Film, por departamento y por mes.</td></tr>
+          <tr><td>Presupuestos</td><td>Cuántos hay en cada estado, cuántos se aceptan, días hasta aceptarse y nuevas versiones.</td></tr>
+          <tr><td>Descuentos</td><td>Lo rebajado sobre tarifa, por cliente, por departamento y proyecto a proyecto.</td></tr>
+          <tr><td>Equipo</td><td>Días de rodaje por persona, los puestos que más salen y, con acceso al in-house, las horas fichadas.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>
+      En <strong>Vehículos</strong>, al pulsar uno se abre su ficha y arriba sale
+      <strong>Lo que ha ganado</strong>: sus días en rodaje por su tarifa diaria,
+      menos el descuento de cada rodaje, y luego menos el taller y el renting del
+      periodo, lo que da <strong>Le queda</strong>. Debajo, rodaje a rodaje (días ×
+      tarifa, descuento e importe; cada uno abre el proyecto). La tabla y el
+      ranking tienen las columnas <strong>Ganado</strong> y <strong>Le
+      queda</strong>, y los vehículos que han salido sin tarifa salen aparte, para
+      ponérsela. Lo ganado solo se ve con acceso a Economía y a los precios.
+    </p>
+    <div class="nota">
+      <span class="nota-tit">Lo que cuenta son los días</span>
+      <p>
+        En cada rodaje, un vehículo cuenta lo mayor entre los días marcados en el
+        calendario de flota y las unidades × días del cierre, el presupuesto
+        aceptado o el material del proyecto, y solo los días que ya han pasado. El
+        dinero sale de lo aceptado y lo cerrado, con la misma cuenta que Economía.
+      </p>
+    </div>
+
+    <a class="siguiente" href="flota.html">
+      <span class="siguiente-et">Siguiente</span>
+      <span class="siguiente-nom">05 · Flota</span>
+    </a>
+
+    <div class="pie">
+      <span>Bulx · manuales</span>
+      <a href="index.html">Todos los manuales</a>
+    </div>
+  </main>
+</div>
+
+<script src="manual.js"></script>
+</body>
+</html>
