@@ -522,7 +522,13 @@ window.INDICE_MANUALES = [
    "material",
    "usado",
    "facturar",
-   "departamento"
+   "departamento",
+   "resto",
+   "del",
+   "proyecto",
+   "sonido",
+   "arte",
+   "portes"
   ]
  },
  {
@@ -566,7 +572,24 @@ window.INDICE_MANUALES = [
   "titulo": "Hacer un cierre",
   "texto": "Arriba salen el rodaje, «Cierre de Cámara», si está cerrado o no y quién lo cierra. Mientras está abierto, tres pasos:",
   "url": "cuentas.html#hacer-cierre",
-  "claves": []
+  "claves": [
+   "factura",
+   "número",
+   "de",
+   "factura",
+   "cobrado",
+   "cobro",
+   "cliente",
+   "alquilado",
+   "fuera",
+   "subalquiler",
+   "gastos",
+   "del",
+   "rodaje",
+   "desde",
+   "sin",
+   "enlazar"
+  ]
  },
  {
   "donde": "Cuentas",

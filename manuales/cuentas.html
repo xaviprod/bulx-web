@@ -65,7 +65,10 @@
       días y a qué precio por día. Eso es el <strong>cierre</strong>. Hay uno por
       rodaje y departamento, y cierran <strong>Cámara, Luces, Grip, Flota, IT y
       Facilities</strong> (cuáles de ellos, lo decide la casa: lo ves en
-      <a href="#quien-cierra">Quién cierra cada departamento</a>).
+      <a href="#quien-cierra">Quién cierra cada departamento</a>). Y hay un cierre
+      más, <strong>Resto del proyecto</strong>, para lo que no tiene departamento
+      propio: Sonido, Arte, personal, portes y líneas libres. En él, cada línea
+      dice de qué departamento era.
     </p>
     <div class="nota">
       <span class="nota-tit">Qué cuenta y qué no</span>
@@ -76,7 +79,8 @@
         su importe con descuento. Las líneas de ese departamento en los presupuestos
         del mismo rodaje dejan de contar, para que nada salga dos veces. Los
         departamentos sin cierre siguen contando por su presupuesto aceptado, como
-        siempre.
+        siempre. Con todos los departamentos y el Resto cerrados, el presupuesto
+        del proyecto deja de contar entero.
       </p>
     </div>
     <p>
@@ -169,8 +173,9 @@
     <ol class="pasos">
       <li><strong>Revisa lo que salió.</strong> Bulx ya ha puesto lo que sabe de
         ese rodaje y ese departamento: el material del proyecto, las líneas de los
-        presupuestos aceptados y lo que salió con el QR. Quita lo que no salió y
-        añade lo que falte.</li>
+        presupuestos aceptados y lo que salió con el QR. Lo que viene del
+        presupuesto aceptado llega con su precio y su descuento. Quita lo que no
+        salió y añade lo que falte.</li>
       <li><strong>Ajusta cantidades, días y precios.</strong></li>
       <li><strong>Cierra</strong> con el botón de abajo. Desde ese momento cuenta
         en Economía y Rentabilidad.</li>
@@ -199,10 +204,29 @@
       columna; vacío quiere decir «el general».
     </p>
     <p>
+      Si algo no salió el primer día del rodaje, pulsa <strong>Algo no salió el
+      primer día</strong>: aparece la columna <strong>Desde</strong>, con el día en
+      que salió cada línea. En Rentabilidad, sus días cuentan a partir de ahí.
+    </p>
+    <p>
       Una línea sin artículo del inventario tiene <strong>Enlazar</strong>: dices qué
       artículo es y sus días cuentan en Rentabilidad. Se puede hacer también con el
       cierre ya cerrado, porque no cambia ningún importe (y
-      <strong>Desenlazar</strong> lo deshace).
+      <strong>Desenlazar</strong> lo deshace). Las líneas sin enlazar salen
+      avisadas en la pantalla y otra vez al cerrar, porque sus días no cuentan en
+      Rentabilidad. Las del Resto del proyecto no se enlazan.
+    </p>
+    <p>
+      En <strong>Cliente y factura</strong> van el cliente (de entrada, el del
+      proyecto), el <strong>N.º de factura</strong>, la <strong>Fecha de la
+      factura</strong> y el día en que se <strong>cobró</strong> (vacío quiere
+      decir sin cobrar). Se puede rellenar también con el cierre ya cerrado,
+      porque la factura y el cobro suelen llegar después.
+    </p>
+    <p>
+      Debajo, <strong>Alquilado fuera y otros gastos del rodaje</strong>: lo que se
+      pagó a otros para ese rodaje, con qué es, a quién y el importe sin IVA. Se
+      resta del margen en Economía.
     </p>
     <p>
       Debajo, las <strong>Notas del cierre</strong>: roturas, faltas, lo que se
@@ -210,7 +234,8 @@
     </p>
     <p>
       Abajo, fija mientras bajas, la barra con el <strong>Total sin IVA</strong>,
-      cuántas líneas y lo que sería sin descuento, y los botones
+      cuántas líneas, lo que sería sin descuento y, si hay algo alquilado fuera,
+      lo que le queda a la casa, y los botones
       <strong>Borrar</strong> y <strong>Cerrar Cámara</strong> (o Cerrar Luces,
       Cerrar Flota…). Antes de cerrar te enseña el total y te pide que lo
       confirmes.
@@ -271,7 +296,7 @@
           <tr><td>Aceptado</td><td>La cifra grande: lo aceptado en el año, comparado con el anterior, y el mejor mes.</td></tr>
           <tr><td>Todo lo presupuestado</td><td>Una barra partida: Aceptado → Enviado, sin respuesta → En preparación, con cuántos presupuestos (y cierres) hay en cada tramo.</td></tr>
           <tr><td>Las tres tendencias</td><td>Aceptado, Enviado sin respuesta y En preparación de los últimos tres meses frente a los tres de antes.</td></tr>
-          <tr><td>Margen tras el taller</td><td>Lo aceptado menos lo gastado en reparaciones. Con un filtro de proyecto, departamento o TVC/Film no se calcula, porque el taller no está repartido por proyecto.</td></tr>
+          <tr><td>Margen tras el taller</td><td>Lo aceptado menos lo gastado en reparaciones. Si algún cierre tiene algo alquilado fuera, se llama <strong>Margen tras taller y alquileres</strong> y resta las dos cosas (en el Excel, igual). Con un filtro de proyecto, departamento o TVC/Film no se calcula, porque el taller no está repartido por proyecto.</td></tr>
           <tr><td>Movimiento mensual</td><td>Cada mes por etapa, con el taller al lado. Encima de cada columna, solo lo aceptado.</td></tr>
           <tr><td>Sin respuesta</td><td>Los enviados que llevan días esperando.</td></tr>
           <tr><td>Por proyecto y por cliente</td><td>Qué ha dejado cada rodaje y quién se lleva el ingreso. Lo aceptado sin un cliente de verdad sale aparte, con <strong>Poner cliente</strong>.</td></tr>
@@ -299,7 +324,8 @@
         Un presupuesto cuenta en cuanto el cliente lo acepta y deja de contar si se
         le quita la aceptación. Si un proyecto tiene varias versiones, no suma dos
         veces. El cliente es el del proyecto; si no tiene, el del presupuesto
-        aceptado más grande.
+        aceptado más grande. Un cierre cuenta con su propio cliente y en la fecha
+        de su factura; sin factura, en el último día del rodaje.
       </p>
     </div>
     <div class="nota">
@@ -357,6 +383,11 @@
       Pasa el ratón por el nombre de cualquier columna o cifra de arriba y sale la
       explicación. Los días que salió sin presupuesto se valoran a su € / día pero
       aparte, como estimación: no suman al ingreso.
+    </p>
+    <p>
+      Lo del <strong>Resto del proyecto</strong> que tenga ficha en el inventario
+      (un micro de Sonido, por ejemplo) cuenta desde ese cierre. Y una línea de
+      cierre con <strong>Desde</strong> reparte sus días a partir de ese día.
     </p>
     <p>
       <strong>Filtros</strong> tiene dos partes. <strong>Qué rodajes
