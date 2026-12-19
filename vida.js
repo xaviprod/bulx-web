@@ -219,3 +219,19 @@
   const nav = document.getElementById('nav');
   addEventListener('scroll', () => { nav.style.boxShadow = scrollY > 20 ? '0 12px 40px -18px rgba(29,31,28,.45)' : ''; }, { passive: true });
 })();
+
+/* Contar la visita (19/12/2026), para el portal privado de Bulx. Sin cookies
+   ni servicios de fuera: un aviso corto a cuenta.bulx.es con la página y de
+   dónde se venía. El servidor no guarda la IP, solo una huella que cambia
+   cada día (ver privacidad.html). Con «No rastrear» puesto, no se manda. */
+(function () {
+  try {
+    if (navigator.doNotTrack === '1' || window.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+    const h = location.hostname;
+    const a = /(^|\.)bulx\.es$/.test(h) ? 'https://cuenta.bulx.es/api/visita' : localStorage.getItem('bulx.visitas.prueba');
+    if (!a || !navigator.sendBeacon) return;
+    const q = new URLSearchParams(location.search);
+    const r = document.referrer && new URL(document.referrer).hostname !== h ? document.referrer : '';
+    navigator.sendBeacon(a, new Blob([JSON.stringify({ s: 'web', p: location.pathname, r, u: q.get('utm_source') || '' })], { type: 'text/plain' }));
+  } catch (e) {}
+})();
