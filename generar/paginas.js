@@ -225,7 +225,7 @@ const PAGINAS = [
       ['negra', 'economia', 'Precio', 'Depende del volumen de material y del número de personas. Se concreta en la demostración, por escrito y sin condiciones ocultas.'],
     ],
     pasos: [['Escribir', 'Un correo con su nombre y el de la productora.'], ['Fijar una fecha', 'Videollamada de treinta minutos.'], ['Decidir', 'Con su material dentro de Bulx y el precio por escrito.']],
-    faq: [['¿Hay que instalar algo para la demostración?', 'No. Es una videollamada y una página web. Si lo desea, después se le da acceso a un entorno de prueba.'], ['¿Cuánto cuesta Bulx?', 'Depende del volumen de material y del número de personas. Se concreta en la demostración, por escrito.'], ['¿Cuánto se tarda en empezar?', 'Con la hoja de Excel, una tarde para importar y etiquetar. Con las cuentas creadas, el equipo puede entrar al día siguiente.']],
+    faq: [['¿Hay que instalar algo para la demostración?', 'No. Es una videollamada y una página web. Si lo desea, después se le da acceso a un entorno de prueba.'], ['¿Cuánto cuesta Bulx?', 'Ahora mismo, nada: Bulx está en beta y es gratis hasta nuevo aviso. Todavía no se cobra ni se pide tarjeta.'], ['¿Cuánto se tarda en empezar?', 'Con la hoja de Excel, una tarde para importar y etiquetar. Con las cuentas creadas, el equipo puede entrar al día siguiente.']],
     cta: { texto: 'Solicitar la demostración', href: 'mailto:info@bulx.es?subject=Demostraci%C3%B3n%20de%20Bulx' },
   },
   {
@@ -254,9 +254,9 @@ const FAQ_GENERAL = [
   ['¿Quién ve qué?', 'Cada persona tiene un rol que trae sus permisos por área: producción, flota, material, tecnología. Los precios y las cuentas solo los ve quien tiene ese permiso.'],
   ['¿Dónde se almacenan los datos?', 'En servidores en Frankfurt (Alemania), con copias de seguridad. Cada cambio queda registrado con la persona, la acción y la fecha.'],
   ['¿Para qué tamaño de productora está pensado?', 'Se desarrolló en una productora con más de 700 artículos, 29 vehículos y 180 personas entre plantilla y crew. Sirve desde volúmenes mucho menores; no hay un mínimo.'],
-  ['¿Cuánto cuesta?', 'Depende del volumen de material y del número de personas. Se concreta en la demostración, por escrito.'],
+  ['¿Cuánto cuesta?', 'Ahora mismo, nada: Bulx está en beta y es gratis hasta nuevo aviso. Todavía no se cobra ni se pide tarjeta.'],
   ['¿Funciona en el móvil?', 'Sí. La web está adaptada al móvil y, además, hay una app para iPhone y iPad con escáner de etiquetas, Mi vehículo, fichaje y chat.'],
-  ['¿Se puede probar antes de contratar?', 'Sí. Hay una prueba gratuita de 14 días que se abre desde esta web, y en la demostración se trabaja con el material de la propia productora.'],
+  ['¿Se puede probar antes de contratar?', 'Sí. Bulx está en beta y es gratis hasta nuevo aviso: la cuenta se abre desde esta web, y en la demostración se trabaja con el material de la propia productora.'],
 ];
 
 PAGINAS.push({
@@ -295,7 +295,7 @@ PAGINAS.push(
     h1: 'Un programa de gestión <em>para productoras audiovisuales.</em>',
     sub: 'Bulx reúne en una aplicación lo que una productora suele repartir entre hojas de Excel, mensajes y carpetas: el inventario de material, la flota de vehículos, los presupuestos de alquiler, el equipo y la economía. Se desarrolló dentro de una productora de Mallorca y se usa allí en rodajes reales.',
     mock: mk.kpis('bulx.es · Inicio', [['21', 'vehículos libres'], ['92 %', 'material en casa'], ['6', 'presupuestos']], [['amarillo', 'Spot Meridiano', 'Rodaje · 14 – 16 oct', 'En curso', 'uso'], ['negro', 'Serie Levante', 'Preparación · 3 semanas', 'Confirmado', 'ok'], ['gris', 'PRESUP-2026-106', 'Kit de iluminación · 5 días', 'Enviado', '']]),
-    cifras: [['6', 'áreas de la productora en una sola aplicación'], ['711', 'artículos gestionados en la productora donde se desarrolló'], ['14 días', 'de prueba gratuita']],
+    cifras: [['6', 'áreas de la productora en una sola aplicación'], ['711', 'artículos gestionados en la productora donde se desarrolló'], ['Beta', 'gratis hasta nuevo aviso']],
     bloques: [
       ['blanca', 'material', 'Inventario de material', 'Una ficha por artículo, con número de serie, fotos, categoría y estado. Kits con su contenido, medidas y peso por caja, y registro de cada salida y cada devolución.'],
       ['negra', 'flota', 'Flota de rodaje', 'Calendario de reservas de vehículos por proyecto, avisos de ITV y seguro, partes de avería desde el móvil y fotos de salida y devolución.'],
@@ -310,7 +310,7 @@ PAGINAS.push(
       ['¿En qué se diferencia de un gestor de proyectos o de un ERP genérico?', 'En que parte del trabajo de una productora: artículos que salen a rodar y vuelven, kits, vehículos con ITV, presupuestos por días y por departamento, crew por proyecto. Un programa genérico obliga a adaptar ese trabajo a sus pantallas.'],
       ['¿Para qué tipo de productora sirve?', 'Para productoras de publicidad, cine, televisión y servicios de producción que tienen material propio, vehículos o un equipo que sale a rodar, y para casas de alquiler de material.'],
       ['¿Sustituye al programa de contabilidad?', 'No. Bulx gestiona el presupuesto hasta su aceptación; la factura se emite con el programa de contabilidad habitual y el presupuesto se marca como contabilizado.'],
-      ['¿Se puede probar?', 'Sí. Hay una prueba gratuita de 14 días, y una demostración por videollamada con el material de la propia productora.'],
+      ['¿Se puede probar?', 'Sí. Bulx está en beta y es gratis hasta nuevo aviso, y hay una demostración por videollamada con el material de la propia productora.'],
     ],
   },
   {

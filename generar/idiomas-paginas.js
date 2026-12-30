@@ -38,7 +38,7 @@ const TXT = {
     faqTit: 'Preguntas <span class="gris">frecuentes.</span>', faqTodas: 'Todas las preguntas, <span class="gris">por áreas.</span>', faqSub: 'Si su pregunta no está aquí, escriba a',
     otras: 'Las otras áreas', conectadas: 'Conectadas <span class="gris">entre sí.</span>', areas: 'Las áreas de Bulx', cadaParte: 'Cada parte, <span class="gris">en detalle.</span>',
     finalTit: 'Una demostración con su propio material.', finalTxt: 'Treinta minutos por videollamada, con su hoja de material o de vehículos. Sin compromiso y sin instalar nada.',
-    probar14: 'Probar 14 días gratis', yaCliente: 'Ya soy cliente · Entrar', asuntoDemo: 'Demostración de Bulx',
+    probar14: 'Probar la beta gratis', yaCliente: 'Ya soy cliente · Entrar', asuntoDemo: 'Demostración de Bulx',
     dias: ['L', 'M', 'X', 'J', 'V', 'S', 'D'], tu: 'Tú',
   },
   en: {
@@ -52,7 +52,7 @@ const TXT = {
     faqTit: 'Frequently asked <span class="gris">questions.</span>', faqTodas: 'Every question, <span class="gris">by area.</span>', faqSub: 'If your question is not here, write to',
     otras: 'The other areas', conectadas: 'Connected <span class="gris">to each other.</span>', areas: 'The areas of Bulx', cadaParte: 'Each part, <span class="gris">in detail.</span>',
     finalTit: 'A demo with your own gear.', finalTxt: 'Thirty minutes by video call, with your gear or vehicle spreadsheet. No commitment and nothing to install.',
-    probar14: 'Try it free for 14 days', yaCliente: 'Already a customer · Log in', asuntoDemo: 'Bulx demo',
+    probar14: 'Try the beta for free', yaCliente: 'Already a customer · Log in', asuntoDemo: 'Bulx demo',
     dias: ['M', 'T', 'W', 'T', 'F', 'S', 'S'], tu: 'You',
   },
   de: {
@@ -66,7 +66,7 @@ const TXT = {
     faqTit: 'Häufige <span class="gris">Fragen.</span>', faqTodas: 'Alle Fragen, <span class="gris">nach Bereichen.</span>', faqSub: 'Ist Ihre Frage nicht dabei, schreiben Sie an',
     otras: 'Die anderen Bereiche', conectadas: 'Miteinander <span class="gris">verbunden.</span>', areas: 'Die Bereiche von Bulx', cadaParte: 'Jeder Teil, <span class="gris">im Detail.</span>',
     finalTit: 'Eine Demo mit Ihrem eigenen Equipment.', finalTxt: 'Dreißig Minuten per Videoanruf, mit Ihrer Equipment- oder Fahrzeugliste. Unverbindlich und ohne Installation.',
-    probar14: '14 Tage kostenlos testen', yaCliente: 'Bereits Kunde · Anmelden', asuntoDemo: 'Bulx-Demo',
+    probar14: 'Beta kostenlos testen', yaCliente: 'Bereits Kunde · Anmelden', asuntoDemo: 'Bulx-Demo',
     dias: ['M', 'D', 'M', 'D', 'F', 'S', 'S'], tu: 'Sie',
   },
 };

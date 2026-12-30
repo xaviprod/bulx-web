@@ -307,8 +307,8 @@ ${otros.map(l => `
 ${[...L[l].PRODUCTO, ...L[l].SOLUCIONES, ...L[l].BULX].map(linea).join('\n')}
 `).join('')}
 ## Datos prácticos
-- Prueba gratuita de 14 días: https://cuenta.bulx.es/
-- Precio: según el volumen de material y el número de personas; se concreta en la demostración.
+- Bulx está en beta y es gratis hasta nuevo aviso; la cuenta se abre en https://cuenta.bulx.es/
+- Precio: todavía no se cobra.
 - Datos alojados en Frankfurt (Alemania).
 - Contacto: info@bulx.es
 `);

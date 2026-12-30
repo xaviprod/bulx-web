@@ -664,7 +664,7 @@
     ],
     [
      "Was kostet Bulx?",
-     "Das hängt vom Equipment-Umfang und von der Personenzahl ab. Der Preis wird in der Demo schriftlich festgelegt."
+     "Im Moment nichts: Bulx ist in der Beta und bis auf Weiteres kostenlos. Es wird noch nichts berechnet und keine Karte verlangt."
     ],
     [
      "Wie lange dauert der Einstieg?",
@@ -762,8 +762,8 @@
      "Artikel, verwaltet in der Produktionsfirma, in der Bulx entwickelt wurde"
     ],
     [
-     "14 Tage",
-     "kostenloser Test"
+     "Beta",
+     "bis auf Weiteres kostenlos"
     ]
    ],
    "bloques": [
@@ -825,7 +825,7 @@
     ],
     [
      "Lässt sich Bulx testen?",
-     "Ja. Es gibt einen kostenlosen Test über 14 Tage und eine Demo per Videoanruf mit dem Equipment der eigenen Produktionsfirma."
+     "Ja. Bulx ist in der Beta und bis auf Weiteres kostenlos, und es gibt eine Demo per Videoanruf mit dem Equipment der eigenen Produktionsfirma."
     ]
    ]
   },
@@ -1106,7 +1106,7 @@
   ],
   [
    "Was kostet es?",
-   "Das hängt vom Equipment-Umfang und von der Personenzahl ab. Der Preis wird in der Demo schriftlich festgelegt."
+   "Im Moment nichts: Bulx ist in der Beta und bis auf Weiteres kostenlos. Es wird noch nichts berechnet und keine Karte verlangt."
   ],
   [
    "Funktioniert Bulx auf dem Handy?",
@@ -1114,7 +1114,7 @@
   ],
   [
    "Lässt sich Bulx vor Vertragsabschluss testen?",
-   "Ja. Es gibt einen kostenlosen Test über 14 Tage, der auf dieser Website gestartet wird, und in der Demo wird mit dem Equipment der eigenen Produktionsfirma gearbeitet."
+   "Ja. Bulx ist in der Beta und bis auf Weiteres kostenlos: Das Konto wird auf dieser Website eröffnet, und in der Demo wird mit dem Equipment der eigenen Produktionsfirma gearbeitet."
   ]
  ],
  "mock": {

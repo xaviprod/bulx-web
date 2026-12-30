@@ -36,8 +36,8 @@ module.exports = {
     "t3": "<b>New</b><span>Bulx 2.0 for iPhone and iPad</span><i aria-hidden=\"true\">→</i>",
     "t4": "The whole shoot,<br>in a single <span class=\"marca\">hive.</span>",
     "t5": "Gear, fleet, quotes, shoots, accounts and crew of an audiovisual production company, all in one place. In the browser and on the iPhone.",
-    "t6": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Try it free for 14 days <span aria-hidden=\"true\">→</span></a>\n      <a class=\"btn btn-blanco btn-grande\" href=\"/demo/\">Request a demo</a>",
-    "t7": "Nothing to install · Data in Frankfurt · In Spanish, English and German",
+    "t6": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Try the beta for free <span aria-hidden=\"true\">→</span></a>\n      <a class=\"btn btn-blanco btn-grande\" href=\"/demo/\">Request a demo</a>",
+    "t7": "Free during the beta · Nothing to install · Data in Frankfurt · In Spanish, English and German",
     "t10": "<span class=\"punto\"></span>The product",
     "t11": "Every area, <span class=\"gris\">connected to the others.</span>",
     "t12": "An accepted quote reserves the gear, a booking takes up a vehicle on the calendar, and when the shoot ends each department closes out what actually went out. What is logged in one place is already in the others.",
@@ -137,7 +137,7 @@ module.exports = {
     "t106": "All the questions <span aria-hidden=\"true\">→</span>",
     "t107": "A demo with your own gear.",
     "t108": "Thirty minutes by video call, with your own gear or vehicle sheet. No commitment and nothing to install.",
-    "t109": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Try it free for 14 days <span aria-hidden=\"true\">→</span></a>\n        <a class=\"btn btn-claro btn-grande\" href=\"mailto:info@bulx.es?subject=Bulx%20demo\">Request a demo</a>\n        <a class=\"btn btn-claro btn-grande\" id=\"entrar\" href=\"/entrar.html\">Already a customer · Log in</a>",
+    "t109": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Try the beta for free <span aria-hidden=\"true\">→</span></a>\n        <a class=\"btn btn-claro btn-grande\" href=\"mailto:info@bulx.es?subject=Bulx%20demo\">Request a demo</a>\n        <a class=\"btn btn-claro btn-grande\" id=\"entrar\" href=\"/entrar.html\">Already a customer · Log in</a>",
     "t110": "Management for audiovisual production companies.",
     "t111": "<b>Product</b><a href=\"/material/\">Gear</a><a href=\"/flota/\">Fleet</a><a href=\"/presupuestos/\">Quotes</a><a href=\"/tecnologia/\">IT</a><a href=\"/equipo/\">Team and shoots</a><a href=\"/economia/\">Finance</a><a href=\"/app/\">App</a>",
     "t112": "© 2026 bulx.es · Logo designed by <b>Xavi Murillo</b>",
@@ -155,7 +155,7 @@ module.exports = {
     "t150": "What size of production company is it designed for?",
     "t151": "It is used every day at a production company with more than 700 items, some thirty vehicles and about 180 people between staff and crew. There is no minimum size.",
     "t152": "How much does it cost?",
-    "t153": "It depends on the volume of gear and the number of people. It is set out in writing at the demo. The 14-day trial is free and asks for no card."
+    "t153": "Right now, nothing: Bulx is in beta and free until further notice. Nothing is charged yet and no card is asked for."
   },
   "de": {
     "_titulo": "Bulx · Software für Film- und TV-Produktionsfirmen",
@@ -180,8 +180,8 @@ module.exports = {
     "t3": "<b>Neu</b><span>Bulx 2.0 für iPhone und iPad</span><i aria-hidden=\"true\">→</i>",
     "t4": "Der ganze Dreh,<br>in einer einzigen <span class=\"marca\">Wabe.</span>",
     "t5": "Equipment, Fuhrpark, Angebote, Drehs, Finanzen und Team einer Filmproduktion, an einem Ort. Im Browser und auf dem iPhone.",
-    "t6": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">14 Tage gratis testen <span aria-hidden=\"true\">→</span></a>\n      <a class=\"btn btn-blanco btn-grande\" href=\"/demo/\">Demo anfragen</a>",
-    "t7": "Ohne Installation · Daten in Frankfurt · Auf Spanisch, Englisch und Deutsch",
+    "t6": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Beta gratis testen <span aria-hidden=\"true\">→</span></a>\n      <a class=\"btn btn-blanco btn-grande\" href=\"/demo/\">Demo anfragen</a>",
+    "t7": "Gratis während der Beta · Ohne Installation · Daten in Frankfurt · Auf Spanisch, Englisch und Deutsch",
     "t10": "<span class=\"punto\"></span>Das Produkt",
     "t11": "Jeder Bereich, <span class=\"gris\">mit den anderen verbunden.</span>",
     "t12": "Ein angenommenes Angebot reserviert das Equipment, eine Reservierung belegt ein Fahrzeug im Kalender, und nach dem Dreh schließt jede Abteilung ab, was tatsächlich rausging. Was an einer Stelle erfasst wird, steht schon in den anderen.",
@@ -281,7 +281,7 @@ module.exports = {
     "t106": "Alle Fragen <span aria-hidden=\"true\">→</span>",
     "t107": "Eine Demo mit Ihrem eigenen Equipment.",
     "t108": "Dreißig Minuten per Videocall, mit Ihrer eigenen Equipment- oder Fahrzeugliste. Unverbindlich und ohne Installation.",
-    "t109": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">14 Tage gratis testen <span aria-hidden=\"true\">→</span></a>\n        <a class=\"btn btn-claro btn-grande\" href=\"mailto:info@bulx.es?subject=Bulx-Demo\">Demo anfragen</a>\n        <a class=\"btn btn-claro btn-grande\" id=\"entrar\" href=\"/entrar.html\">Bereits Kunde · Anmelden</a>",
+    "t109": "<a class=\"btn btn-amarillo btn-grande\" href=\"https://cuenta.bulx.es/\">Beta gratis testen <span aria-hidden=\"true\">→</span></a>\n        <a class=\"btn btn-claro btn-grande\" href=\"mailto:info@bulx.es?subject=Bulx-Demo\">Demo anfragen</a>\n        <a class=\"btn btn-claro btn-grande\" id=\"entrar\" href=\"/entrar.html\">Bereits Kunde · Anmelden</a>",
     "t110": "Verwaltung für Film- und TV-Produktionsfirmen.",
     "t111": "<b>Produkt</b><a href=\"/material/\">Equipment</a><a href=\"/flota/\">Fuhrpark</a><a href=\"/presupuestos/\">Angebote</a><a href=\"/tecnologia/\">IT</a><a href=\"/equipo/\">Team und Drehs</a><a href=\"/economia/\">Finanzen</a><a href=\"/app/\">App</a>",
     "t112": "© 2026 bulx.es · Logo gestaltet von <b>Xavi Murillo</b>",
@@ -299,6 +299,6 @@ module.exports = {
     "t150": "Für welche Firmengröße ist Bulx gedacht?",
     "t151": "Es ist täglich in einer Produktionsfirma mit mehr als 700 Artikeln, rund dreißig Fahrzeugen und etwa 180 Personen aus Belegschaft und Crew im Einsatz. Eine Mindestgröße gibt es nicht.",
     "t152": "Was kostet es?",
-    "t153": "Das hängt von der Menge des Equipments und der Zahl der Personen ab. Es wird in der Demo schriftlich festgelegt. Der 14-Tage-Test ist kostenlos und verlangt keine Karte."
+    "t153": "Im Moment nichts: Bulx ist in der Beta und bis auf Weiteres kostenlos. Es wird noch nichts berechnet und keine Karte verlangt."
   }
 };

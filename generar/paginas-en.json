@@ -664,7 +664,7 @@
     ],
     [
      "How much does Bulx cost?",
-     "It depends on the volume of gear and the number of people. It is set out in writing at the demo."
+     "Right now, nothing: Bulx is in beta and free until further notice. Nothing is charged yet and no card is asked for."
     ],
     [
      "How long does it take to get started?",
@@ -762,8 +762,8 @@
      "items managed at the production company where it was developed"
     ],
     [
-     "14 days",
-     "free trial"
+     "Beta",
+     "free until further notice"
     ]
    ],
    "bloques": [
@@ -825,7 +825,7 @@
     ],
     [
      "Is there a trial?",
-     "Yes. There is a 14-day free trial, and a demo by video call using the production company’s own gear."
+     "Yes. Bulx is in beta and free until further notice, and there is a demo by video call using the production company’s own gear."
     ]
    ]
   },
@@ -1106,7 +1106,7 @@
   ],
   [
    "How much does it cost?",
-   "It depends on the volume of gear and the number of people. It is set out in writing at the demo."
+   "Right now, nothing: Bulx is in beta and free until further notice. Nothing is charged yet and no card is asked for."
   ],
   [
    "Does it work on a phone?",
@@ -1114,7 +1114,7 @@
   ],
   [
    "Can it be tried before signing up?",
-   "Yes. There is a 14-day free trial that can be started from this website, and the demo uses the production company’s own gear."
+   "Yes. Bulx is in beta and free until further notice: the account is opened from this website, and the demo uses the production company’s own gear."
   ]
  ],
  "mock": {

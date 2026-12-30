@@ -61,7 +61,7 @@ No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta
 - [Häufige Fragen zu Bulx](https://bulx.es/de/fragen/): Antworten zu Bulx: Installation, Import des Inventars, Berechtigungen, Speicherort der Daten, Preis und Testzeitraum.
 
 ## Datos prácticos
-- Prueba gratuita de 14 días: https://cuenta.bulx.es/
-- Precio: según el volumen de material y el número de personas; se concreta en la demostración.
+- Bulx está en beta y es gratis hasta nuevo aviso; la cuenta se abre en https://cuenta.bulx.es/
+- Precio: todavía no se cobra.
 - Datos alojados en Frankfurt (Alemania).
 - Contacto: info@bulx.es
