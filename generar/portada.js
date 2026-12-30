@@ -28,7 +28,7 @@ const BANDERA = {
 /* Lo que no es un data-t: título, descripción y tres rótulos para lectores de pantalla. */
 const ES = {
   _titulo: 'Bulx · Software de gestión para productoras audiovisuales',
-  _desc: 'Bulx es el software para productoras audiovisuales: inventario de material con QR, flota de rodaje, presupuestos de alquiler y equipo. En la web y en el iPhone.',
+  _desc: 'Bulx es el software para productoras audiovisuales: inventario de material con QR, flota, presupuestos, cierres de rodaje, soporte IT y equipo. En la web y en el iPhone.',
   _secciones: 'Secciones', _ventana: 'Así se ve Bulx por dentro', _con: 'Con Bulx',
 };
 
@@ -49,8 +49,12 @@ function generarPortadas(ctx = {}) {
   /* Las preguntas de la portada, para el FAQPage de cada idioma. */
   const preguntas = [...es.matchAll(/<summary data-t="(t\d+)">([\s\S]*?)<\/summary>\s*<p data-t="(t\d+)">([\s\S]*?)<\/p>/g)].map(m => ({ q: m[1], a: m[3], qEs: m[2], aEs: m[4] }));
 
+  /* La portada nueva (30/12/2026) lleva su propia hoja, portada.css, en los
+     tres idiomas. */
+  const nueva = es.includes('href="/portada.css"') || !/data-t="t4"/.test(es);
   const cabecera = (lang, d) => cabeza({
     lang, ruta: RUTAS[lang], titulo: d._titulo, desc: d._desc, alternos: RUTAS,
+    ...(nueva ? { estilos: ['/portada.css'] } : {}),
     grafo: [ORG, app(lang), web(),
       { '@type': 'WebPage', '@id': DOMINIO + RUTAS[lang], url: DOMINIO + RUTAS[lang], name: d._titulo, description: d._desc, inLanguage: lang, isPartOf: { '@id': `${DOMINIO}/#web` }, about: { '@id': `${DOMINIO}/#app` }, primaryImageOfPage: `${DOMINIO}/img/og.png` },
       faqLd(preguntas.map(p => lang === 'es' ? [p.qEs, p.aEs] : [d[p.q] || p.qEs, d[p.a] || p.aEs])),
@@ -65,8 +69,13 @@ function generarPortadas(ctx = {}) {
   es = conSelector(es, 'es');
   fs.writeFileSync(fichero, es);
 
-  /* ── Inglés y alemán ────────────────────────────────────────────────── */
-  for (const lang of ['en', 'de']) {
+  /* ── Inglés y alemán ──────────────────────────────────────────────────
+     Si a traducciones.js le falta más de la mitad de los bloques de la portada
+     (se ha rehecho y aún no se ha traducido), /en/ y /de/ se quedan como
+     estaban en vez de pisarse con el texto en español. */
+  const traducible = Object.keys(T.en).filter(k => k[0] !== '_' && interior(es, k)).length > Object.keys(T.en).length / 2;
+  if (!traducible) console.log('  · /en/ y /de/ se quedan con la portada anterior: la nueva aún no está traducida');
+  for (const lang of traducible ? ['en', 'de'] : []) {
     const d = T[lang];
     let h = es;
     for (const clave of Object.keys(d)) {
@@ -90,6 +99,8 @@ function generarPortadas(ctx = {}) {
       .replace(`aria-label="${ES._secciones}"`, `aria-label="${d._secciones}"`)
       .replace(`aria-label="${ES._ventana}"`, `aria-label="${d._ventana}"`)
       .replace(`alt="${ES._con}"`, `alt="${d._con}"`);
+    /* Los textos alternativos de las capturas, por nombre de fichero. */
+    for (const [foto, alt] of Object.entries(d._alt || {})) h = h.replace(new RegExp(`(src="/img/producto/${foto.replace('.', '\\.')}" alt=")[^"]*`), `$1${alt}`);
     h = conSelector(absolutas(h), lang);
     fs.mkdirSync(path.join(RAIZ, lang), { recursive: true });
     fs.writeFileSync(path.join(RAIZ, lang, 'index.html'), h);

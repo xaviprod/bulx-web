@@ -155,7 +155,7 @@
   "presupuestos": {
    "nombre": "Angebote",
    "titulo": "Mietangebote für Filmequipment und Fahrzeuge",
-   "desc": "Mietangebote aus dem Katalog: Versionen, Versand per Link, Online-Annahme durch den Kunden, Erinnerungen und automatische Reservierung des Equipments.",
+   "desc": "Mietangebote aus dem Katalog: Versionen, Versand per Link, Online-Annahme durch den Kunden und automatische Reservierung des Equipments.",
    "eyebrow": "Angebote",
    "h1": "Angebote aus dem Katalog, <em>online angenommen.</em>",
    "sub": "Das Angebot wird aus dem Equipment und den Fahrzeugen des Katalogs zusammengestellt, nach Tagen und nach Abteilung. Der Kunde erhält es als Link; nimmt er an, ist das Equipment für diese Termine reserviert. Jede Änderung erzeugt eine Version.",
@@ -169,8 +169,8 @@
      "pro Angebot, ohne Konto für den Kunden"
     ],
     [
-     "Erinnerungen",
-     "geplant nach einer selbst festgelegten Zahl von Tagen"
+     "Netto",
+     "die große Zahl; der Betrag mit MwSt. steht darunter"
     ]
    ],
    "bloques": [
@@ -183,8 +183,8 @@
      "Der Kunde öffnet das Angebot im Browser, im Design des Unternehmens, und kann es annehmen, Änderungen wünschen oder kommentieren. Es wird erfasst, wann er es geöffnet hat."
     ],
     [
-     "Geplante Erinnerungen",
-     "Bleibt eine Antwort aus, wird nach der eingestellten Zahl von Tagen eine Erinnerung per E-Mail versendet. Der Versand wird in der Historie des Angebots vermerkt."
+     "Nachverfolgung",
+     "Jedes Angebot zeigt seinen Stand: Entwurf, versendet, angenommen oder abgelehnt. In der Liste ist zu sehen, welche noch unbeantwortet sind und seit wann."
     ],
     [
      "Versionen und Annahme",
@@ -210,7 +210,7 @@
     ],
     [
      "Annahme",
-     "Der Kunde nimmt online an, und das Equipment ist reserviert. Antwortet er nicht, wird er erinnert."
+     "Der Kunde nimmt online an, und das Equipment ist für diesen Zeitraum reserviert."
     ]
    ],
    "faq": [
@@ -230,11 +230,11 @@
   },
   "tecnologia": {
    "nombre": "IT",
-   "titulo": "IT-Inventar: Geräte, Leitungen und Lizenzen",
-   "desc": "IT-Geräte, Telefonleitungen, MiFi-Router und Softwarelizenzen, jeder Person zugeordnet. Eintritte und Austritte mit Rückgabeliste.",
+   "titulo": "IT-Support und IT-Inventar für Filmproduktionen",
+   "desc": "Helpdesk mit Fristen für die Produktionsfirma und IT-Inventar: Geräte, Leitungen und MiFi-Router, jeder Person zugeordnet, mit Rückgabeliste.",
    "eyebrow": "IT",
-   "h1": "Geräte, Leitungen und Lizenzen, <em>jeder Person zugeordnet.</em>",
-   "sub": "Der IT-Bestand der Produktionsfirma mit seiner Zuordnung: wer welches Gerät hat und seit wann, welche Leitungen aktiv sind und welche Lizenzen zur Verlängerung anstehen.",
+   "h1": "IT-Support und Geräte, <em>jeder Person zugeordnet.</em>",
+   "sub": "Der IT-Bestand der Produktionsfirma mit seiner Zuordnung: wer welches Gerät hat und seit wann, und welche Leitungen aktiv sind. Dazu ein Helpdesk, in dem alle Hilfe anfordern können und die IT innerhalb fester Fristen antwortet.",
    "cifras": [
     [
      "75",
@@ -245,8 +245,8 @@
      "Mobilfunk- und Festnetzleitungen mit ihrem Anbieter"
     ],
     [
-     "244",
-     "Softwarelizenzen mit Verlängerungsdatum"
+     "Ohne Konto",
+     "lässt sich IT-Hilfe anfordern: mit Firmen-E-Mail und Code"
     ]
    ],
    "bloques": [
@@ -263,16 +263,16 @@
      "Jede Leitung mit Anbieter, Inhaber, PIN und PUK. MiFi-Router werden bei der Ausgabe einem Projekt zugeordnet und wieder zurückgegeben, wie das Equipment."
     ],
     [
-     "Lizenzen",
-     "Nach Hersteller: gebuchte Plätze, Personen, die sie nutzen, und Verlängerungsdatum. Anstehende Verlängerungen erscheinen auf der Startseite des Bereichs IT."
+     "IT-Support",
+     "Störungen und Anfragen mit Priorität und Frist für Antwort und Lösung. Die IT bearbeitet sie in einem Eingang mit gespeicherten Antworten, internen Notizen und einem Bericht pro Zeitraum."
     ],
     [
-     "Firmen-E-Mails",
-     "Die E-Mail-Bibliothek der Produktionsfirma und die Signatur jeder Person, zur Verwendung im eigenen E-Mail-Programm."
+     "Hilfe ohne Konto",
+     "Wer kein Benutzerkonto hat, bittet auf einer eigenen Seite der Firma um Hilfe, mit der Firmen-E-Mail und einem sechsstelligen Code, und verfolgt die Störung über einen Link. Auf Spanisch oder Englisch."
     ],
     [
-     "Verlängerungen im Blick",
-     "Garantien und Lizenzen, die bald auslaufen, erscheinen vor dem Ablauf auf der Startseite des Bereichs IT."
+     "Garantien im Blick",
+     "Garantien, die bald auslaufen, erscheinen vor dem Ablauf auf der Startseite des Bereichs IT."
     ]
    ],
    "pasos": [
@@ -295,8 +295,8 @@
      "Nein. Bulx läuft im Browser und in der App für iPhone und iPad; es ist weder von Microsoft 365 noch von Google Workspace abhängig."
     ],
     [
-     "Lassen sich Lizenzen beliebiger Hersteller verwalten?",
-     "Ja. Jeder Hersteller hat ein Datenblatt mit den gebuchten Plätzen, den zugeordneten Personen und dem Verlängerungsdatum."
+     "Wer kann eine Störung melden?",
+     "Jede Person der Firma, mit oder ohne Bulx-Konto. Die IT erhält sie mit Priorität und Frist, und wer sie gemeldet hat, bekommt jede Antwort per E-Mail."
     ],
     [
      "Sind Festnetztelefone enthalten?",
@@ -306,19 +306,19 @@
   },
   "equipo": {
    "nombre": "Team und Drehs",
-   "titulo": "Team und Crew beim Dreh: Stunden, Rechte, Chat",
-   "desc": "Datenblätter für Mitarbeitende und Crew, Stunden pro Projekt vom Handy oder der Apple Watch, Kosten der In-house-Tage, Berechtigungen und interner Chat.",
+   "titulo": "Team und Crew beim Dreh: Stunden, Rollen, Chat",
+   "desc": "Datenblätter für Mitarbeitende und Crew, Stunden pro Projekt vom Handy, Kosten der In-house-Tage, Rollen mit ihren Berechtigungen und ein Chat pro Dreh.",
    "eyebrow": "Team und Drehs",
    "h1": "Die Personen, ihre Stunden <em>und ihre Projekte.</em>",
-   "sub": "Mitarbeitende und Crew mit Datenblatt, Abteilung und dem ihnen zugeordneten Equipment. Die Stunden werden in der App oder auf der Apple Watch erfasst und dem Projekt zugerechnet. Im internen Chat lässt sich ein Angebot, ein Fahrzeug oder ein Artikel mit dem aktuellen Status zitieren.",
+   "sub": "Mitarbeitende und Crew mit Datenblatt, Abteilung und dem ihnen zugeordneten Equipment. Die Stunden werden in der iPhone-App erfasst und dem Projekt zugerechnet. Im internen Chat lässt sich ein Angebot, ein Fahrzeug oder ein Artikel mit dem aktuellen Status zitieren.",
    "cifras": [
     [
      "180",
      "Personen aus Belegschaft und Crew in der Produktionsfirma, in der Bulx entwickelt wurde"
     ],
     [
-     "Apple Watch",
-     "zum Erfassen von Arbeitsbeginn und Arbeitsende"
+     "Rollen",
+     "mit ihren Berechtigungen und dem, was die App zeigt"
     ],
     [
      "Nach Bereich",
@@ -339,16 +339,16 @@
      "Unterhaltungen pro Projekt oder pro Person. Eine Nachricht kann die Karte eines Angebots, eines Fahrzeugs oder eines Artikels enthalten, die den aktuellen Status zeigt."
     ],
     [
-     "Berechtigungen nach Bereich",
-     "Produktion, Fuhrpark, Equipment, IT, Finanzen: pro Person und pro Stufe (Lesen, Bearbeiten, Voll). Beträge sehen nur Personen mit Berechtigung für Finanzen."
+     "Rollen und Berechtigungen",
+     "Jede Person hat eine Rolle (Produktion, Fuhrparkleitung, Driver, In-house-Technik, IT …), die ihre Berechtigungen nach Bereich mitbringt. Rollen lassen sich anlegen und ändern, und Beträge sieht nur, wer die Berechtigung dafür hat."
     ],
     [
      "Projekte und Kalender",
      "Jedes Projekt mit Terminen, Team, Equipment und Angeboten, dazu ein Produktionskalender mit den Drehs jeder Woche."
     ],
     [
-     "Ankündigungen",
-     "Hinweise, die bei der Anmeldung angezeigt werden: eine Wartung, eine Neuerung, eine Präsentation. Geplant oder sofort; das Erstellen ist Administratoren vorbehalten."
+     "Aufgaben, Meetings und Ziele",
+     "Die Aufgaben jeder Person, Meetings mit Tagesordnung und Protokoll, Ziele und die internen Projekte der Firma mit ihren Einkäufen und ihrem Budget."
     ]
    ],
    "pasos": [
@@ -357,18 +357,18 @@
      "Aus einer Excel-Tabelle oder einzeln, jeweils mit Benutzername und Passwort."
     ],
     [
-     "Berechtigungen vergeben",
-     "Mit Vorlagen nach Funktion (Produktion, Fuhrpark, Technik, Geschäftsführung) und individuellen Anpassungen."
+     "Eine Rolle zuweisen",
+     "Jede Rolle bringt ihre Berechtigungen mit; bei Bedarf werden sie für einzelne Personen angepasst."
     ],
     [
      "Stunden erfassen",
-     "In der App oder auf der Apple Watch. Sie werden dem laufenden Projekt zugerechnet."
+     "In der iPhone-App, mit einem Tipp. Sie werden dem laufenden Projekt zugerechnet."
     ]
    ],
    "faq": [
     [
      "Lässt sich die Arbeitszeit vom Handy aus erfassen?",
-     "Ja. Vom iPhone und von der Apple Watch aus. Die Stunden stehen im Datenblatt der Person und in dem des Projekts."
+     "Ja, vom iPhone aus. Die Stunden stehen im Datenblatt der Person und in dem des Projekts."
     ],
     [
      "Braucht die externe Crew einen Zugang?",
@@ -458,11 +458,11 @@
   },
   "app": {
    "nombre": "App",
-   "titulo": "Die Bulx-App für iPhone, iPad und Apple Watch",
-   "desc": "Bulx-App für iPhone, iPad und Apple Watch: Scanner für QR-Etiketten, Fahrzeugreservierungen, Zeiterfassung, interner Chat und Mitteilungen.",
-   "eyebrow": "Auf iPhone, iPad und Apple Watch",
+   "titulo": "Die Bulx-App für iPhone und iPad",
+   "desc": "Bulx-App für iPhone und iPad: Scanner für QR-Etiketten, Mein Fahrzeug, Zeiterfassung, ein Chat pro Dreh und Mitteilungen. Auch ohne Empfang.",
+   "eyebrow": "Auf iPhone und iPad",
    "h1": "Das Wesentliche von Bulx, <em>auf dem Handy.</em>",
-   "sub": "Die App deckt die Arbeit ab, die im Stehen erledigt wird: Etiketten scannen, Ausgaben und Rückgaben erfassen, Fahrzeuge reservieren, Arbeitszeit erfassen sowie Equipment, Fuhrpark und Projekte einsehen. Angebote werden in der App eingesehen und im Web erstellt.",
+   "sub": "Die App deckt die Arbeit ab, die im Stehen erledigt wird: Etiketten scannen, Ausgaben und Rückgaben erfassen, das Fahrzeug übernehmen und zurückgeben, Arbeitszeit erfassen sowie Equipment, Fuhrpark und Drehs einsehen. Angebote werden im Web erstellt.",
    "cifras": [
     [
      "Face ID",
@@ -473,8 +473,8 @@
      "mit derselben App"
     ],
     [
-     "Apple Watch",
-     "zum Erfassen der Arbeitszeit und zum Abrufen der Stunden"
+     "Ohne Empfang",
+     "Erfasstes wird gespeichert und später gesendet"
     ]
    ],
    "bloques": [
@@ -483,20 +483,20 @@
      "Equipment, Fahrzeuge und Geräte. Die Kamera liest das Etikett und öffnet das Datenblatt; Ausgabe oder Rückgabe wird sofort erfasst."
     ],
     [
-     "Fahrzeugreservierungen",
-     "Fahrzeugtyp und Tage werden ausgewählt. Die App zeigt die Verfügbarkeit und wer die übrigen Fahrzeuge reserviert hat."
+     "Mein Fahrzeug",
+     "Wer es fährt, Tankstand, Kilometer, Schäden und Papiere. Übernahme und Rückgabe mit Fotos, und die Rückgabe wird mit der Ausgabe verglichen."
     ],
     [
      "Chat und Mitteilungen",
      "Die Unterhaltungen des Teams, mit den Karten zu Angeboten, Fahrzeugen oder Equipment, und Mitteilungen bei Nachrichten oder Änderungen, die die Person betreffen."
     ],
     [
-     "Apple Watch",
-     "Erfassen von Arbeitsbeginn und Arbeitsende und Abrufen der Stunden des Tages. Die Uhr synchronisiert sich mit dem iPhone."
+     "Zeiterfassung",
+     "Ein Tipp beim Eintreffen am Set und einer beim Gehen. Die Stunden der Woche, des Monats und die Überstunden werden automatisch summiert."
     ],
     [
-     "Widgets",
-     "Freie Fahrzeuge, ausgegebenes Equipment und die Stunden des Tages auf dem Home-Bildschirm, ohne die App zu öffnen."
+     "Jede Rolle, ihre App",
+     "Die Rolle jeder Person bestimmt, welche Bereiche sie in der App sieht: Driver, In-house-Technik, Trainee, Produktion oder Admin."
     ],
     [
      "iPad",
@@ -506,7 +506,7 @@
    "pasos": [
     [
      "App installieren",
-     "Aus dem App Store, für iPhone, iPad und Apple Watch."
+     "Aus dem App Store, für iPhone und iPad."
     ],
     [
      "Anmelden",
@@ -520,7 +520,7 @@
    "faq": [
     [
      "Gibt es eine Version für Android?",
-     "Derzeit nicht. Die App gibt es für iPhone, iPad und Apple Watch. Unter Android wird die Webanwendung im Browser genutzt; sie ist für das Handy angepasst."
+     "Derzeit nicht. Die App gibt es für iPhone und iPad. Unter Android wird die Webanwendung im Browser genutzt; sie ist für das Handy angepasst."
     ],
     [
      "Lassen sich Angebote in der App erstellen?",
@@ -781,15 +781,15 @@
     ],
     [
      "Team und Crew",
-     "Datenblätter für Mitarbeitende und Crew, vom Handy oder der Apple Watch erfasste und dem Projekt zugerechnete Stunden, Berechtigungen nach Bereich und interner Chat."
+     "Datenblätter für Mitarbeitende und Crew, vom Handy erfasste und dem Projekt zugerechnete Stunden, Rollen mit ihren Berechtigungen und ein Chat pro Dreh."
     ],
     [
      "Finanzen",
      "Angebotene, angenommene und verbuchte Beträge nach Projekt, Kunde und Monat, mit Excel-Bericht und Anbindung für Power BI."
     ],
     [
-     "IT-Inventar",
-     "Laptops, Handys, Leitungen, MiFi-Router und Lizenzen, jeder Person zugeordnet, mit der Rückgabeliste, wenn jemand ausscheidet."
+     "IT-Support und IT-Inventar",
+     "Ein Helpdesk mit Fristen für die ganze Firma sowie Laptops, Handys, Leitungen und MiFi-Router, jeder Person zugeordnet, mit der Rückgabeliste, wenn jemand ausscheidet."
     ]
    ],
    "pasos": [
@@ -901,7 +901,7 @@
     ],
     [
      "Was passiert, wenn der Kunde nicht antwortet?",
-     "Er erhält nach der eingestellten Zahl von Tagen eine Erinnerung per E-Mail, und der Versand wird in der Historie des Angebots vermerkt."
+     "Das Angebot bleibt als versendet stehen, und in der Liste ist zu sehen, seit wann. Derselbe Link kann erneut verschickt oder eine neue Version erstellt werden."
     ],
     [
      "Lassen sich auch Fahrzeuge vermieten?",
@@ -1086,7 +1086,7 @@
  "faq_general": [
   [
    "Muss etwas installiert werden?",
-   "Nein. Bulx ist eine Webanwendung, die im Browser genutzt wird. Die App für iPhone, iPad und Apple Watch ist optional und für die Arbeit im Stehen gedacht: scannen, reservieren und Arbeitszeit erfassen."
+   "Nein. Bulx ist eine Webanwendung, die im Browser genutzt wird. Die App für iPhone und iPad ist optional und für die Arbeit im Stehen gedacht: scannen, das Fahrzeug führen und Arbeitszeit erfassen."
   ],
   [
    "Lässt sich das bestehende Inventar importieren?",
@@ -1094,7 +1094,7 @@
   ],
   [
    "Wer sieht was?",
-   "Jede Person sieht die Bereiche, für die sie berechtigt ist: Produktion, Fuhrpark, Equipment, IT. Preise und Finanzen sind nur mit Berechtigung für Finanzen sichtbar."
+   "Jede Person hat eine Rolle, die ihre Berechtigungen nach Bereich mitbringt: Produktion, Fuhrpark, Equipment, IT. Preise und Finanzen sieht nur, wer die Berechtigung dafür hat."
   ],
   [
    "Wo werden die Daten gespeichert?",
@@ -1110,7 +1110,7 @@
   ],
   [
    "Funktioniert Bulx auf dem Handy?",
-   "Ja. Die Webanwendung ist für das Handy angepasst, und zusätzlich gibt es eine App für iPhone, iPad und Apple Watch mit Etikettenscanner, Reservierungen und Chat."
+   "Ja. Die Webanwendung ist für das Handy angepasst, und zusätzlich gibt es eine App für iPhone und iPad mit Etikettenscanner, Mein Fahrzeug, Zeiterfassung und Chat."
   ],
   [
    "Lässt sich Bulx vor Vertragsabschluss testen?",

@@ -534,3 +534,9 @@ main, .pie { position: relative; z-index: 1; }
 .idioma-aviso button:hover { background: rgba(251, 251, 251, .2); }
 @keyframes idiomaAviso { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
 @media (prefers-reduced-motion: reduce) { .idioma-aviso { animation: none; } }
+
+/* El menú del móvil, cerrado, no ocupa sitio: los navegadores recientes le
+   calculan el tamaño aunque no se vea, y ensanchaba la página en el móvil. */
+.nav-movil:not([open]) > .nav-movil-menu { display: none; }
+/* El pie, en el móvil: las tres columnas no cabían en fila y ensanchaban la página. */
+@media (max-width: 620px) { .pie-cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 24px; } .pie-cols div { min-width: 0; overflow-wrap: anywhere; } }

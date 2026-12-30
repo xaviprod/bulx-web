@@ -162,9 +162,7 @@ ${nav(p.slugEs, L, alternos)}
     </div>
   </section>
 
-  ${p.cifras ? `<section class="cifras" aria-label="${T.enCifras}">
-    <div class="cifras-fila tres">${p.cifras.map(([n, t], i) => `<div class="cifra ${i === 2 ? 'amarilla' : ''}"><b>${esc(n)}</b><span>${esc(t)}</span></div>`).join('')}</div>
-  </section>` : ''}
+  ${/* La fila de tres «cifras» se quitó el 30/12/2026: casi todas eran una palabra en grande con una frase, sin dato. Lo que importa está en los bloques de abajo. */ ''}
 
   ${p.bloques.length ? `<section class="seccion" id="que-hace">
     <div class="seccion-cab">

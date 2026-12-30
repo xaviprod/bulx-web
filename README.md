@@ -6,9 +6,11 @@ blanco #FBFBFB y las tres celdas del panal.
 
     node servir.js        # http://localhost:3030
 
-- `index.html` · el contenido
-- `estilo.css` · la marca y la maquetación
-- `vida.js` · el panal del fondo (se enciende cerca del ratón) y la aparición
+- `index.html` · la portada en español (rehecha el 30/12/2026: fondo hueso, capturas reales del producto y las novedades)
+- `portada.css` · el estilo de la portada nueva; solo lo usa `index.html`
+- `img/producto/` · las capturas reales que enseña la portada (ver su LEEME)
+- `estilo.css` · la marca y la maquetación de las subpáginas y de las portadas en inglés y alemán, que siguen con el diseño anterior
+- `vida.js` · la aparición, las preguntas que se despliegan, la ventana que se acerca y el contador de visitas
 - `img/` · el logotipo sin fondo (negro y blanco) sacado del PDF, el icono y el favicon
 
 ## Las subpáginas (21/10/2026)
@@ -68,3 +70,10 @@ rasteriza en un lienzo cuadrado con el diseño centrado y se recorta el centro):
 
     python3 -c "t=open('generar/og.svg').read();t=t.replace('width=\"1200\" height=\"630\" viewBox=\"0 0 1200 630\">','width=\"1200\" height=\"1200\" viewBox=\"0 0 1200 1200\"><g transform=\"translate(0,285)\">',1).replace('</svg>','</g></svg>');open('/tmp/og-c.svg','w').write(t)"
     qlmanage -t -s 1200 -o /tmp /tmp/og-c.svg && sips -c 630 1200 /tmp/og-c.svg.png --out img/og.png
+
+## La portada nueva (30/12/2026)
+
+La portada en español ya no lleva bloques `data-t` (salvo las preguntas, de donde sale el FAQPage): mientras
+no se traduzca, `generar/portada.js` deja `/en/` y `/de/` como estaban y lo dice al generar. Pendiente: traducirla,
+poner al día las subpáginas (Licencias, Apple Watch, Anuncios y los recordatorios de presupuestos ya no existen)
+y pasarles el aire nuevo. La decoración de Navidad (`navidad/`) no se carga en la portada nueva.

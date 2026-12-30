@@ -29,16 +29,16 @@ const ORG = {
   knowsAbout: ['Inventario de material audiovisual', 'Alquiler de material audiovisual', 'Gestión de flota de rodaje', 'Producción audiovisual'],
 };
 const APP_TXT = {
-  es: { d: 'Software para productoras audiovisuales y casas de alquiler: inventario de material con etiquetas QR, flota de vehículos, presupuestos de alquiler, equipo y economía. En la web y en el iPhone.',
-    f: ['Inventario de material con etiquetas QR', 'Kits, medidas y peso por caja', 'Calendario de reservas de vehículos', 'Avisos de ITV y seguro', 'Presupuestos de alquiler aceptados en línea', 'Inventario informático: equipos, líneas y licencias', 'Registro de horas por proyecto', 'Informes en Excel y Power BI', 'App para iPhone, iPad y Apple Watch'], o: 'Prueba gratuita de 14 días' },
+  es: { d: 'Software para productoras audiovisuales y casas de alquiler: inventario de material con etiquetas QR, flota de vehículos, presupuestos de alquiler, cierres de rodaje, soporte IT y equipo. En la web y en el iPhone.',
+    f: ['Inventario de material con etiquetas QR', 'Kits, medidas y peso por caja', 'Calendario de reservas de vehículos', 'Avisos de ITV y seguro', 'Presupuestos de alquiler aceptados en línea', 'Cierres de rodaje, rentabilidad y estadísticas', 'Soporte IT: incidencias con plazos', 'Inventario informático: equipos, líneas y MiFi', 'Roles y permisos por área', 'Dashboard a medida con widgets', 'Informes en Excel y Power BI', 'App para iPhone y iPad'], o: 'Prueba gratuita de 14 días' },
   en: { d: 'Software for production companies and rental houses: gear inventory with QR labels, vehicle fleet, rental quotes, crew and finance. On the web and on the iPhone.',
-    f: ['Gear inventory with QR labels', 'Kits, dimensions and weight per case', 'Vehicle booking calendar', 'Inspection and insurance reminders', 'Rental quotes accepted online', 'IT inventory: devices, lines and licences', 'Hours logged per project', 'Excel and Power BI reports', 'App for iPhone, iPad and Apple Watch'], o: '14-day free trial' },
+    f: ['Gear inventory with QR labels', 'Kits, dimensions and weight per case', 'Vehicle booking calendar', 'Inspection and insurance reminders', 'Rental quotes accepted online', 'IT inventory: devices and lines', 'Hours logged per project', 'Excel and Power BI reports', 'App for iPhone and iPad'], o: '14-day free trial' },
   de: { d: 'Software für Filmproduktionen und Verleiher: Equipment-Inventar mit QR-Etiketten, Fuhrpark, Mietangebote, Team und Finanzen. Im Web und auf dem iPhone.',
-    f: ['Equipment-Inventar mit QR-Etiketten', 'Kits, Maße und Gewicht pro Kiste', 'Reservierungskalender für Fahrzeuge', 'Erinnerungen an TÜV und Versicherung', 'Online angenommene Mietangebote', 'IT-Inventar: Geräte, Leitungen und Lizenzen', 'Stundenerfassung pro Projekt', 'Berichte in Excel und Power BI', 'App für iPhone, iPad und Apple Watch'], o: '14 Tage kostenlos testen' },
+    f: ['Equipment-Inventar mit QR-Etiketten', 'Kits, Maße und Gewicht pro Kiste', 'Reservierungskalender für Fahrzeuge', 'Erinnerungen an TÜV und Versicherung', 'Online angenommene Mietangebote', 'IT-Inventar: Geräte und Leitungen', 'Stundenerfassung pro Projekt', 'Berichte in Excel und Power BI', 'App für iPhone und iPad'], o: '14 Tage kostenlos testen' },
 };
 const app = (lang = 'es') => ({
   '@type': 'SoftwareApplication', '@id': `${DOMINIO}/#app`, name: 'Bulx', alternateName: 'Bulx, software para productoras audiovisuales',
-  applicationCategory: 'BusinessApplication', applicationSubCategory: 'Inventory and rental management', operatingSystem: 'Web, iOS, iPadOS, watchOS',
+  applicationCategory: 'BusinessApplication', applicationSubCategory: 'Inventory and rental management', operatingSystem: 'Web, iOS, iPadOS',
   description: APP_TXT[lang].d, featureList: APP_TXT[lang].f, url: `${DOMINIO}/`, image: `${DOMINIO}/img/og.png`, inLanguage: ['es', 'en', 'de'],
   publisher: { '@id': `${DOMINIO}/#org` },
   offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', description: APP_TXT[lang].o, url: 'https://cuenta.bulx.es/' },

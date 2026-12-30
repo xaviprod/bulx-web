@@ -7,11 +7,11 @@ No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta
 ## Producto
 - [Inventario de material para productoras audiovisuales](https://bulx.es/material/): Fichas de material con número de serie, foto y etiqueta QR; kits con su contenido; medidas y peso por caja; salidas y devoluciones registradas por rodaje.
 - [Gestión de flota de rodaje: reservas, ITV y partes](https://bulx.es/flota/): Calendario de reservas de vehículos de rodaje por proyecto, avisos de ITV, seguro y revisiones, partes de avería y registro de salidas y devoluciones.
-- [Presupuestos de alquiler de material y vehículos](https://bulx.es/presupuestos/): Presupuestos de alquiler desde el catálogo: versiones, envío por enlace, aceptación del cliente en línea, recordatorios y reserva automática del material.
-- [Inventario informático: equipos, líneas y licencias](https://bulx.es/tecnologia/): Equipos informáticos, líneas de teléfono, routers MiFi y licencias de software asignados a cada persona. Altas y bajas con lista de devolución.
-- [Equipo y crew de rodaje: horas, permisos y chat](https://bulx.es/equipo/): Fichas de empleados y crew, horas por proyecto desde el móvil o el Apple Watch, coste de los días in-house, permisos por área y chat interno.
+- [Presupuestos de alquiler de material y vehículos](https://bulx.es/presupuestos/): Presupuestos de alquiler desde el catálogo: versiones, envío por enlace, aceptación del cliente en línea y reserva automática del material.
+- [Soporte IT e inventario informático para productoras](https://bulx.es/tecnologia/): Helpdesk con plazos para la productora e inventario informático: equipos, líneas y routers MiFi asignados a cada persona, con lista de devolución.
+- [Equipo y crew de rodaje: horas, roles y chat](https://bulx.es/equipo/): Fichas de empleados y crew, horas por proyecto desde el móvil, coste de los días in-house, roles con sus permisos y el chat de cada rodaje.
 - [Economía de la productora: informes, Excel y Power BI](https://bulx.es/economia/): Importes presupuestados, aceptados y contabilizados por proyecto, cliente y mes. Informe en Excel con gráficos y conexión de datos en directo para Power BI.
-- [La app de Bulx para iPhone, iPad y Apple Watch](https://bulx.es/app/): App de Bulx para iPhone, iPad y Apple Watch: escáner de etiquetas QR, reservas de vehículos, registro de horas, chat interno y notificaciones.
+- [La app de Bulx para iPhone y iPad](https://bulx.es/app/): App de Bulx para iPhone y iPad: escáner de etiquetas QR, Mi vehículo, fichar, el chat de cada rodaje y avisos. También sin cobertura.
 
 ## Para qué se usa
 - [Software de gestión para productoras audiovisuales](https://bulx.es/software-productoras-audiovisuales/): Programa para productoras audiovisuales: inventario de material con QR, flota de rodaje, presupuestos de alquiler, equipo y economía en una aplicación.
@@ -29,11 +29,11 @@ No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta
 ## English
 - [Film equipment inventory software](https://bulx.es/en/gear-inventory/): Gear records with serial number, photo and QR label; kits with their contents; dimensions and weight per case; check-outs and returns logged per shoot.
 - [Vehicle fleet booking for production companies](https://bulx.es/en/fleet/): Vehicle booking calendar by project, MOT (roadworthiness test), insurance and service reminders, breakdown reports and check-out and return records.
-- [Rental quotes for equipment and vehicles](https://bulx.es/en/rental-quotes/): Rental quotes built from the catalogue: versions, sending by link, online acceptance by the client, reminders and automatic reservation of the gear.
-- [IT asset tracking: devices, lines and licences](https://bulx.es/en/it-inventory/): Computers and devices, phone lines, MiFi routers and software licences assigned to each person. Joiners and leavers, with a return list.
-- [Film crew management: hours, permissions and chat](https://bulx.es/en/crew/): Staff and crew records, hours per project from the phone or the Apple Watch, cost of in-house days, permissions by area and internal chat.
+- [Rental quotes for equipment and vehicles](https://bulx.es/en/rental-quotes/): Rental quotes built from the catalogue: versions, sending by link, online acceptance by the client and automatic reservation of the gear.
+- [IT helpdesk and asset tracking for film production](https://bulx.es/en/it-inventory/): A helpdesk with deadlines for the production company and IT asset tracking: devices, lines and MiFi routers assigned to each person, with a return list.
+- [Film crew management: hours, roles and chat](https://bulx.es/en/crew/): Staff and crew records, hours per project from the phone, cost of in-house days, roles with their permissions and a chat for each shoot.
 - [Production finance reports: Excel and Power BI](https://bulx.es/en/finance/): Quoted, accepted and invoiced amounts by project, client and month. An Excel report with charts and a live data connection for Power BI.
-- [The Bulx app for iPhone, iPad and Apple Watch](https://bulx.es/en/app/): The Bulx app for iPhone, iPad and Apple Watch: QR label scanner, vehicle bookings, time logging, internal chat and notifications.
+- [The Bulx app for iPhone and iPad](https://bulx.es/en/app/): The Bulx app for iPhone and iPad: QR label scanner, My vehicle, clocking in, a chat for each shoot and notifications. It also works without coverage.
 - [Management software for production companies](https://bulx.es/en/production-company-software/): Software for audiovisual production companies: gear inventory with QR labels, production fleet, rental quotes, crew and finance in one application.
 - [Film equipment rental software](https://bulx.es/en/equipment-rental-software/): AV rental software: catalogue with day rates, reservation by date, quotes accepted online and check-outs and returns tracked with QR labels.
 - [QR code inventory for film equipment](https://bulx.es/en/qr-code-inventory/): QR labels for cameras, lights, cases and vehicles: printed from Bulx and scanned with a phone to record check-outs, returns and issues.
@@ -46,11 +46,11 @@ No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta
 ## Deutsch
 - [Equipment-Verwaltung für Filmproduktionen](https://bulx.es/de/equipment-inventar/): Equipment-Datenblätter mit Seriennummer, Foto und QR-Etikett; Kits mit Inhalt; Maße und Gewicht pro Kiste; Ausgaben und Rückgaben pro Dreh erfasst.
 - [Fuhrparkverwaltung für Drehs: Buchung, TÜV, Schäden](https://bulx.es/de/fuhrpark/): Reservierungskalender für Drehfahrzeuge nach Projekt, Erinnerungen an TÜV, Versicherung und Inspektion, Schadensmeldungen, Ausgabe- und Rückgabeprotokoll.
-- [Mietangebote für Filmequipment und Fahrzeuge](https://bulx.es/de/mietangebote/): Mietangebote aus dem Katalog: Versionen, Versand per Link, Online-Annahme durch den Kunden, Erinnerungen und automatische Reservierung des Equipments.
-- [IT-Inventar: Geräte, Leitungen und Lizenzen](https://bulx.es/de/it-inventar/): IT-Geräte, Telefonleitungen, MiFi-Router und Softwarelizenzen, jeder Person zugeordnet. Eintritte und Austritte mit Rückgabeliste.
-- [Team und Crew beim Dreh: Stunden, Rechte, Chat](https://bulx.es/de/team/): Datenblätter für Mitarbeitende und Crew, Stunden pro Projekt vom Handy oder der Apple Watch, Kosten der In-house-Tage, Berechtigungen und interner Chat.
+- [Mietangebote für Filmequipment und Fahrzeuge](https://bulx.es/de/mietangebote/): Mietangebote aus dem Katalog: Versionen, Versand per Link, Online-Annahme durch den Kunden und automatische Reservierung des Equipments.
+- [IT-Support und IT-Inventar für Filmproduktionen](https://bulx.es/de/it-inventar/): Helpdesk mit Fristen für die Produktionsfirma und IT-Inventar: Geräte, Leitungen und MiFi-Router, jeder Person zugeordnet, mit Rückgabeliste.
+- [Team und Crew beim Dreh: Stunden, Rollen, Chat](https://bulx.es/de/team/): Datenblätter für Mitarbeitende und Crew, Stunden pro Projekt vom Handy, Kosten der In-house-Tage, Rollen mit ihren Berechtigungen und ein Chat pro Dreh.
 - [Finanzberichte für Filmproduktionen: Excel, Power BI](https://bulx.es/de/finanzen/): Angebotene, angenommene und verbuchte Beträge nach Projekt, Kunde und Monat. Excel-Bericht mit Diagrammen und Live-Datenanbindung für Power BI.
-- [Die Bulx-App für iPhone, iPad und Apple Watch](https://bulx.es/de/app/): Bulx-App für iPhone, iPad und Apple Watch: Scanner für QR-Etiketten, Fahrzeugreservierungen, Zeiterfassung, interner Chat und Mitteilungen.
+- [Die Bulx-App für iPhone und iPad](https://bulx.es/de/app/): Bulx-App für iPhone und iPad: Scanner für QR-Etiketten, Mein Fahrzeug, Zeiterfassung, ein Chat pro Dreh und Mitteilungen. Auch ohne Empfang.
 - [Verwaltungssoftware für Filmproduktionen](https://bulx.es/de/software-filmproduktion/): Software für Filmproduktionen: Equipment-Inventar mit QR-Codes, Fuhrpark für den Dreh, Mietangebote, Team und Finanzen in einer Anwendung.
 - [Verleihsoftware für Filmequipment](https://bulx.es/de/verleihsoftware-filmequipment/): Verleihsoftware für Filmequipment: Katalog mit Tagespreis, Reservierung nach Terminen, online angenommene Angebote und Ausgabekontrolle per QR-Code.
 - [Inventar mit QR-Codes für Filmequipment](https://bulx.es/de/inventar-qr-codes/): QR-Etiketten für Kameras, Scheinwerfer, Kisten und Fahrzeuge: aus Bulx gedruckt und mit dem Handy gescannt, um Ausgaben, Rückgaben und Mängel zu erfassen.

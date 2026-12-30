@@ -155,3 +155,22 @@
 
 /* Seis tarjetas (páginas de Soluciones y la 404): tres y tres, no cinco y una. */
 @media (min-width: 1001px) { .celdas-hermanas.seis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ── El aire de la portada nueva, también aquí (30/12/2026) ──────────────
+   Mismo fondo hueso, tarjetas blancas con borde finísimo y sombra suave,
+   negro con luz y la barra de cristal de portada.css. Solo colores, bordes
+   y sombras: la maquetación de las subpáginas no cambia. */
+:root {
+  --lienzo: #F1F1EE; --gris: #E7E7E3; --raya: rgba(29, 31, 28, .09); --r-xl: 34px; --r-l: 28px; --ancho: 1200px;
+  --sombra: 0 1px 2px rgba(29, 31, 28, .05), 0 22px 48px -28px rgba(29, 31, 28, .30);
+}
+.nav { background: rgba(255, 255, 255, .74); border-color: var(--raya); box-shadow: var(--sombra); }
+.tarjeta-blanca { background: #fff; box-shadow: inset 0 0 0 1px var(--raya), var(--sombra); }
+.tarjeta-negra { background: linear-gradient(160deg, #2A2C28, #171816); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), var(--sombra); }
+.tarjeta-gris { box-shadow: inset 0 0 0 1px var(--raya); }
+.faq details { background: #fff; box-shadow: inset 0 0 0 1px var(--raya), var(--sombra); }
+/* El texto de los mensajes del chat de ejemplo heredaba el claro de la tarjeta negra y no se leía. */
+.mk-msg p { color: var(--tinta); }
+.mk-msg.yo p { color: var(--blanco); }
+/* En el móvil la barra no cabía por 6 px entre 381 y 400 px de ancho y cortaba el botón del menú: «Probar gratis» se esconde hasta 420 (sigue dentro del menú). */
+@media (max-width: 420px) { .subpagina .nav-acciones .btn-amarillo { display: none; } }

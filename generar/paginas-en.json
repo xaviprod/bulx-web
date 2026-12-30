@@ -155,7 +155,7 @@
   "presupuestos": {
    "nombre": "Quotes",
    "titulo": "Rental quotes for equipment and vehicles",
-   "desc": "Rental quotes built from the catalogue: versions, sending by link, online acceptance by the client, reminders and automatic reservation of the gear.",
+   "desc": "Rental quotes built from the catalogue: versions, sending by link, online acceptance by the client and automatic reservation of the gear.",
    "eyebrow": "Quotes",
    "h1": "Quotes built from the catalogue, <em>accepted online.</em>",
    "sub": "The quote is built from the gear and vehicles in the catalogue, by day and by department. It is sent to the client as a link; on acceptance, the gear is reserved for those dates. Every change creates a version.",
@@ -169,8 +169,8 @@
      "per quote, with no account needed for the client"
     ],
     [
-     "Reminders",
-     "scheduled after the number of days you set"
+     "Excl. VAT",
+     "the headline figure; the total with VAT sits below it"
     ]
    ],
    "bloques": [
@@ -183,8 +183,8 @@
      "The client opens the quote in the browser, in the house style, and can accept it, request changes or comment. The time it was opened is recorded."
     ],
     [
-     "Scheduled reminders",
-     "If there is no reply, a reminder is sent by email after the configured number of days. The reminder is logged in the quote history."
+     "Follow-up",
+     "Each quote shows where it stands: draft, sent, accepted or declined. The list shows which ones are still unanswered and since when."
     ],
     [
      "Versions and acceptance",
@@ -210,7 +210,7 @@
     ],
     [
      "Acceptance",
-     "The client accepts online and the gear is reserved. If there is no reply, a reminder is sent."
+     "The client accepts online and the gear is reserved for those dates."
     ]
    ],
    "faq": [
@@ -230,11 +230,11 @@
   },
   "tecnologia": {
    "nombre": "IT",
-   "titulo": "IT asset tracking: devices, lines and licences",
-   "desc": "Computers and devices, phone lines, MiFi routers and software licences assigned to each person. Joiners and leavers, with a return list.",
+   "titulo": "IT helpdesk and asset tracking for film production",
+   "desc": "A helpdesk with deadlines for the production company and IT asset tracking: devices, lines and MiFi routers assigned to each person, with a return list.",
    "eyebrow": "Technology",
-   "h1": "Devices, lines and licences, <em>assigned to each person.</em>",
-   "sub": "The production company’s IT equipment and its assignment: who has each device and since when, which lines are active and which licences are due for renewal.",
+   "h1": "IT support and devices, <em>assigned to each person.</em>",
+   "sub": "The production company’s IT equipment and its assignment: who has each device and since when, and which lines are active. Plus a helpdesk where anyone can ask for help and IT answers within set deadlines.",
    "cifras": [
     [
      "75",
@@ -245,8 +245,8 @@
      "mobile and fixed lines, each with its provider"
     ],
     [
-     "244",
-     "software licences with a renewal date"
+     "No account",
+     "needed to ask IT for help: a work email and a code"
     ]
    ],
    "bloques": [
@@ -263,16 +263,16 @@
      "Each line with its provider, account holder, PIN and PUK. MiFi routers are assigned to a project when they go out and are then returned, like the gear."
     ],
     [
-     "Licences",
-     "By vendor: seats purchased, the people using them and the renewal date. Upcoming renewals appear on the Technology home page."
+     "IT support",
+     "Incidents and requests with a priority and a deadline to reply and to resolve. IT handles them in an inbox with saved replies, internal notes and a report by period."
     ],
     [
-     "Company emails",
-     "The production company’s email library and each person’s signature, ready to use from their email client."
+     "Help without an account",
+     "Anyone without a user account asks for help on the company’s own page, with their work email and a six-digit code, and follows the incident from a link. In Spanish or in English."
     ],
     [
-     "Renewals in view",
-     "Warranties and licences that are about to expire appear on the Technology home page before they lapse."
+     "Warranties in view",
+     "Warranties that are about to expire appear on the Technology home page before they lapse."
     ]
    ],
    "pasos": [
@@ -295,8 +295,8 @@
      "No. Bulx runs in the browser and in the iPhone and iPad app; it does not depend on Microsoft 365 or Google Workspace."
     ],
     [
-     "Does it manage licences from any vendor?",
-     "Yes. Each vendor has its record with the seats purchased, the people assigned and the renewal date."
+     "Who can open an incident?",
+     "Anyone in the company, with or without a Bulx user account. IT receives it with its priority and deadline, and the person who opened it gets every reply by email."
     ],
     [
      "Does it include landlines?",
@@ -306,19 +306,19 @@
   },
   "equipo": {
    "nombre": "Crew and shoots",
-   "titulo": "Film crew management: hours, permissions and chat",
-   "desc": "Staff and crew records, hours per project from the phone or the Apple Watch, cost of in-house days, permissions by area and internal chat.",
+   "titulo": "Film crew management: hours, roles and chat",
+   "desc": "Staff and crew records, hours per project from the phone, cost of in-house days, roles with their permissions and a chat for each shoot.",
    "eyebrow": "Crew and shoots",
    "h1": "People, their hours <em>and their projects.</em>",
-   "sub": "Staff and crew, each with a record, a department and the gear assigned to them. Hours are logged from the app or the Apple Watch and allocated to the project. In the internal chat, a message can reference a quote, a vehicle or an item with its current status.",
+   "sub": "Staff and crew, each with a record, a department and the gear assigned to them. Hours are logged from the iPhone app and allocated to the project. In the internal chat, a message can reference a quote, a vehicle or an item with its current status.",
    "cifras": [
     [
      "180",
      "people, staff and crew, at the production company where it was developed"
     ],
     [
-     "Apple Watch",
-     "to clock in and out"
+     "Roles",
+     "that carry their permissions and what the app shows"
     ],
     [
      "By area",
@@ -339,16 +339,16 @@
      "Conversations by project or by person. A message can include the card of a quote, a vehicle or an item, which shows its up-to-date status."
     ],
     [
-     "Permissions by area",
-     "Production, fleet, gear, IT, finance: per person and per level (read, edit, full). Amounts are visible only to those with Finance permission."
+     "Roles and permissions",
+     "Each person has a role (Production, Fleet manager, Driver, In-house technician, IT…) that carries its permissions by area. Roles can be created and changed, and amounts are visible only to those with that permission."
     ],
     [
      "Projects and calendar",
      "Each project with its dates, team, gear and quotes, and a production calendar showing each week’s shoots."
     ],
     [
-     "Announcements",
-     "Notices shown at sign-in: maintenance, a new feature, a presentation. Scheduled or immediate; only administrators can publish them."
+     "Tasks, meetings and goals",
+     "Each person’s tasks, meetings with their agenda and minutes, goals, and the company’s internal projects with their purchases and budget."
     ]
    ],
    "pasos": [
@@ -357,18 +357,18 @@
      "From an Excel sheet or one by one, each with a username and password."
     ],
     [
-     "Assign permissions",
-     "With templates by role (production, fleet, technician, management) and individual adjustments."
+     "Assign a role",
+     "Each role carries its permissions; they can be fine-tuned for anyone who needs it."
     ],
     [
      "Log hours",
-     "From the app or the Apple Watch. They are allocated to the current project."
+     "From the iPhone app, with one tap. They are allocated to the current project."
     ]
    ],
    "faq": [
     [
      "Can people clock in from a phone?",
-     "Yes. From the iPhone and from the Apple Watch. The hours are stored on the person’s record and on the project record."
+     "Yes, from the iPhone. The hours are stored on the person’s record and on the project record."
     ],
     [
      "Does external crew need access?",
@@ -458,11 +458,11 @@
   },
   "app": {
    "nombre": "App",
-   "titulo": "The Bulx app for iPhone, iPad and Apple Watch",
-   "desc": "The Bulx app for iPhone, iPad and Apple Watch: QR label scanner, vehicle bookings, time logging, internal chat and notifications.",
-   "eyebrow": "On iPhone, iPad and Apple Watch",
+   "titulo": "The Bulx app for iPhone and iPad",
+   "desc": "The Bulx app for iPhone and iPad: QR label scanner, My vehicle, clocking in, a chat for each shoot and notifications. It also works without coverage.",
+   "eyebrow": "On iPhone and iPad",
    "h1": "The essentials of Bulx, <em>from your phone.</em>",
-   "sub": "The app covers the work done on your feet: scanning labels, recording check-outs and returns, booking vehicles, clocking in and checking gear, fleet and projects. Quotes can be viewed in the app and are prepared on the web.",
+   "sub": "The app covers the work done on your feet: scanning labels, recording check-outs and returns, collecting and returning the vehicle, clocking in and checking gear, fleet and shoots. Quotes are prepared on the web.",
    "cifras": [
     [
      "Face ID",
@@ -473,8 +473,8 @@
      "with the same app"
     ],
     [
-     "Apple Watch",
-     "to clock in and check your hours"
+     "No coverage",
+     "what you log is kept and sent when the signal returns"
     ]
    ],
    "bloques": [
@@ -483,20 +483,20 @@
      "Gear, vehicles and devices. The camera reads the label and opens the record; the check-out or return is recorded on the spot."
     ],
     [
-     "Vehicle bookings",
-     "Choose the vehicle type and the days. The app shows availability and who has booked the other vehicles."
+     "My vehicle",
+     "Who has it, fuel level, mileage, dents and documents. It is collected and returned with photos, and the return is compared with the check-out."
     ],
     [
      "Chat and notifications",
      "Team conversations, with quote, vehicle and gear cards, and notifications when there are messages or changes that affect the person."
     ],
     [
-     "Apple Watch",
-     "Clocking in and out and checking the day’s hours. The watch syncs with the iPhone."
+     "Clocking in",
+     "One tap when you arrive on set and another when you leave. The hours for the week and the month, and the overtime, add up on their own."
     ],
     [
-     "Widgets",
-     "Free vehicles, gear out and the day’s hours on the home screen, without opening the app."
+     "An app for each role",
+     "Each person’s role decides which sections they see in the app: Driver, In-house technician, Trainee, Production or Admin."
     ],
     [
      "iPad",
@@ -506,7 +506,7 @@
    "pasos": [
     [
      "Install the app",
-     "From the App Store, for iPhone, iPad and Apple Watch."
+     "From the App Store, for iPhone and iPad."
     ],
     [
      "Sign in",
@@ -520,7 +520,7 @@
    "faq": [
     [
      "Is there an Android version?",
-     "Not at present. The app is for iPhone, iPad and Apple Watch. On Android, the web version is used from the browser; it is adapted to mobile screens."
+     "Not at present. The app is for iPhone and iPad. On Android, the web version is used from the browser; it is adapted to mobile screens."
     ],
     [
      "Can quotes be prepared in the app?",
@@ -781,15 +781,15 @@
     ],
     [
      "Staff and crew",
-     "Staff and crew records, hours allocated to the project from the phone or the Apple Watch, permissions by area and internal chat."
+     "Staff and crew records, hours allocated to the project from the phone, roles with their permissions and a chat for each shoot."
     ],
     [
      "Finance",
      "Quoted, accepted and invoiced amounts by project, client and month, with an Excel report and a connection for Power BI."
     ],
     [
-     "IT inventory",
-     "Laptops, phones, lines, MiFi routers and licences assigned to each person, with the return list when someone leaves."
+     "IT helpdesk and asset tracking",
+     "A helpdesk with deadlines for the whole company, and the laptops, phones, lines and MiFi routers assigned to each person, with the return list when someone leaves."
     ]
    ],
    "pasos": [
@@ -901,7 +901,7 @@
     ],
     [
      "What happens if the client does not reply?",
-     "A reminder is sent by email after the configured number of days, and it is logged in the quote history."
+     "The quote stays as sent, and the list shows since when. The same link can be sent again, or a new version prepared."
     ],
     [
      "Can vehicles be rented out as well?",
@@ -1086,7 +1086,7 @@
  "faq_general": [
   [
    "Do I need to install anything?",
-   "No. Bulx is a web application used from the browser. The iPhone, iPad and Apple Watch app is optional and is meant for work done on your feet: scanning, booking and clocking in."
+   "No. Bulx is a web application used from the browser. The iPhone and iPad app is optional and is meant for work done on your feet: scanning, handling your vehicle and clocking in."
   ],
   [
    "Can the current inventory be imported?",
@@ -1094,7 +1094,7 @@
   ],
   [
    "Who sees what?",
-   "Each person sees the areas they have permission for: production, fleet, gear, IT. Prices and finance are only visible with Finance permission."
+   "Each person has a role that carries its permissions by area: production, fleet, gear, IT. Prices and accounts are visible only to those with that permission."
   ],
   [
    "Where is the data stored?",
@@ -1110,7 +1110,7 @@
   ],
   [
    "Does it work on a phone?",
-   "Yes. The web version is adapted to mobile screens and there is also an app for iPhone, iPad and Apple Watch with a label scanner, bookings and chat."
+   "Yes. The web version is adapted to mobile screens and there is also an app for iPhone and iPad with a label scanner, My vehicle, clocking in and chat."
   ],
   [
    "Can it be tried before signing up?",
