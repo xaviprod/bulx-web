@@ -13,7 +13,7 @@
    El botón del copo (abajo a la izquierda) la apaga para quien no la quiera,
    y se acuerda en ese navegador. */
 (function () {
-  const ENCENDIDA = true;      // 20/11/2026, Xavi: «lo podemos subir ya»
+  const ENCENDIDA = false;     // 30/12/2026, Xavi: «quitar los efectos de Navidad de todos lados»
 
   /* ── ¿Toca? ─────────────────────────────────────────────────────────── */
   const q = new URLSearchParams(location.search);
