@@ -48,7 +48,7 @@ CLAVES = {
  'tecnologia.html#telefonia': 'línea móvil fijo extensión pin puk sim número',
  'tecnologia.html#mifi': 'router portátil datos internet rodaje',
  'personas.html#empleados': 'plantilla trabajadores contacto departamento cargo',
- 'personas.html#crew': 'usuarios dar acceso alta alguien nuevo persona entrar contraseña',
+ 'personas.html#crew': 'crew usuarios roles dar acceso alta alguien nuevo persona entrar contraseña',
  'personas.html#permisos': 'qué puede hacer niveles lectura edición total área',
  'personas.html#capacidades': 'ver precios importar exportar enviar ocultar importes',
  'personas.html#contrasena': 'cambiar clave olvidada resetear',

@@ -195,7 +195,7 @@
        "poner la tele" sacaba primero Telefonía —porque "tele" está dentro de
        "telefonía"— por delante de la pantalla de oficina, que es la respuesta.
        Y "dar de alta a alguien nuevo" sacaba "Crear un proyecto" en vez de
-       Crew. */
+       Usuarios y Roles. */
     const palabraEntera = (texto, t) =>
       new RegExp('(^|[^a-z0-9])' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') +
                  '([^a-z0-9]|$)').test(texto);

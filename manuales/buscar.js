@@ -1295,11 +1295,13 @@ window.INDICE_MANUALES = [
  },
  {
   "donde": "Personas",
-  "titulo": "Crew",
-  "texto": "Personal → Crew. Quién entra a la aplicación y qué puede hacer dentro. Es su propia área de permisos — Sistema — y hace falta nivel total…",
+  "titulo": "Usuarios y Roles",
+  "texto": "Personal → Usuarios y Roles. Quién entra a la aplicación y qué puede hacer dentro. Es su propia área de permisos — Sistema — y hace falta…",
   "url": "personas.html#crew",
   "claves": [
+   "crew",
    "usuarios",
+   "roles",
    "dar",
    "acceso",
    "alta",
@@ -1313,14 +1315,14 @@ window.INDICE_MANUALES = [
  {
   "donde": "Personas",
   "titulo": "Dar de alta a alguien",
-  "texto": "Nadie se registra solo: el acceso a Bulx lo da quien lleva Crew.",
+  "texto": "Nadie se registra solo: el acceso a Bulx lo da quien lleva Usuarios y Roles.",
   "url": "personas.html#alta",
   "claves": []
  },
  {
   "donde": "Personas",
   "titulo": "Ajustes Perfil",
-  "texto": "Ajustes Perfil , en su tarjeta de Crew, abre la página de esa persona, con la cuenta y los permisos juntos. Desde su perfil, quien lleva Crew…",
+  "texto": "Ajustes Perfil , en su tarjeta de Usuarios y Roles, abre la página de esa persona, con la cuenta y los permisos juntos. Desde su perfil,…",
   "url": "personas.html#cuenta",
   "claves": []
  },
@@ -1391,7 +1393,7 @@ window.INDICE_MANUALES = [
  {
   "donde": "Personas",
   "titulo": "Quitar el acceso",
-  "texto": "Lo normal es dar de baja : en el ··· de su tarjeta de Crew o en su Ajustes Perfil. Quien ha creado un presupuesto o firmado una revisión…",
+  "texto": "Lo normal es dar de baja : en el ··· de su tarjeta de Usuarios y Roles o en su Ajustes Perfil. Quien ha creado un presupuesto o firmado una…",
   "url": "personas.html#quitar",
   "claves": [
    "desactivar",
