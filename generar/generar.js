@@ -21,6 +21,7 @@ const { PAGINAS, ICO } = require('./paginas');
 const { ORG, app, web, faqLd, cabeza } = require('./seo');
 const { generarPortadas, RUTAS, selector } = require('./portada');
 const { SLUGS, TXT, FICHEROS } = require('./idiomas-paginas');
+const { RUTAS_ENTRAR, paginaEntrar, paginaVieja } = require('./iniciar-sesion');
 
 const RAIZ = path.join(__dirname, '..');
 const DOMINIO = 'https://bulx.es';
@@ -65,7 +66,7 @@ function menuMovil(L) {
   const { T } = L;
   return `<b>${T.producto}</b>${enlaces(L.PRODUCTO)}
         <b>${T.soluciones}</b>${enlaces(L.SOLUCIONES)}
-        <b>${T.bulx}</b>${enlaces(L.BULX.filter(p => p.slugEs !== 'demo'))}<a href="/manuales/">${T.manuales}</a><a href="${L.ruta('demo')}">${T.demo}</a><a href="/entrar.html">${T.entrar}</a>`;
+        <b>${T.bulx}</b>${enlaces(L.BULX.filter(p => p.slugEs !== 'demo'))}<a href="/manuales/">${T.manuales}</a><a href="${L.ruta('demo')}">${T.demo}</a><a href="${RUTAS_ENTRAR[L.lang]}">${T.entrar}</a>`;
 }
 function nav(actual, L, alternos) {
   const { T } = L, aqui = (s) => (actual === s ? 'aria-current="page"' : '');
@@ -84,7 +85,7 @@ function nav(actual, L, alternos) {
   </nav>
   ${alternos && Object.keys(alternos).length > 1 ? selector(L.lang, alternos) : ''}
   <div class="nav-acciones">
-    <a class="btn btn-texto" href="/entrar.html">${T.entrar}</a>
+    <a class="btn btn-texto" href="${RUTAS_ENTRAR[L.lang]}">${T.entrar}</a>
     <a class="btn btn-amarillo" href="https://cuenta.bulx.es/">${T.probar}</a>
     <details class="nav-movil"><summary aria-label="${T.menu}"><i></i><i></i><i></i></summary>
       <div class="nav-movil-menu">
@@ -108,7 +109,7 @@ function pie(L) {
     <div><b>${T.producto}</b>${enlaces(L.PRODUCTO)}</div>
     <div><b>${T.bulx}</b><a href="${L.inicio}#como">${T.comoFunciona}</a><a href="${L.inicio}#dia">${T.unDia}</a>${enlaces(L.BULX)}<a href="/manuales/">${T.manuales}</a></div>
     <div>${columnaSoluciones(L)}</div>
-    <div><b>${T.legal}</b><a href="/privacidad.html">${T.privacidad}</a><a href="mailto:info@bulx.es">info@bulx.es</a><a href="/entrar.html">${T.entrar}</a></div>
+    <div><b>${T.legal}</b><a href="/privacidad.html">${T.privacidad}</a><a href="mailto:info@bulx.es">info@bulx.es</a><a href="${RUTAS_ENTRAR[L.lang]}">${T.entrar}</a></div>
   </div>
   <p class="pie-credito">${T.credito}</p>
 </footer>`;
@@ -209,7 +210,7 @@ ${nav(p.slugEs, L, alternos)}
         <div class="hero-ctas">
           <a class="btn btn-amarillo btn-grande" href="https://cuenta.bulx.es/">${T.probar14} <span aria-hidden="true">→</span></a>
           <a class="btn btn-claro btn-grande" href="mailto:info@bulx.es?subject=${encodeURIComponent(T.asuntoDemo)}">${T.demo}</a>
-          <a class="btn btn-claro btn-grande" href="/entrar.html">${T.yaCliente}</a>
+          <a class="btn btn-claro btn-grande" href="${RUTAS_ENTRAR[L.lang]}">${T.yaCliente}</a>
         </div>
       </div>
     </div>
@@ -276,6 +277,15 @@ generarPortadas(Object.fromEntries(LANGS.filter(l => l !== 'es').map(l => [l, {
 }])));
 fs.writeFileSync(path.join(RAIZ, '404.html'), noExiste(L.es));
 
+/* Iniciar sesión: una página por idioma, y la dirección de antes que lleva a ella. */
+const PRESTADO = { DOMINIO, LANGS, ORG, web, cabeza, nav, pie, GUIONES };
+for (const lang of LANGS) {
+  const dir = path.join(RAIZ, RUTAS_ENTRAR[lang]);
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, 'index.html'), paginaEntrar(L[lang], PRESTADO));
+}
+fs.writeFileSync(path.join(RAIZ, 'entrar.html'), paginaVieja(PRESTADO));
+
 /* El manifiesto: nombre, color e iconos para quien fija la web en el móvil. */
 fs.writeFileSync(path.join(RAIZ, 'sitio.webmanifest'), JSON.stringify({
   name: 'Bulx · Software para productoras audiovisuales', short_name: 'Bulx', lang: 'es', start_url: '/', display: 'browser',
@@ -301,7 +311,11 @@ ${L.es.SOLUCIONES.map(linea).join('\n')}
 
 ## Sobre Bulx
 ${L.es.BULX.map(linea).join('\n')}
-- [Manuales](${DOMINIO}/manuales/): manuales de uso de cada área, paso a paso.
+- [Iniciar sesión](${DOMINIO}/iniciar-sesion/): la puerta de entrada; con el correo de trabajo lleva al Bulx de cada productora.
+- [Manuales](${DOMINIO}/manuales/): vídeos y manuales de uso de cada área, paso a paso.
+
+## Cómo se hace en Bulx
+${require('../manuales/como.json').map(g => `- [${g.titulo}](${DOMINIO}/manuales/${g.slug}.html): ${g.desc}`).join('\n')}
 ${otros.map(l => `
 ## ${l === 'en' ? 'English' : 'Deutsch'}
 ${[...L[l].PRODUCTO, ...L[l].SOLUCIONES, ...L[l].BULX].map(linea).join('\n')}
@@ -324,8 +338,9 @@ const manuales = fs.readdirSync(path.join(RAIZ, 'manuales')).filter(f => f.endsW
 const urls = [
   ...Object.entries(RUTAS).map(([l, r]) => ({ loc: DOMINIO + r, prio: l === 'es' ? '1.0' : '0.8', mod: fecha(`${r.slice(1)}index.html`), extra: xAlt(RUTAS) })),
   ...PAGINAS.flatMap((p0, i) => { const alt = alternosDe(i), extra = LANGS.length > 1 ? xAlt(alt) : ''; return LANGS.map(l => ({ loc: DOMINIO + alt[l], prio: p0.area === 'Bulx' ? (l === 'es' ? '0.7' : '0.5') : (l === 'es' ? '0.9' : '0.7'), mod: fecha(`${alt[l].slice(1)}index.html`), extra })); }),
-  { loc: `${DOMINIO}/manuales/`, prio: '0.6', mod: fecha('manuales/index.html') },
-  ...manuales.filter(f => f !== 'index.html').map(f => ({ loc: `${DOMINIO}/manuales/${f}`, prio: '0.5', mod: fecha(`manuales/${f}`) })),
+  ...LANGS.map(l => ({ loc: DOMINIO + RUTAS_ENTRAR[l], prio: l === 'es' ? '0.9' : '0.7', mod: fecha(`${RUTAS_ENTRAR[l].slice(1)}index.html`), extra: xAlt(Object.fromEntries(LANGS.map(x => [x, RUTAS_ENTRAR[x]]))) })),
+  { loc: `${DOMINIO}/manuales/`, prio: '0.8', mod: fecha('manuales/index.html') },
+  ...manuales.filter(f => f !== 'index.html').map(f => ({ loc: `${DOMINIO}/manuales/${f}`, prio: '0.7', mod: fecha(`manuales/${f}`) })),
   { loc: `${DOMINIO}/privacidad.html`, prio: '0.3', mod: fecha('privacidad.html') },
 ];
 fs.writeFileSync(path.join(RAIZ, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
@@ -335,7 +350,6 @@ ${urls.map(u => `  <url><loc>${u.loc}</loc>${u.extra || ''}<lastmod>${u.mod}</la
 `);
 fs.writeFileSync(path.join(RAIZ, 'robots.txt'), `User-agent: *
 Allow: /
-Disallow: /entrar.html
 Disallow: /generar/
 Disallow: /404.html
 

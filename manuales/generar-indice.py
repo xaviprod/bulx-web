@@ -93,6 +93,10 @@ def limpiar(t):
     return re.sub(r'\s+', ' ', t).strip()
 
 entradas = [{'donde': 'Vídeo', 'titulo': t, 'texto': d, 'url': 'index.html#video-' + i, 'claves': c.split()} for i, t, d, c in VIDEOS]
+# La puerta, que está fuera de los manuales.
+entradas.append({'donde': 'Paso a paso', 'titulo': 'Iniciar sesión en Bulx', 'texto': 'Escribe tu correo de trabajo y te lleva al Bulx de tu productora.', 'url': '/iniciar-sesion/', 'claves': 'iniciar sesión entrar login acceso acceder'.split()})
+# Las guías cortas «Cómo…» (como.json) van delante: son la respuesta directa.
+entradas += [{'donde': 'Paso a paso', 'titulo': g['titulo'], 'texto': limpiar(g['intro']), 'url': g['slug'] + '.html', 'claves': g['claves'].split()} for g in json.load(io.open('como.json', encoding='utf-8'))]
 for archivo, donde in PAGS:
     s = io.open(archivo, encoding='utf-8').read()
     cuerpo = s[s.index('<main class="texto">'):]

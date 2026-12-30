@@ -24,7 +24,33 @@ No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta
 - [Solicitar una demostración de Bulx](https://bulx.es/demo/): Una demostración de 30 minutos por videollamada con el inventario y la flota de su productora. Sin compromiso y sin instalar nada.
 - [Sobre Bulx: software desarrollado en una productora](https://bulx.es/sobre/): Bulx se desarrolló en 2026 dentro de Palma Pictures, productora de Mallorca, para gestionar su material, su flota y sus presupuestos.
 - [Preguntas frecuentes sobre Bulx](https://bulx.es/preguntas/): Respuestas sobre Bulx: instalación, importación del inventario, permisos, ubicación de los datos, precio y periodo de prueba.
-- [Manuales](https://bulx.es/manuales/): manuales de uso de cada área, paso a paso.
+- [Iniciar sesión](https://bulx.es/iniciar-sesion/): la puerta de entrada; con el correo de trabajo lleva al Bulx de cada productora.
+- [Manuales](https://bulx.es/manuales/): vídeos y manuales de uso de cada área, paso a paso.
+
+## Cómo se hace en Bulx
+- [Cómo recuperar la contraseña de Bulx](https://bulx.es/manuales/como-recuperar-la-contrasena.html): ¿Has olvidado la contraseña de Bulx? Pide el enlace desde la pantalla de entrada, ábrelo en tu correo y pon una nueva. El enlace vale 30 minutos.
+- [El código de 6 cifras para entrar en Bulx](https://bulx.es/manuales/codigo-de-6-cifras.html): De dónde sale el código de 6 cifras que pide Bulx al iniciar sesión, cuánto dura y qué hacer si no te llega al correo o has perdido el móvil.
+- [Cómo entrar en Bulx con Google o Apple](https://bulx.es/manuales/como-entrar-con-google-o-apple.html): Vincula tu cuenta de Google o de Apple una sola vez en Ajustes › Tu cuenta y entra en Bulx sin escribir la contraseña cada vez.
+- [Cómo usar Bulx en el iPhone y el iPad](https://bulx.es/manuales/como-usar-bulx-en-el-iphone.html): Descarga Bulx para iPhone y iPad, entra con tu usuario de siempre, enciende Face ID y ten a mano lo que necesitas en el rodaje.
+- [Cómo crear un proyecto en Bulx](https://bulx.es/manuales/como-crear-un-proyecto.html): Crea un rodaje en Bulx: el nombre, TVC o Film, el cliente, las fechas y los departamentos. Solo el nombre y el tipo son obligatorios.
+- [Cómo hacer un presupuesto en Bulx](https://bulx.es/manuales/como-hacer-un-presupuesto.html): Saca el presupuesto de un rodaje en Bulx a partir de su material: las líneas salen con sus cantidades, días y precios, listas para revisar y descargar en PDF.
+- [Cómo enviar un presupuesto al cliente desde Bulx](https://bulx.es/manuales/como-enviar-un-presupuesto-al-cliente.html): Descarga el presupuesto de Bulx en PDF de un clic y mándalo desde tu correo. Bulx no envía presupuestos: después apuntas la respuesta del cliente.
+- [Cómo apuntar en Bulx que un cliente acepta un presupuesto](https://bulx.es/manuales/como-aceptar-un-presupuesto.html): Apunta la aceptación de un presupuesto en Bulx: quién lo acepta, cuándo y cómo. Desde ese momento cuenta en Economía y queda bloqueado.
+- [Cómo hacer el cierre de un rodaje en Bulx](https://bulx.es/manuales/como-cerrar-un-rodaje.html): Al acabar un rodaje, cada departamento repasa en Bulx lo que salió de verdad, ajusta días y precios y cierra. Así cuenta en Economía y Rentabilidad.
+- [Cómo reservar un vehículo en Bulx](https://bulx.es/manuales/como-reservar-un-vehiculo.html): Reserva un coche, una furgoneta o un camión para un rodaje en el calendario de Bulx: arrastra sobre los días, elige el proyecto y listo.
+- [Cómo apuntar la salida de un vehículo en Bulx](https://bulx.es/manuales/como-apuntar-la-salida-de-un-vehiculo.html): Las siete fotos, los kilómetros y el combustible: cómo dejar apuntado en Bulx que te llevas un vehículo y en qué estado sale. Con vídeo de un minuto.
+- [Cómo apuntar la ITV de un vehículo en Bulx](https://bulx.es/manuales/como-apuntar-la-itv.html): Apunta la cita de la ITV en Bulx para que el día quede bloqueado en el calendario y, cuando pase, di si la pasó y hasta cuándo vale.
+- [Cómo importar el material desde Excel a Bulx](https://bulx.es/manuales/como-importar-material-desde-excel.html): Sube a Bulx el inventario entero desde una hoja de Excel: descarga la plantilla, rellénala y revisa qué va a entrar antes de importar. Con vídeo.
+- [Cómo imprimir etiquetas con QR en Bulx](https://bulx.es/manuales/como-imprimir-etiquetas-qr.html): Imprime las etiquetas QR del material, los vehículos o los equipos de IT desde Bulx, en hoja A4 o en una impresora Zebra, Brother o Dymo. Con vídeo.
+- [Cómo escanear las salidas y vueltas de material en Bulx](https://bulx.es/manuales/como-escanear-salidas-y-vueltas.html): Apunta con el QR qué material sale a un rodaje y qué vuelve al almacén, con pistola lectora, con la cámara del ordenador o con el móvil.
+- [Cómo dar de alta una incidencia en Bulx](https://bulx.es/manuales/como-dar-de-alta-una-incidencia.html): Pide ayuda a IT desde Bulx: di qué te pasa en una frase, cuánto te afecta y sigue la incidencia. También sin cuenta, con tu correo. Con vídeo.
+- [Cómo asignar un portátil o un móvil a alguien en Bulx](https://bulx.es/manuales/como-asignar-un-equipo.html): Apunta en Bulx quién tiene cada portátil, móvil o monitor: abre el dispositivo, pulsa Asignar y elige a la persona. El historial se escribe solo.
+- [Cómo dar de alta a un usuario en Bulx](https://bulx.es/manuales/como-dar-de-alta-a-un-usuario.html): Da acceso a Bulx a alguien nuevo: crea su usuario, elige qué puede hacer con una plantilla y le llega solo el correo de bienvenida.
+- [Cómo cambiar los permisos de un usuario en Bulx](https://bulx.es/manuales/como-cambiar-los-permisos.html): Decide qué ve y qué puede tocar cada persona en Bulx: once áreas con cuatro niveles, Nada, Mira, Edita y Total, y plantillas para ir rápido.
+- [Cómo quitar el acceso a un usuario de Bulx](https://bulx.es/manuales/como-quitar-el-acceso-a-un-usuario.html): Da de baja a quien se va de la productora: deja de entrar en Bulx al momento y su historial, sus presupuestos y sus revisiones se conservan.
+- [Cómo poner el logo de la empresa en Bulx](https://bulx.es/manuales/como-poner-el-logo-de-la-empresa.html): Sube el logo de tu productora a Bulx una vez y sale en los presupuestos, las etiquetas QR, los correos y la firma. PNG, JPG o SVG de menos de 500 KB.
+- [Cómo hacer la firma de correo con Bulx](https://bulx.es/manuales/como-hacer-la-firma-de-correo.html): Copia de Bulx tu firma de correo ya hecha, con tu nombre, tu cargo, tu teléfono y el logo de la empresa, y pégala en Outlook.
+- [Cómo conectar Bulx con Claude](https://bulx.es/manuales/como-conectar-bulx-con-claude.html): Añade el conector de Bulx a Claude y pregúntale por tus rodajes, tus vehículos o tu material. Se hace una vez y respeta tus permisos.
 
 ## English
 - [Film equipment inventory software](https://bulx.es/en/gear-inventory/): Gear records with serial number, photo and QR label; kits with their contents; dimensions and weight per case; check-outs and returns logged per shoot.

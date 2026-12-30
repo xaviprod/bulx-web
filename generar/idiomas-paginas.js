@@ -29,7 +29,7 @@ const SLUGS = {
 const TXT = {
   es: {
     inicio: 'Bulx, inicio', secciones: 'Secciones', menu: 'Menú', producto: 'Producto', soluciones: 'Soluciones', bulx: 'Bulx', legal: 'Legal',
-    app: 'App', seguridad: 'Seguridad', preguntas: 'Preguntas', manuales: 'Manuales', sobre: 'Sobre Bulx', entrar: 'Entrar', probar: 'Probar gratis',
+    app: 'App', seguridad: 'Seguridad', preguntas: 'Preguntas', manuales: 'Manuales', sobre: 'Sobre Bulx', entrar: 'Iniciar sesión', probar: 'Probar gratis',
     areasPortada: 'Las seis áreas, en la portada →', comoFunciona: 'Cómo funciona', unDia: 'Un día de rodaje', privacidad: 'Privacidad',
     lema: 'Inventario y producción para productoras. Desarrollado en Mallorca.', credito: '© 2026 bulx.es · Logotipo diseñado por <b>Xavi Murillo</b>',
     estasEn: 'Estás en', enCifras: 'En cifras', demo: 'Solicitar una demo', verDia: 'Ver un día de rodaje', verManuales: 'Ver los manuales',
@@ -38,7 +38,7 @@ const TXT = {
     faqTit: 'Preguntas <span class="gris">frecuentes.</span>', faqTodas: 'Todas las preguntas, <span class="gris">por áreas.</span>', faqSub: 'Si su pregunta no está aquí, escriba a',
     otras: 'Las otras áreas', conectadas: 'Conectadas <span class="gris">entre sí.</span>', areas: 'Las áreas de Bulx', cadaParte: 'Cada parte, <span class="gris">en detalle.</span>',
     finalTit: 'Una demostración con su propio material.', finalTxt: 'Treinta minutos por videollamada, con su hoja de material o de vehículos. Sin compromiso y sin instalar nada.',
-    probar14: 'Probar la beta gratis', yaCliente: 'Ya soy cliente · Entrar', asuntoDemo: 'Demostración de Bulx',
+    probar14: 'Probar la beta gratis', yaCliente: 'Ya soy cliente · Iniciar sesión', asuntoDemo: 'Demostración de Bulx',
     dias: ['L', 'M', 'X', 'J', 'V', 'S', 'D'], tu: 'Tú',
   },
   en: {

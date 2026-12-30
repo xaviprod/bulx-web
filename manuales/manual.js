@@ -234,6 +234,8 @@
       }
       /* Un título que empieza por lo buscado es casi siempre lo que se quiere. */
       if (trozos.length && tit.startsWith(trozos[0])) n += 5;
+      /* Las guías cortas «Cómo…» van delante cuando hablan de todo lo escrito. */
+      if (e.donde === 'Paso a paso' && trozos.every(t => cabe(cla + ' ' + tit, t))) n += 6;
       return n;
     };
 

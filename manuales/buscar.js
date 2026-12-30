@@ -78,6 +78,380 @@ window.INDICE_MANUALES = [
   ]
  },
  {
+  "donde": "Paso a paso",
+  "titulo": "Iniciar sesión en Bulx",
+  "texto": "Escribe tu correo de trabajo y te lleva al Bulx de tu productora.",
+  "url": "/iniciar-sesion/",
+  "claves": [
+   "iniciar",
+   "sesión",
+   "entrar",
+   "login",
+   "acceso",
+   "acceder"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo recuperar la contraseña de Bulx",
+  "texto": "Tú solo, desde la pantalla de entrada: Bulx te manda un enlace al correo y eliges una nueva. No hace falta avisar a nadie.",
+  "url": "como-recuperar-la-contrasena.html",
+  "claves": [
+   "clave",
+   "olvidada",
+   "no",
+   "recuerdo",
+   "resetear",
+   "cambiar",
+   "contraseña",
+   "iniciar",
+   "sesión"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "El código de 6 cifras para entrar en Bulx",
+  "texto": "Bulx lo pide a todo el mundo después de la contraseña, y otra vez cada 7 días. Lo normal es que te llegue por correo.",
+  "url": "codigo-de-6-cifras.html",
+  "claves": [
+   "verificación",
+   "dos",
+   "pasos",
+   "no",
+   "llega",
+   "código",
+   "correo",
+   "authenticator",
+   "iniciar",
+   "sesión"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo entrar en Bulx con Google o Apple",
+  "texto": "Se vincula una sola vez desde dentro de Bulx. Desde entonces, entras con un botón y el código.",
+  "url": "como-entrar-con-google-o-apple.html",
+  "claves": [
+   "google",
+   "apple",
+   "vincular",
+   "iniciar",
+   "sesión",
+   "login",
+   "gmail"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo usar Bulx en el iPhone y el iPad",
+  "texto": "La app lee los mismos datos que la web y te enseña lo mismo que tus permisos. Se entra con el usuario de siempre.",
+  "url": "como-usar-bulx-en-el-iphone.html",
+  "claves": [
+   "app",
+   "móvil",
+   "iphone",
+   "ipad",
+   "face",
+   "id",
+   "instalar",
+   "descargar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo crear un proyecto en Bulx",
+  "texto": "Un proyecto es un rodaje. De él cuelgan después el material, los vehículos, el equipo y los presupuestos.",
+  "url": "como-crear-un-proyecto.html",
+  "claves": [
+   "nuevo",
+   "rodaje",
+   "proyecto",
+   "crear",
+   "empezar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo hacer un presupuesto en Bulx",
+  "texto": "El presupuesto sale del material del proyecto. Primero se pone el material; las líneas, con sus días y precios, se escriben solas.",
+  "url": "como-hacer-un-presupuesto.html",
+  "claves": [
+   "presupuesto",
+   "nuevo",
+   "crear",
+   "líneas",
+   "iva",
+   "precio",
+   "alquiler"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo enviar un presupuesto al cliente desde Bulx",
+  "texto": "Bulx prepara el PDF y tú lo mandas desde tu correo, como siempre. No sale ningún correo al cliente desde Bulx.",
+  "url": "como-enviar-un-presupuesto-al-cliente.html",
+  "claves": [
+   "mandar",
+   "enviar",
+   "pdf",
+   "descargar",
+   "cliente",
+   "correo",
+   "presupuesto"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo apuntar en Bulx que un cliente acepta un presupuesto",
+  "texto": "La aceptación la apunta alguien de la casa, con quién lo acepta, cuándo y cómo. Es la huella que se enseña si alguien dice «yo no acepté eso».",
+  "url": "como-aceptar-un-presupuesto.html",
+  "claves": [
+   "aceptar",
+   "aceptado",
+   "cliente",
+   "dice",
+   "que",
+   "sí",
+   "firmar",
+   "presupuesto"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo hacer el cierre de un rodaje en Bulx",
+  "texto": "Al acabar el rodaje, cada departamento repasa lo que salió de verdad y lo cierra. Bulx ya lo trae casi hecho.",
+  "url": "como-cerrar-un-rodaje.html",
+  "claves": [
+   "cierre",
+   "cerrar",
+   "rodaje",
+   "departamento",
+   "cámara",
+   "luces",
+   "facturar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo reservar un vehículo en Bulx",
+  "texto": "Se hace en el calendario de flota, arrastrando sobre los días. Producción reserva las Vitos y los espacios en su propio calendario, igual.",
+  "url": "como-reservar-un-vehiculo.html",
+  "claves": [
+   "reservar",
+   "coche",
+   "furgoneta",
+   "vito",
+   "camión",
+   "calendario",
+   "espacio",
+   "conductor"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo apuntar la salida de un vehículo en Bulx",
+  "texto": "Siete fotos, los kilómetros y el combustible. Es la prueba de cómo estaba el vehículo si luego hay que reclamar un daño.",
+  "url": "como-apuntar-la-salida-de-un-vehiculo.html",
+  "claves": [
+   "salida",
+   "coche",
+   "furgoneta",
+   "fotos",
+   "revisión",
+   "kilómetros",
+   "llevar",
+   "devolver",
+   "daños"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo apuntar la ITV de un vehículo en Bulx",
+  "texto": "Va en dos pasos: primero se apunta la cita y, cuando pasa el día, el resultado.",
+  "url": "como-apuntar-la-itv.html",
+  "claves": [
+   "itv",
+   "cita",
+   "inspección",
+   "caduca",
+   "seguro",
+   "vencimiento"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo importar el material desde Excel a Bulx",
+  "texto": "El inventario entero de una vez. Antes de tocar nada, Bulx enseña qué va a entrar y qué no.",
+  "url": "como-importar-material-desde-excel.html",
+  "claves": [
+   "excel",
+   "csv",
+   "inventario",
+   "subir",
+   "plantilla",
+   "añadir",
+   "material",
+   "importar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo imprimir etiquetas con QR en Bulx",
+  "texto": "En una hoja A4 de pegatinas o en la impresora de etiquetas. Con Añadir las sin etiqueta salen de una vez todas las que faltan.",
+  "url": "como-imprimir-etiquetas-qr.html",
+  "claves": [
+   "etiqueta",
+   "pegatina",
+   "qr",
+   "imprimir",
+   "zebra",
+   "dymo",
+   "brother",
+   "avery"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo escanear las salidas y vueltas de material en Bulx",
+  "texto": "Se elige el rodaje una vez y se escanea seguido, caja tras caja, con una pistola, con la cámara o con el móvil.",
+  "url": "como-escanear-salidas-y-vueltas.html",
+  "claves": [
+   "escanear",
+   "qr",
+   "pistola",
+   "lector",
+   "sacar",
+   "devolver",
+   "almacén",
+   "material",
+   "salida",
+   "vuelta"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo dar de alta una incidencia en Bulx",
+  "texto": "Dices qué te pasa en una frase y Bulx pregunta lo demás, una cosa cada vez. No hace falta ningún permiso.",
+  "url": "como-dar-de-alta-una-incidencia.html",
+  "claves": [
+   "incidencia",
+   "ticket",
+   "ayuda",
+   "it",
+   "soporte",
+   "ordenador",
+   "no",
+   "funciona"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo asignar un portátil o un móvil a alguien en Bulx",
+  "texto": "Desde la ficha del equipo. Bulx guarda quién lo ha tenido, desde cuándo y hasta cuándo.",
+  "url": "como-asignar-un-equipo.html",
+  "claves": [
+   "portátil",
+   "ordenador",
+   "móvil",
+   "asignar",
+   "dispositivo",
+   "quién",
+   "tiene",
+   "devolver"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo dar de alta a un usuario en Bulx",
+  "texto": "Nadie se registra solo: el acceso lo da quien lleva Usuarios y Roles.",
+  "url": "como-dar-de-alta-a-un-usuario.html",
+  "claves": [
+   "usuario",
+   "nuevo",
+   "acceso",
+   "alta",
+   "crear",
+   "cuenta",
+   "persona",
+   "invitar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo cambiar los permisos de un usuario en Bulx",
+  "texto": "Son once áreas, y en cada una un nivel: Nada , Mira , Edita o Total . Con Nada, esa parte ni aparece en su menú.",
+  "url": "como-cambiar-los-permisos.html",
+  "claves": [
+   "permisos",
+   "roles",
+   "nivel",
+   "ver",
+   "precios",
+   "acceso",
+   "no",
+   "veo"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo quitar el acceso a un usuario de Bulx",
+  "texto": "Se da de baja, no se borra: deja de entrar al momento y todo lo que hizo se conserva con su nombre.",
+  "url": "como-quitar-el-acceso-a-un-usuario.html",
+  "claves": [
+   "baja",
+   "borrar",
+   "usuario",
+   "eliminar",
+   "acceso",
+   "se",
+   "va",
+   "desactivar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo poner el logo de la empresa en Bulx",
+  "texto": "Se sube una vez y sale en los presupuestos, las etiquetas con QR, los correos y la firma de cada uno.",
+  "url": "como-poner-el-logo-de-la-empresa.html",
+  "claves": [
+   "logo",
+   "empresa",
+   "marca",
+   "subir",
+   "imagen",
+   "presupuesto",
+   "datos",
+   "fiscales"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo hacer la firma de correo con Bulx",
+  "texto": "Sale ya hecha con lo que hay en tu ficha y el logo de la empresa. Lo normal es copiarla y pegarla sin tocar nada.",
+  "url": "como-hacer-la-firma-de-correo.html",
+  "claves": [
+   "firma",
+   "correo",
+   "outlook",
+   "email",
+   "copiar"
+  ]
+ },
+ {
+  "donde": "Paso a paso",
+  "titulo": "Cómo conectar Bulx con Claude",
+  "texto": "Se hace una vez. Después le preguntas a Claude por tus rodajes, tus vehículos o tu material, y contesta con lo que tú puedes ver en Bulx.",
+  "url": "como-conectar-bulx-con-claude.html",
+  "claves": [
+   "claude",
+   "ia",
+   "conector",
+   "mcp",
+   "inteligencia",
+   "artificial"
+  ]
+ },
+ {
   "donde": "Empezar",
   "titulo": "Entrar",
   "texto": "Bulx no tiene una única dirección: cada empresa entra por la suya , &lt;tuproductora&gt;.bulx.es . Si entras por bulx.es a secas verás la web…",

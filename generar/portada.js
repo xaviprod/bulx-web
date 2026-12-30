@@ -28,7 +28,7 @@ const BANDERA = {
 /* Lo que no es un data-t: título, descripción y tres rótulos para lectores de pantalla. */
 const ES = {
   _titulo: 'Bulx · Software de gestión para productoras audiovisuales',
-  _desc: 'Bulx es el software para productoras audiovisuales: inventario de material con QR, flota, presupuestos, cierres de rodaje, soporte IT y equipo. En la web y en el iPhone.',
+  _desc: 'Bulx es el software para productoras audiovisuales: inventario con QR, flota, presupuestos, cierres de rodaje, soporte IT y equipo. En la web y en el iPhone.',
   _secciones: 'Secciones', _ventana: 'Así se ve Bulx por dentro', _con: 'Con Bulx',
 };
 

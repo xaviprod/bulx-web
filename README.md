@@ -78,8 +78,19 @@ no se traduzca, `generar/portada.js` deja `/en/` y `/de/` como estaban y lo dice
 poner al día las subpáginas (Licencias, Apple Watch, Anuncios y los recordatorios de presupuestos ya no existen)
 y pasarles el aire nuevo. La decoración de Navidad (`navidad/`) no se carga en la portada nueva.
 
+## Iniciar sesión y las guías «Cómo…» (30/12/2026)
+
+Para que quien busque «iniciar sesión Bulx» o «cómo hacer X en Bulx» caiga en su página:
+
+- `/iniciar-sesion/`, `/en/log-in/` y `/de/anmelden/` salen de `generar/iniciar-sesion.js`; el estilo y el guion son
+  `iniciar-sesion/entrar.css` y `entrar.js`. `/entrar.html` solo lleva a la nueva: no borrarla, hay quien la tiene guardada.
+- Las 23 guías cortas (`manuales/como-….html` y `codigo-de-6-cifras.html`) salen de `manuales/como.json`. No se editan a
+  mano. Tras tocarlo, desde `manuales/`: `python3 generar-como.py`, `python3 generar-indice.py`,
+  `python3 comprobar-enlaces.py`, y luego `node ../generar/generar.js` (sitemap y llms.txt).
+- Si algo cambia en la aplicación, se cambia en dos sitios: en `como.json` y en su apartado del manual.
+
 ## La portada de los manuales (30/12/2026)
 
 `manuales/index.html` abre con cinco vídeos (la presentación y cuatro tutoriales) y debajo las guías y lo que más se
-busca. Su estilo es `manuales/portada.css` y su reproductor `manuales/portada.js`; los vídeos, en `manuales/video/` (ver su
+busca. Su estilo es `manuales/portada.css` y su guion `manuales/portada.js` (el motor de los vídeos, `manuales/reproductor.js`); los vídeos, en `manuales/video/` (ver su
 LEEME). El buscador va en la barra de arriba en todas las páginas de los manuales y también encuentra los vídeos.

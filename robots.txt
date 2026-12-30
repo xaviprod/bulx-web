@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /entrar.html
 Disallow: /generar/
 Disallow: /404.html
 
