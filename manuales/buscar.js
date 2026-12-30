@@ -1594,5 +1594,97 @@ window.INDICE_MANUALES = [
    "pierden",
    "datos"
   ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Qué es",
+  "texto": "Claude es el asistente de inteligencia artificial de Anthropic. El conector de Bulx le deja consultar tu Bulx con tu cuenta y tus permisos :…",
+  "url": "claude.html#que-es",
+  "claves": [
+   "claude",
+   "ia",
+   "inteligencia",
+   "artificial",
+   "asistente",
+   "anthropic",
+   "conector",
+   "mcp"
+  ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Encenderlo en la casa",
+  "texto": "Nace apagado . Lo enciende una vez quien administra Bulx (nivel total en Sistema ), en Ajustes › Compartir › Claude . Hay tres interruptores:",
+  "url": "claude.html#encender",
+  "claves": []
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Conectar tu cuenta",
+  "texto": "La dirección es la misma para todas las productoras:",
+  "url": "claude.html#conectar",
+  "claves": [
+   "claude",
+   "conector",
+   "dirección",
+   "url",
+   "mcp",
+   "añadir",
+   "enlazar",
+   "ia"
+  ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Qué se le puede preguntar",
+  "texto": "Con tus palabras, sin fórmulas. Estas funcionan tal cual, cambiando los nombres por los de tu casa:",
+  "url": "claude.html#preguntar",
+  "claves": [
+   "claude",
+   "ejemplos",
+   "preguntas",
+   "ia"
+  ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Que apunte cosas",
+  "texto": "Hacen falta tres síes: que la casa lo permita , que tú se lo permitas a tu Claude y que ya puedas hacerlo en Bulx. El tuyo se da al conectar,…",
+  "url": "claude.html#apuntar",
+  "claves": [
+   "claude",
+   "reservar",
+   "tarea",
+   "incidencia",
+   "ia",
+   "permitir"
+  ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Qué ve y qué no sale nunca",
+  "texto": "Cuando le preguntas algo, Bulx manda a tu cuenta de Claude solo lo que hace falta para contestarte, y siempre dentro de lo que tú puedes ver.…",
+  "url": "claude.html#privacidad",
+  "claves": []
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Quitarlo",
+  "texto": "Lo que ya te haya contestado sigue en tus conversaciones de Claude: eso se borra allí.",
+  "url": "claude.html#quitar",
+  "claves": [
+   "claude",
+   "desconectar",
+   "revocar",
+   "borrar",
+   "conector"
+  ]
+ },
+ {
+  "donde": "Bulx en Claude",
+  "titulo": "Si algo no funciona",
+  "texto": "¿Sigue sin ir? Escribe a info@bulx.es y cuéntanos qué le has preguntado y qué te ha contestado.",
+  "url": "claude.html#no-funciona",
+  "claves": []
  }
 ];

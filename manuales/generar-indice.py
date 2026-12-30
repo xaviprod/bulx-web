@@ -18,7 +18,8 @@ PAGS = [('empezar.html','Empezar'), ('proyectos.html','Proyectos'),
         ('presupuestos.html','Presupuestos'), ('cuentas.html','Cuentas'),
         ('flota.html','Flota'), ('material.html','Material'),
         ('tecnologia.html','Tecnología'), ('soporte.html','Soporte IT'),
-        ('personas.html','Personas'), ('sistema.html','Ajustes')]
+        ('personas.html','Personas'), ('sistema.html','Ajustes'),
+        ('claude.html','Bulx en Claude')]
 
 CLAVES = {
  'empezar.html#entrar': 'login acceso contraseña usuario dirección subdominio no puedo entrar',
@@ -69,6 +70,11 @@ CLAVES = {
  'soporte.html#pedir-ayuda': 'incidencia ayuda it ordenador no funciona problema solicitud ticket',
  'soporte.html#sin-cuenta': 'sin usuario externo freelance pedir ayuda sin entrar',
  'soporte.html#panel': 'ticket asignar prioridad estado técnico',
+ 'claude.html#que-es': 'claude ia inteligencia artificial asistente anthropic conector mcp',
+ 'claude.html#conectar': 'claude conector dirección url mcp añadir enlazar ia',
+ 'claude.html#preguntar': 'claude ejemplos preguntas ia',
+ 'claude.html#apuntar': 'claude reservar tarea incidencia ia permitir',
+ 'claude.html#quitar': 'claude desconectar revocar borrar conector',
  'presupuestos.html#enviar': 'mandar correo email cliente destinatario envío enviar presupuesto factura',
 }
 

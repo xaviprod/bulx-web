@@ -48,16 +48,17 @@
   <url><loc>https://bulx.es/plantilla-inventario-material/</loc><xhtml:link rel="alternate" hreflang="es" href="https://bulx.es/plantilla-inventario-material/"/><xhtml:link rel="alternate" hreflang="en" href="https://bulx.es/en/equipment-inventory-template/"/><xhtml:link rel="alternate" hreflang="de" href="https://bulx.es/de/inventar-vorlage-filmequipment/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://bulx.es/plantilla-inventario-material/"/><lastmod>2026-12-30</lastmod><priority>0.9</priority></url>
   <url><loc>https://bulx.es/en/equipment-inventory-template/</loc><xhtml:link rel="alternate" hreflang="es" href="https://bulx.es/plantilla-inventario-material/"/><xhtml:link rel="alternate" hreflang="en" href="https://bulx.es/en/equipment-inventory-template/"/><xhtml:link rel="alternate" hreflang="de" href="https://bulx.es/de/inventar-vorlage-filmequipment/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://bulx.es/plantilla-inventario-material/"/><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
   <url><loc>https://bulx.es/de/inventar-vorlage-filmequipment/</loc><xhtml:link rel="alternate" hreflang="es" href="https://bulx.es/plantilla-inventario-material/"/><xhtml:link rel="alternate" hreflang="en" href="https://bulx.es/en/equipment-inventory-template/"/><xhtml:link rel="alternate" hreflang="de" href="https://bulx.es/de/inventar-vorlage-filmequipment/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://bulx.es/plantilla-inventario-material/"/><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
-  <url><loc>https://bulx.es/manuales/</loc><lastmod>2026-12-19</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bulx.es/manuales/</loc><lastmod>2026-12-30</lastmod><priority>0.6</priority></url>
+  <url><loc>https://bulx.es/manuales/claude.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://bulx.es/manuales/cuentas.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/manuales/empezar.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/manuales/flota.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://bulx.es/manuales/empezar.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://bulx.es/manuales/flota.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://bulx.es/manuales/material.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/manuales/personas.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://bulx.es/manuales/personas.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://bulx.es/manuales/presupuestos.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
   <url><loc>https://bulx.es/manuales/proyectos.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/manuales/sistema.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
+  <url><loc>https://bulx.es/manuales/sistema.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
   <url><loc>https://bulx.es/manuales/soporte.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/manuales/tecnologia.html</loc><lastmod>2026-12-19</lastmod><priority>0.5</priority></url>
-  <url><loc>https://bulx.es/privacidad.html</loc><lastmod>2026-12-19</lastmod><priority>0.3</priority></url>
+  <url><loc>https://bulx.es/manuales/tecnologia.html</loc><lastmod>2026-12-30</lastmod><priority>0.5</priority></url>
+  <url><loc>https://bulx.es/privacidad.html</loc><lastmod>2026-12-30</lastmod><priority>0.3</priority></url>
 </urlset>

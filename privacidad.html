@@ -44,7 +44,7 @@
     <h1>Privacidad</h1>
     <p class="doc-sub">Qué datos hay en Bulx, para qué sirven, dónde se guardan, quién más los toca, cuánto duran y qué puedes exigir sobre ellos. Vale para la web y para la app de iPhone y iPad.</p>
     <div class="doc-meta">
-      <span>Última actualización <b>19 de diciembre de 2026</b></span>
+      <span>Última actualización <b>30 de diciembre de 2026</b></span>
       <span>Bulx se llamaba antes Stokit</span>
     </div>
   </section>
@@ -66,6 +66,7 @@
         <li><a href="#movil">Los permisos del móvil</a></li>
         <li><a href="#para">Para qué y con qué base</a></li>
         <li><a href="#donde">Dónde y quién más interviene</a></li>
+        <li><a href="#claude">Si conectas Claude</a></li>
         <li><a href="#seguridad">Cómo se protegen</a></li>
         <li><a href="#tiempo">Cuánto tiempo</a></li>
         <li><a href="#derechos">Tus derechos</a></li>
@@ -151,42 +152,80 @@
               <tr><td>Apple</td><td>Lleva los avisos al iPhone, convierte en coordenadas la dirección de la base del mapa desde la app y, si vinculas tu cuenta de Apple, te deja entrar con ella. Solo recibimos un identificador y el correo que Apple nos dé.</td></tr>
               <tr><td>OpenStreetMap</td><td>Sirve las imágenes del mapa de la flota en la web (tu navegador se las pide) y, la primera vez que se abre ese mapa sin la base marcada a mano, convierte en coordenadas la dirección de la empresa. Solo se le manda esa dirección.</td></tr>
               <tr><td>Google</td><td>Si vinculas tu cuenta de Google, te deja entrar con ella; solo recibimos un identificador y tu correo. También sirve el tipo de letra de las páginas (Google Fonts).</td></tr>
-                            <tr><td>Power BI</td><td>Solo si tu productora conecta sus informes. Lee los datos con una clave que ella crea y puede revocar en cualquier momento.</td></tr>
+              <tr><td>Anthropic (Claude)</td><td>Solo si tu productora enciende el conector y tú conectas tu cuenta de Claude. Recibe lo que haga falta para contestar a lo que le preguntes. Está contado en <a href="#claude">Si conectas Claude</a>.</td></tr>
+              <tr><td>Power BI</td><td>Solo si tu productora conecta sus informes. Lee los datos con una clave que ella crea y puede revocar en cualquier momento.</td></tr>
             </tbody>
           </table>
         </div>
         <p style="margin-top:16px">Algunas de estas empresas tienen su sede fuera de la Unión Europea. Cuando tratan datos lo hacen con las garantías del Reglamento General de Protección de Datos, como las cláusulas contractuales tipo de la Comisión Europea.</p>
       </section>
 
-      <section class="bloque" id="seguridad">
+      <section class="bloque" id="claude">
         <p class="bloque-num"><span class="hx"></span>07</p>
+        <h2>Si conectas Claude</h2>
+        <p>Claude es el asistente de inteligencia artificial de Anthropic. Bulx tiene un conector para preguntarle por tus rodajes, la flota o el material. Es <strong>opcional y nace apagado</strong>: lo enciende tu productora, y después cada persona decide si conecta su cuenta. Si nadie lo hace, a Anthropic no le llega nada de Bulx.</p>
+
+        <h3>Qué se manda y para qué</h3>
+        <p>Cuando le preguntas algo, Claude pide a Bulx lo que necesita para contestarte y Bulx se lo da <strong>con tus permisos</strong>: lo que tú no puedes ver, tampoco sale. Según lo que preguntes, pueden ser:</p>
+        <ul>
+          <li>tu nombre, el de tu productora y las áreas que puedes ver;</li>
+          <li>proyectos, fechas, clientes, y el nombre y el puesto de la gente de tu productora y de sus rodajes;</li>
+          <li>vehículos, espacios, material y dispositivos: si están libres, dónde están y quién los tiene;</li>
+          <li>las tareas y las incidencias de soporte que tú ves;</li>
+          <li>presupuestos, facturación y tarifas, solo si tu productora lo ha encendido aparte y tú ves los precios.</li>
+        </ul>
+
+        <h3>Qué no sale nunca</h3>
+        <p>Contraseñas, PIN, PUK y claves de wifi, las fichas con el correo y el teléfono de la gente, tu agenda privada, los mensajes del chat y las horas que fichas. Eso sí: si alguien ha escrito un dato así en un texto libre, como el detalle de una tarea, puede salir con ese texto.</p>
+
+        <h3>Qué puede hacer</h3>
+        <p>Consultar. Y si tu productora lo permite y tú también, reservar vehículos y espacios, crear y terminar tareas y abrir incidencias, a tu nombre. No puede borrar nada.</p>
+
+        <h3>Qué guarda Bulx</h3>
+        <ul>
+          <li><strong>Tu conexión</strong>: desde qué programa conectas, cuándo la usaste por última vez y si le dejas apuntar cosas. De la llave de acceso solo se guarda una huella.</li>
+          <li><strong>El registro de consultas</strong>: quién, cuándo y sobre qué. <strong>No se guarda lo que preguntas ni lo que se te contesta.</strong> Lo ve quien administra Bulx en tu productora y se borra a los 90 días.</li>
+          <li>Lo que apuntas desde Claude queda en el registro de actividad, como lo demás que haces en Bulx.</li>
+        </ul>
+        <p style="margin-top:12px">Al conectar, el correo que escribes para encontrar tu productora solo se usa para eso, y no se guarda. Tu navegador recuerda qué productora elegiste, para no preguntártelo otra vez.</p>
+
+        <h3>Qué pasa con lo que recibe Claude</h3>
+        <p>Se queda en tu cuenta de Claude, no en Bulx, y lo trata Anthropic según el plan que tengáis y sus condiciones. Puede tratarse fuera de la Unión Europea. Cuánto lo guarda y si usa tus conversaciones para mejorar sus modelos depende de tu plan y de lo que elijas en sus ajustes: lo explica su <a href="https://www.anthropic.com/legal/privacy" rel="noopener">política de privacidad</a>. Bulx no le cobra ni le vende nada por ello, ni usa tus preguntas para entrenar ninguna inteligencia artificial.</p>
+
+        <h3>Cómo se quita</h3>
+        <p>En Bulx, en Ajustes › Tu cuenta, y tu productora puede quitártelo o apagarlo para todos. Se corta en el momento. También se corta si cambias la contraseña, si te dan de baja, si pasas 30 días sin usarlo o a los 180 días, que hay que volver a dar el permiso. Lo que Claude ya te haya contestado se borra en tu cuenta de Claude.</p>
+        <p>Cómo se conecta y qué se le puede preguntar está en el <a href="manuales/claude.html">manual de Bulx en Claude</a>.</p>
+      </section>
+
+      <section class="bloque" id="seguridad">
+        <p class="bloque-num"><span class="hx"></span>08</p>
         <h2>Cómo se protegen</h2>
         <ul>
           <li>Todo va cifrado entre tu dispositivo y Bulx (HTTPS).</li>
           <li>Cada productora tiene sus datos aparte: nadie de otra empresa puede verlos ni escribirte.</li>
           <li>Cada persona ve solo lo que sus permisos le dejan ver.</li>
           <li>Las contraseñas se guardan cifradas, y tras varios intentos fallidos la entrada se frena un rato.</li>
-          <li>Para entrar hace falta siempre un código de seis cifras de una app de verificación, que se vuelve a pedir cada siete días.</li>
+          <li>Para entrar hace falta siempre un código de seis cifras, que llega por correo o sale en una app de verificación, y que se vuelve a pedir cada siete días.</li>
           <li>Si alguien deja la empresa, el administrador cierra su cuenta y deja de tener acceso al momento.</li>
         </ul>
       </section>
 
       <section class="bloque" id="tiempo">
-        <p class="bloque-num"><span class="hx"></span>08</p>
+        <p class="bloque-num"><span class="hx"></span>09</p>
         <h2>Cuánto tiempo</h2>
         <p>Mientras tu productora use Bulx y mientras hagan falta para lo que se recogieron. Las horas y el registro de actividad se conservan además lo que exija la normativa laboral y fiscal, y eso lo decide tu productora.</p>
         <p>La sesión caduca a los 30 días sin usar Bulx. Cuando una productora deja de usar Bulx, sus datos se borran a petición suya y, en todo caso, en los 30 días siguientes al cierre del servicio.</p>
       </section>
 
       <section class="bloque" id="derechos">
-        <p class="bloque-num"><span class="hx"></span>09</p>
+        <p class="bloque-num"><span class="hx"></span>10</p>
         <h2>Tus derechos</h2>
         <p>Puedes pedir ver tus datos, corregirlos, borrarlos, limitar su uso, oponerte a él y llevártelos. Como los datos los mete y los gobierna tu productora, <strong>lo más rápido es pedírselo a ella</strong>. Si no te contesta, escríbenos a <a href="mailto:privacidad@bulx.es">privacidad@bulx.es</a> y te ayudamos a que llegue a quien toca.</p>
         <p>También puedes reclamar ante la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.</p>
       </section>
 
       <section class="bloque" id="cookies">
-        <p class="bloque-num"><span class="hx"></span>10</p>
+        <p class="bloque-num"><span class="hx"></span>11</p>
         <h2>Cookies y navegador</h2>
         <p>Dentro de Bulx hay <strong>una sola cookie</strong>: la de la sesión, que sirve para que no tengas que entrar en cada página. Es técnica y no hace falta aceptarla. Además, el navegador recuerda algunas preferencias tuyas, como la barra lateral recogida o el tema claro u oscuro, y eso se queda en tu equipo.</p>
         <p>Esta web pública (bulx.es) no pone cookies. Solo recuerda en tu navegador el idioma que eliges.</p>
@@ -194,13 +233,13 @@
       </section>
 
       <section class="bloque" id="menores">
-        <p class="bloque-num"><span class="hx"></span>11</p>
+        <p class="bloque-num"><span class="hx"></span>12</p>
         <h2>Menores</h2>
         <p>Bulx es una herramienta de trabajo y no está pensada para menores de 16 años. No se recogen datos de menores a sabiendas.</p>
       </section>
 
       <section class="bloque" id="cambios">
-        <p class="bloque-num"><span class="hx"></span>12</p>
+        <p class="bloque-num"><span class="hx"></span>13</p>
         <h2>Cambios</h2>
         <p>Si cambia algo importante, se actualiza la fecha de arriba y se avisa a las productoras que usan Bulx. La versión que vale es siempre la publicada en esta página.</p>
         <p>El 18 de octubre de 2026 el producto pasó a llamarse Bulx; antes se llamaba Stokit. El servicio, quien lo presta y lo que se hace con los datos siguen siendo lo mismo.</p>
