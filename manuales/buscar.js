@@ -4,6 +4,80 @@
    que no están en el título; esas sí se mantienen en el generador. */
 window.INDICE_MANUALES = [
  {
+  "donde": "Vídeo",
+  "titulo": "Qué es Bulx",
+  "texto": "Todo el rodaje en un solo sitio, en 46 segundos.",
+  "url": "index.html#video-presentacion",
+  "claves": [
+   "video",
+   "presentación",
+   "qué",
+   "es",
+   "bulx",
+   "resumen"
+  ]
+ },
+ {
+  "donde": "Vídeo",
+  "titulo": "Apuntar la salida de un vehículo",
+  "texto": "Elegirlo, las siete fotos, los kilómetros y en marcha.",
+  "url": "index.html#video-salida-de-un-vehiculo",
+  "claves": [
+   "video",
+   "tutorial",
+   "salida",
+   "vehículo",
+   "coche",
+   "furgoneta",
+   "fotos",
+   "llevar"
+  ]
+ },
+ {
+  "donde": "Vídeo",
+  "titulo": "Meter tu material, a mano o con Excel",
+  "texto": "Pieza a pieza o el inventario entero de una vez.",
+  "url": "index.html#video-material-a-mano-o-con-excel",
+  "claves": [
+   "video",
+   "tutorial",
+   "material",
+   "excel",
+   "importar",
+   "añadir",
+   "inventario"
+  ]
+ },
+ {
+  "donde": "Vídeo",
+  "titulo": "Dar de alta una incidencia",
+  "texto": "Contar qué te pasa y ver cómo va, con cuenta o sin ella.",
+  "url": "index.html#video-dar-de-alta-una-incidencia",
+  "claves": [
+   "video",
+   "tutorial",
+   "incidencia",
+   "ayuda",
+   "it",
+   "soporte"
+  ]
+ },
+ {
+  "donde": "Vídeo",
+  "titulo": "Etiquetar y escanear con QR",
+  "texto": "Imprimir la etiqueta, pegarla y apuntar salidas y vueltas.",
+  "url": "index.html#video-codigos-qr",
+  "claves": [
+   "video",
+   "tutorial",
+   "qr",
+   "código",
+   "etiqueta",
+   "escanear",
+   "imprimir"
+  ]
+ },
+ {
   "donde": "Empezar",
   "titulo": "Entrar",
   "texto": "Bulx no tiene una única dirección: cada empresa entra por la suya , &lt;tuproductora&gt;.bulx.es . Si entras por bulx.es a secas verás la web…",

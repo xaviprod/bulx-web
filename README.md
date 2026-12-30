@@ -77,3 +77,9 @@ La portada en español ya no lleva bloques `data-t` (salvo las preguntas, de don
 no se traduzca, `generar/portada.js` deja `/en/` y `/de/` como estaban y lo dice al generar. Pendiente: traducirla,
 poner al día las subpáginas (Licencias, Apple Watch, Anuncios y los recordatorios de presupuestos ya no existen)
 y pasarles el aire nuevo. La decoración de Navidad (`navidad/`) no se carga en la portada nueva.
+
+## La portada de los manuales (30/12/2026)
+
+`manuales/index.html` abre con cinco vídeos (la presentación y cuatro tutoriales) y debajo las guías y lo que más se
+busca. Su estilo es `manuales/portada.css` y su reproductor `manuales/portada.js`; los vídeos, en `manuales/video/` (ver su
+LEEME). El buscador va en la barra de arriba en todas las páginas de los manuales y también encuentra los vídeos.

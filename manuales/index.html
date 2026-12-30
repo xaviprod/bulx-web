@@ -3,242 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Manuales de Bulx: cómo funciona cada parte de la aplicación, explicada por pantallas y con lo que suele liar.">
+<meta name="description" content="Aprende a usar Bulx: cinco vídeos cortos, once guías paso a paso y un buscador para ir directo a lo que quieres hacer.">
 <link rel="icon" type="image/svg+xml" href="../img/bulx-favicon.svg">
-<title>Manuales · Bulx</title>
+<title>Manuales y vídeos · Bulx</title>
 <link rel="canonical" href="https://bulx.es/manuales/">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://bulx.es/manuales/">
-<meta property="og:title" content="Manuales · Bulx">
-<meta property="og:description" content="Manuales de Bulx: cómo funciona cada parte de la aplicación, explicada por pantallas y con lo que suele liar.">
-<meta property="og:image" content="https://bulx.es/img/og.png">
+<meta property="og:title" content="Manuales y vídeos · Bulx">
+<meta property="og:description" content="Aprende a usar Bulx: cinco vídeos cortos, once guías paso a paso y un buscador para ir directo a lo que quieres hacer.">
+<meta property="og:image" content="https://bulx.es/manuales/video/presentacion/portada.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="portada.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "VideoObject", "name": "Qué es Bulx", "description": "Todo el rodaje en un solo sitio: planificar, reservar, localizar, repartir y resolver.", "thumbnailUrl": "https://bulx.es/manuales/video/presentacion/portada.jpg", "uploadDate": "2026-12-30T12:00:00+01:00", "duration": "PT46S", "contentUrl": "https://bulx.es/manuales/video/presentacion/indice.m3u8", "url": "https://bulx.es/manuales/#video-presentacion", "inLanguage": "es"}, {"@type": "VideoObject", "name": "Apuntar la salida de un vehículo", "description": "Elegirlo, las siete fotos, los kilómetros y en marcha.", "thumbnailUrl": "https://bulx.es/manuales/video/salida-de-un-vehiculo/portada.jpg", "uploadDate": "2026-12-30T12:00:00+01:00", "duration": "PT1M3S", "contentUrl": "https://bulx.es/manuales/video/salida-de-un-vehiculo/indice.m3u8", "url": "https://bulx.es/manuales/#video-salida-de-un-vehiculo", "inLanguage": "es"}, {"@type": "VideoObject", "name": "Meter tu material, a mano o con Excel", "description": "Pieza a pieza o el inventario entero de una vez.", "thumbnailUrl": "https://bulx.es/manuales/video/material-a-mano-o-con-excel/portada.jpg", "uploadDate": "2026-12-30T12:00:00+01:00", "duration": "PT57S", "contentUrl": "https://bulx.es/manuales/video/material-a-mano-o-con-excel/indice.m3u8", "url": "https://bulx.es/manuales/#video-material-a-mano-o-con-excel", "inLanguage": "es"}, {"@type": "VideoObject", "name": "Dar de alta una incidencia", "description": "Contar qué te pasa y ver cómo va, con cuenta o sin ella.", "thumbnailUrl": "https://bulx.es/manuales/video/dar-de-alta-una-incidencia/portada.jpg", "uploadDate": "2026-12-30T12:00:00+01:00", "duration": "PT1M3S", "contentUrl": "https://bulx.es/manuales/video/dar-de-alta-una-incidencia/indice.m3u8", "url": "https://bulx.es/manuales/#video-dar-de-alta-una-incidencia", "inLanguage": "es"}, {"@type": "VideoObject", "name": "Etiquetar y escanear con QR", "description": "Imprimir la etiqueta, pegarla y apuntar salidas y vueltas.", "thumbnailUrl": "https://bulx.es/manuales/video/codigos-qr/portada.jpg", "uploadDate": "2026-12-30T12:00:00+01:00", "duration": "PT1M9S", "contentUrl": "https://bulx.es/manuales/video/codigos-qr/indice.m3u8", "url": "https://bulx.es/manuales/#video-codigos-qr", "inLanguage": "es"}]}</script>
 </head>
-<body>
+<body class="es-portada">
 
 <header class="barra">
-  <a class="marca" href="../index.html" aria-label="Manuales de Bulx"><img src="../img/bulx-negro.png" alt="Bulx" width="84" height="25"><span>Manuales</span></a>
+  <a class="marca" href="../index.html" aria-label="Bulx, la web"><img src="../img/bulx-negro-400.png" alt="Bulx" width="84" height="25"><span>Manuales</span></a>
+  <nav class="barra-nav" aria-label="En esta página">
+    <a href="#videos">Vídeos</a>
+    <a href="#secciones">Guías</a>
+    <a href="#lo-mas">Lo más buscado</a>
+  </nav>
   <div class="barra-der">
-    <a class="volver" href="../index.html">La web</a>
+    <div class="buscador">
+      <input id="q" type="search" autocomplete="off" aria-label="Buscar en los manuales" placeholder="¿Qué quieres hacer?">
+      <div id="resultados"></div>
+    </div>
     <button class="tema" type="button"></button>
   </div>
 </header>
 
-<div class="marco">
-  <!-- La portada no lleva índice lateral: el índice ES la portada. -->
-  <main class="texto" style="grid-column: 1 / -1; max-width: 1000px; margin: 0 auto;">
+<main class="portada">
 
-    <h1>Manuales</h1>
-    <p class="entradilla">
-      Cómo funciona cada parte de Bulx, pantalla por pantalla, en la web y en la app
-      de iPhone y iPad. Escrito para consultar con prisa: busca lo que quieras hacer
-      y ve directo.
-    </p>
+  <section id="videos" aria-label="Vídeos">
+    <a class="estreno" href="#video-presentacion" data-video="presentacion">
+      <span class="estreno-texto">
+        <h1>Bulx, en <em>cinco minutos.</em></h1>
+        <span class="estreno-sub">Un vídeo para conocerlo y cuatro para usarlo.</span>
+        <span class="estreno-boton"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.4c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg>Ver la presentación <i>0:46</i></span>
+      </span>
+      <span class="estreno-foto"><img src="video/presentacion/portada.jpg" alt="" width="1280" height="720" fetchpriority="high"></span>
+    </a>
 
-    <div class="buscador">
-      <label for="q" class="ojo-tit" style="color:var(--tinta-3)">Buscar</label>
-      <input id="q" type="search" autocomplete="off"
-             placeholder="Qué quieres hacer: «reservar una Vito», «hacer un presupuesto», «entrar con Google»…">
-      <div id="resultados"></div>
+    <ul class="tutoriales">
+      <li><a class="tutorial" href="#video-salida-de-un-vehiculo" data-video="salida-de-un-vehiculo">
+        <span class="tutorial-foto"><img src="video/salida-de-un-vehiculo/portada.jpg" alt="" width="960" height="540"><span class="tutorial-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.4c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg>1:03</span></span>
+        <span class="tutorial-area">Vehículos</span>
+        <b>Apuntar la salida de un vehículo</b>
+        <span class="tutorial-sub">Elegirlo, las siete fotos, los kilómetros y en marcha.</span>
+      </a></li>
+      <li><a class="tutorial" href="#video-material-a-mano-o-con-excel" data-video="material-a-mano-o-con-excel">
+        <span class="tutorial-foto"><img src="video/material-a-mano-o-con-excel/portada.jpg" alt="" width="960" height="540"><span class="tutorial-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.4c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg>0:57</span></span>
+        <span class="tutorial-area">Material</span>
+        <b>Meter tu material, a mano o con Excel</b>
+        <span class="tutorial-sub">Pieza a pieza o el inventario entero de una vez.</span>
+      </a></li>
+      <li><a class="tutorial" href="#video-dar-de-alta-una-incidencia" data-video="dar-de-alta-una-incidencia">
+        <span class="tutorial-foto"><img src="video/dar-de-alta-una-incidencia/portada.jpg" alt="" width="960" height="540"><span class="tutorial-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.4c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg>1:03</span></span>
+        <span class="tutorial-area">Soporte IT</span>
+        <b>Dar de alta una incidencia</b>
+        <span class="tutorial-sub">Contar qué te pasa y ver cómo va, con cuenta o sin ella.</span>
+      </a></li>
+      <li><a class="tutorial" href="#video-codigos-qr" data-video="codigos-qr">
+        <span class="tutorial-foto"><img src="video/codigos-qr/portada.jpg" alt="" width="960" height="540"><span class="tutorial-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.6v12.8c0 .8.9 1.3 1.6.9l10-6.4c.6-.4.6-1.3 0-1.7l-10-6.4c-.7-.5-1.6 0-1.6.8z" fill="currentColor"/></svg>1:09</span></span>
+        <span class="tutorial-area">Códigos QR</span>
+        <b>Etiquetar y escanear con QR</b>
+        <span class="tutorial-sub">Imprimir la etiqueta, pegarla y apuntar salidas y vueltas.</span>
+      </a></li>
+    </ul>
+  </section>
+
+  <section id="secciones">
+    <h2>Las guías, <span class="gris">paso a paso.</span></h2>
+    <div class="guias">
+      <a class="primer-dia" id="por-donde" href="empezar.html">
+        <span class="primer-dia-et">¿Primer día?</span>
+        <b>Empezar</b>
+        <span class="primer-dia-txt">Cómo entrar, cómo se mueve Bulx, el chat, la app del móvil y por qué tú ves unas cosas y tu compañero otras.</span>
+        <span class="primer-dia-dir">Se abre en <code>tuproductora.bulx.es</code></span>
+        <span class="primer-dia-ir">Leer la guía</span>
+      </a>
+      <ol class="guias-lista">
+      <li><a href="proyectos.html"><span class="guia-num">02</span><b>Proyectos</b><span class="guia-sub">El rodaje y todo lo que cuelga de él.</span></a></li>
+      <li><a href="presupuestos.html"><span class="guia-num">03</span><b>Presupuestos</b><span class="guia-sub">Hacerlo, mandarlo y marcar lo que se acepta.</span></a></li>
+      <li><a href="cuentas.html"><span class="guia-num">04</span><b>Cuentas y estadísticas</b><span class="guia-sub">Los cierres y lo que ha dejado cada rodaje.</span></a></li>
+      <li><a href="flota.html"><span class="guia-num">05</span><b>Flota</b><span class="guia-sub">Vehículos, reservas, salidas, ITV y taller.</span></a></li>
+      <li><a href="material.html"><span class="guia-num">06</span><b>Material</b><span class="guia-sub">El inventario, sus categorías y las etiquetas.</span></a></li>
+      <li><a href="tecnologia.html"><span class="guia-num">07</span><b>Tecnología</b><span class="guia-sub">Ordenadores, móviles, líneas y MiFi.</span></a></li>
+      <li><a href="soporte.html"><span class="guia-num">08</span><b>Soporte IT</b><span class="guia-sub">Pedir ayuda y seguir tu incidencia.</span></a></li>
+      <li><a href="personas.html"><span class="guia-num">09</span><b>Personas</b><span class="guia-sub">La plantilla, las cuentas y los permisos.</span></a></li>
+      <li><a href="sistema.html"><span class="guia-num">10</span><b>Ajustes y pantallas</b><span class="guia-sub">El logo, los correos y la pantalla de la oficina.</span></a></li>
+      <li><a href="claude.html"><span class="guia-num">11</span><b>Bulx en Claude</b><span class="guia-sub">Preguntarle a Claude por tus rodajes.</span></a></li>
+      </ol>
     </div>
+  </section>
 
-    <h2 id="por-donde" style="margin-top:44px">Por dónde empezar</h2>
-    <p>
-      Si es tu primer día, lee <a href="empezar.html">Empezar</a> de arriba abajo:
-      son cinco minutos y explica lo que no se ve — cómo entrar (con tu contraseña, o con
-      Apple o Google), cómo se mueve Bulx, el chat, la app del móvil
-      y por qué tú ves unas cosas y tu compañero otras.
-    </p>
-    <p>
-      Bulx se abre en la dirección de tu productora:
-      <code>tuproductora.bulx.es</code>. Si ya lo usas y solo quieres resolver algo
-      concreto, usa el buscador de arriba o entra por el bloque que corresponda.
-    </p>
-    <div class="truco">
-      <span class="truco-tit">En el iPhone y el iPad</span>
-      <p>
-        La app de Bulx hace casi todo lo que hace la web: fichar, escanear QR,
-        reservar vehículos y espacios paso a paso, el chat, la flota, el material y la
-        ficha de cada rodaje. Los presupuestos se miran en la app, pero se hacen
-        en la web. Lo que cambia está en
-        <a href="empezar.html#app">Empezar · La app de iPhone y iPad</a>.
-      </p>
+  <section id="lo-mas">
+    <h2>Quiero… <span class="gris">lo que más se busca.</span></h2>
+    <div class="quiero">
+      <div>
+        <h3>Entrar y hablar</h3>
+        <ul>
+          <li><a href="empezar.html#apple-google">Entrar con mi cuenta de Google o Apple</a></li>
+          <li><a href="empezar.html#olvido">Recuperar mi contraseña</a></li>
+          <li><a href="empezar.html#app">Usar Bulx en el iPhone o el iPad</a></li>
+          <li><a href="empezar.html#chat">Escribir a un compañero o pasarle un presupuesto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Presupuestos</h3>
+        <ul>
+          <li><a href="presupuestos.html#crear">Hacer un presupuesto</a></li>
+          <li><a href="proyectos.html#finanzas">Sacar el presupuesto del material de un rodaje</a></li>
+          <li><a href="presupuestos.html#enviar">Mandárselo al cliente</a></li>
+          <li><a href="presupuestos.html#aceptar">Apuntar que el cliente lo ha aceptado</a></li>
+          <li><a href="presupuestos.html#factura">Facturar un presupuesto aceptado</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Vehículos y material</h3>
+        <ul>
+          <li><a href="flota.html#calendario-produccion">Reservar una Vito o un espacio</a></li>
+          <li><a href="flota.html#calendario">Dar un coche a un rodaje</a></li>
+          <li><a href="proyectos.html#flota">Que ese coche salga en el proyecto</a></li>
+          <li><a href="flota.html#itv">Apuntar la ITV de un vehículo</a></li>
+          <li><a href="material.html#fichas-qr">Imprimir etiquetas con QR</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Después del rodaje</h3>
+        <ul>
+          <li><a href="cuentas.html#te-toca">Hacer el cierre de mi departamento</a></li>
+          <li><a href="cuentas.html#quien-cierra">Elegir quién cierra cada departamento</a></li>
+          <li><a href="cuentas.html#economia">Saber qué ha dejado un rodaje o el material</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Tecnología</h3>
+        <ul>
+          <li><a href="soporte.html#pedir-ayuda">Pedir ayuda a IT</a></li>
+          <li><a href="tecnologia.html#it-stock">Saber quién tiene un portátil</a></li>
+          <li><a href="claude.html#conectar">Preguntarle a Claude por mis rodajes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>La casa</h3>
+        <ul>
+          <li><a href="personas.html#alta">Dar acceso a alguien nuevo</a></li>
+          <li><a href="personas.html#capacidades">Cambiar quién ve los precios</a></li>
+          <li><a href="sistema.html#anuncios">Avisar de algo a toda la casa</a></li>
+          <li><a href="sistema.html#pantalla">Poner la pantalla de la oficina</a></li>
+          <li><a href="sistema.html#actividad">Saber quién ha borrado algo</a></li>
+        </ul>
+      </div>
     </div>
+  </section>
 
-    <h2 id="secciones">Los manuales</h2>
+  <footer class="portada-pie">
+    <p><b>En el iPhone y el iPad.</b> La app hace casi todo lo que hace la web. Los presupuestos se miran en la app, pero se hacen en la web. <a href="empezar.html#app">Qué cambia</a></p>
+    <p><b>Si algo no cuadra con lo que ves,</b> gana la pantalla: Bulx se toca a menudo y el manual va detrás. Dilo y se corrige.</p>
+    <p class="portada-pie-web"><a href="../index.html">Volver a bulx.es</a></p>
+  </footer>
+</main>
 
-    <div class="rejilla">
-      <a class="ficha" href="empezar.html">
-        <div class="ficha-num">01</div>
-        <div class="ficha-tit">Empezar</div>
-        <div class="ficha-sub">Entrar con contraseña, con Apple o con Google,
-          moverse, las pestañas, el buscador, el chat, la app y por qué cada persona
-          ve cosas distintas.</div>
-        <div class="ficha-que">Entrar · Pestañas · Chat · App</div>
-      </a>
+<dialog class="cine" aria-labelledby="cine-titulo">
+  <button class="cine-cerrar" type="button" aria-label="Cerrar el vídeo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="cine-pantalla"><video controls playsinline></video></div>
+  <div class="cine-pie">
+    <div class="cine-texto"><h2 id="cine-titulo"></h2><a class="cine-guia" href="empezar.html"></a></div>
+    <div class="cine-tira"></div>
+  </div>
+</dialog>
 
-      <a class="ficha" href="proyectos.html">
-        <div class="ficha-num">02</div>
-        <div class="ficha-tit">Proyectos</div>
-        <div class="ficha-sub">El rodaje y todo lo que cuelga de él: sus partes,
-          material, presupuestos, flota, transporte, el chat y los cierres.</div>
-        <div class="ficha-que">Proyectos · Material · Finanzas · Chat</div>
-      </a>
-
-      <a class="ficha" href="presupuestos.html">
-        <div class="ficha-num">03</div>
-        <div class="ficha-tit">Presupuestos</div>
-        <div class="ficha-sub">Montar un presupuesto en su hoja, sacar el PDF para el
-          cliente, marcar lo que acepta y llevar sus versiones.</div>
-        <div class="ficha-que">Presupuestos · Hoja · Versiones · Aceptar</div>
-      </a>
-      <a class="ficha" href="cuentas.html">
-        <div class="ficha-num">04</div>
-        <div class="ficha-tit">Cuentas y estadísticas</div>
-        <div class="ficha-sub">Los cierres de rodaje de cada departamento y quién los
-          hace, lo que ha dejado cada rodaje, lo que rinde el material y las cifras de
-          la casa.</div>
-        <div class="ficha-que">Cierres · Economía · Rentabilidad · Estadísticas</div>
-      </a>
-
-      <a class="ficha" href="flota.html">
-        <div class="ficha-num">05</div>
-        <div class="ficha-tit">Flota</div>
-        <div class="ficha-sub">Los vehículos, su papeleo, quién los lleva cada día, las
-          reservas de Vitos y espacios y lo que tienen pendiente.</div>
-        <div class="ficha-que">Vehículos · Calendario · ITV · Taller</div>
-      </a>
-
-      <a class="ficha" href="material.html">
-        <div class="ficha-num">06</div>
-        <div class="ficha-tit">Material</div>
-        <div class="ficha-sub">El inventario de la casa, sus categorías, el material que
-          lleva material dentro y las etiquetas para identificarlo.</div>
-        <div class="ficha-que">Inventario · Categorías · Fichas QR</div>
-      </a>
-
-      <a class="ficha" href="tecnologia.html">
-        <div class="ficha-num">07</div>
-        <div class="ficha-tit">Tecnología</div>
-        <div class="ficha-sub">Ordenadores y móviles de la empresa, las líneas, los
-          MiFi y la chuleta de extensiones.</div>
-        <div class="ficha-que">IT Stock · Telefonía · MiFi · Extensiones</div>
-      </a>
-      <a class="ficha" href="soporte.html">
-        <div class="ficha-num">08</div>
-        <div class="ficha-tit">Soporte IT</div>
-        <div class="ficha-sub">Pedir ayuda a IT, con cuenta o sin ella, seguir tu
-          incidencia y, si eres de IT, el panel, la pantalla y el informe.</div>
-        <div class="ficha-que">Pedir ayuda · Incidencias · Panel · Pantalla</div>
-      </a>
-
-      <a class="ficha" href="personas.html">
-        <div class="ficha-num">09</div>
-        <div class="ficha-tit">Personas</div>
-        <div class="ficha-sub">La plantilla, el in-house en rodaje, quién entra a Bulx,
-          qué puede hacer cada uno y tu propio perfil.</div>
-        <div class="ficha-que">Empleados · In-house · Usuarios y Roles · Permisos</div>
-      </a>
-
-      <a class="ficha" href="sistema.html">
-        <div class="ficha-num">10</div>
-        <div class="ficha-tit">Ajustes y pantallas</div>
-        <div class="ficha-sub">Los ajustes de la casa, el logo, los correos que salen,
-          la seguridad de la entrada, los anuncios, las pantallas de pared y el
-          registro de lo que pasa.</div>
-        <div class="ficha-que">Ajustes · Correos · Anuncios · Actividad</div>
-      </a>
-
-      <a class="ficha" href="claude.html">
-        <div class="ficha-num">11</div>
-        <div class="ficha-tit">Bulx en Claude</div>
-        <div class="ficha-sub">Preguntarle a Claude por los rodajes, la flota o el
-          material: cómo se conecta, qué ve, qué puede apuntar y cómo se quita.</div>
-        <div class="ficha-que">Conectar · Preguntar · Permisos · Quitar</div>
-      </a>
-    </div>
-
-    <h2 id="lo-mas">Lo que más se pregunta</h2>
-    <div class="tabla-caja">
-      <table>
-        <thead><tr><th>Quiero…</th><th>Está en</th></tr></thead>
-        <tbody>
-          <tr><td>Entrar con mi cuenta de Google o Apple</td>
-              <td><a href="empezar.html#apple-google">Empezar · Entrar con Google o Apple</a></td></tr>
-          <tr><td>Recuperar mi contraseña</td>
-              <td><a href="empezar.html#olvido">Empezar · ¿Has olvidado la contraseña?</a></td></tr>
-          <tr><td>Usar Bulx en el iPhone o el iPad</td>
-              <td><a href="empezar.html#app">Empezar · La app de iPhone y iPad</a></td></tr>
-          <tr><td>Escribir a un compañero o pasarle un presupuesto</td>
-              <td><a href="empezar.html#chat">Empezar · El chat</a></td></tr>
-          <tr><td>Reservar una Vito o un espacio</td>
-              <td><a href="flota.html#calendario-produccion">Flota · El calendario de producción</a></td></tr>
-          <tr><td>Dar un coche a un rodaje</td>
-              <td><a href="flota.html#calendario">Flota · El calendario</a></td></tr>
-          <tr><td>Que ese coche salga en el proyecto</td>
-              <td><a href="proyectos.html#flota">Proyectos · La flota del proyecto</a></td></tr>
-          <tr><td>Sacar el presupuesto del material de un rodaje</td>
-              <td><a href="proyectos.html#finanzas">Proyectos · Finanzas</a></td></tr>
-          <tr><td>Hacer un presupuesto</td>
-              <td><a href="presupuestos.html#crear">Presupuestos · Montar uno</a></td></tr>
-          <tr><td>Mandárselo al cliente</td>
-              <td><a href="presupuestos.html#enviar">Presupuestos · Mandarlo al cliente</a></td></tr>
-          <tr><td>Apuntar que el cliente lo ha aceptado</td>
-              <td><a href="presupuestos.html#aceptar">Presupuestos · Cuando el cliente dice que sí</a></td></tr>
-          <tr><td>Facturar un presupuesto aceptado</td>
-              <td><a href="presupuestos.html#factura">Presupuestos · Y la factura</a></td></tr>
-          <tr><td>Hacer el cierre de mi departamento después del rodaje</td>
-              <td><a href="cuentas.html#te-toca">Cuentas · Te toca el cierre</a></td></tr>
-          <tr><td>Elegir quién cierra cada departamento</td>
-              <td><a href="cuentas.html#quien-cierra">Cuentas · Quién cierra cada departamento</a></td></tr>
-          <tr><td>Saber qué ha dejado un rodaje o el material</td>
-              <td><a href="cuentas.html#economia">Cuentas · Economía</a></td></tr>
-          <tr><td>Pedir ayuda a IT</td>
-              <td><a href="soporte.html#pedir-ayuda">Soporte IT · Pedir ayuda</a></td></tr>
-          <tr><td>Apuntar la ITV de un vehículo</td>
-              <td><a href="flota.html#itv">Flota · ITV y seguro</a></td></tr>
-          <tr><td>Saber quién tiene un portátil</td>
-              <td><a href="tecnologia.html#it-stock">Tecnología · IT Stock</a></td></tr>
-          <tr><td>Imprimir etiquetas con QR</td>
-              <td><a href="material.html#fichas-qr">Material · Fichas QR</a></td></tr>
-          <tr><td>Dar acceso a alguien nuevo</td>
-              <td><a href="personas.html#alta">Personas · Dar de alta a alguien</a></td></tr>
-          <tr><td>Cambiar quién ve los precios</td>
-              <td><a href="personas.html#capacidades">Personas · Capacidades</a></td></tr>
-          <tr><td>Avisar de algo a toda la casa</td>
-              <td><a href="sistema.html#anuncios">Ajustes · Anuncios</a></td></tr>
-          <tr><td>Preguntarle a Claude por mis rodajes</td>
-              <td><a href="claude.html#conectar">Bulx en Claude · Conectar tu cuenta</a></td></tr>
-          <tr><td>Poner la pantalla de la oficina</td>
-              <td><a href="sistema.html#pantalla">Ajustes · Pantallas de oficina</a></td></tr>
-          <tr><td>Saber quién ha borrado algo</td>
-              <td><a href="sistema.html#actividad">Ajustes · Registro de actividad</a></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="nota">
-      <span class="nota-tit">Si algo no cuadra con lo que ves</span>
-      <p>
-        Bulx se toca a menudo y este manual va detrás. Si una pantalla no se parece a
-        lo que aquí se cuenta, gana la pantalla: dilo y se corrige el manual.
-      </p>
-    </div>
-
-    <div class="pie">
-      <span>Bulx · manuales</span>
-      <a href="../index.html">Volver a la web</a>
-      <a href="empezar.html">Empezar</a>
-    </div>
-
-  </main>
-</div>
-
+<script>window.VIDEOS_MANUALES = [{"id": "presentacion", "titulo": "Qué es Bulx", "area": "Presentación", "dura": "0:46", "guia": "empezar.html", "guiaNombre": "Empezar"}, {"id": "salida-de-un-vehiculo", "titulo": "Apuntar la salida de un vehículo", "area": "Vehículos", "dura": "1:03", "guia": "flota.html#salidas", "guiaNombre": "Flota · Salidas y revisiones"}, {"id": "material-a-mano-o-con-excel", "titulo": "Meter tu material, a mano o con Excel", "area": "Material", "dura": "0:57", "guia": "material.html#importar", "guiaNombre": "Material · Importar desde Excel"}, {"id": "dar-de-alta-una-incidencia", "titulo": "Dar de alta una incidencia", "area": "Soporte IT", "dura": "1:03", "guia": "soporte.html#pedir-ayuda", "guiaNombre": "Soporte IT · Pedir ayuda"}, {"id": "codigos-qr", "titulo": "Etiquetar y escanear con QR", "area": "Códigos QR", "dura": "1:09", "guia": "material.html#fichas-qr", "guiaNombre": "Material · Las etiquetas QR"}];</script>
 <script src="buscar.js"></script>
 <script src="manual.js"></script>
+<script src="portada.js"></script>
 </body>
 </html>

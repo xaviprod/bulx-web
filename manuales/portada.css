@@ -1,0 +1,176 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   Bulx · manuales — la portada (30/12/2026)
+
+   Solo la usa index.html, encima de estilo.css (de ahí salen los colores, la
+   barra, el buscador y el modo noche). En la primera pantalla están los cinco
+   vídeos: la presentación, en negro y a lo ancho, y los cuatro tutoriales.
+   Debajo, las guías por escrito y lo que más se busca, sin cajas.
+   ═══════════════════════════════════════════════════════════════════════════ */
+.portada { width: min(1240px, calc(100% - 32px)); margin: 20px auto 0; }
+.portada section { scroll-margin-top: 96px; }
+.portada section + section { margin-top: 120px; }
+.portada h2 {
+  display: block; margin: 0 0 36px; padding: 0; border: 0;
+  font-size: clamp(34px, 4.4vw, 56px); letter-spacing: -0.045em; line-height: 1;
+}
+.portada h2::before { content: none; }
+.gris { color: var(--tinta-3); opacity: .75; }
+
+/* ── La presentación ────────────────────────────────────────────────────── */
+/* El mismo negro del vídeo: así el vídeo no tiene borde y la tarjeta entera parece la pantalla. */
+.estreno {
+  position: relative; display: grid; grid-template-columns: minmax(0, 41fr) minmax(0, 59fr); align-items: center;
+  min-height: 424px; overflow: hidden; color: #FBFBFB; text-decoration: none;
+  background: #111110; border-radius: var(--r-l); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07), 0 40px 80px -48px rgba(29, 31, 28, .7);
+}
+.estreno-texto { position: relative; z-index: 1; padding: 40px 0 40px 52px; }
+.estreno h1 { color: inherit; font-size: clamp(44px, 5vw, 66px); letter-spacing: -0.05em; line-height: .96; }
+.estreno h1 em { display: block; white-space: nowrap; font-weight: inherit; color: var(--amarillo); background: none; }
+.estreno-sub { display: block; margin-top: 20px; max-width: 34ch; font-size: 18.5px; line-height: 1.45; text-wrap: balance; color: rgba(251, 251, 251, .68); }
+.estreno-boton {
+  display: inline-flex; align-items: center; gap: 10px; height: 54px; margin-top: 30px; padding: 0 24px 0 20px;
+  font-size: 16px; font-weight: 700; letter-spacing: -0.01em; color: #1D1F1C; background: var(--amarillo); border-radius: 999px;
+  transition: transform .25s var(--muelle), background .2s;
+}
+.estreno-boton svg { width: 20px; height: 20px; }
+.estreno-boton i { font-style: normal; font-weight: 600; font-variant-numeric: tabular-nums; opacity: .6; }
+.estreno:hover .estreno-boton { transform: translateY(-2px); background: #FFD24F; }
+.estreno-foto {
+  position: relative; display: block; aspect-ratio: 16 / 9; margin-right: 12px;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 4.5%, #000 96%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent); -webkit-mask-composite: source-in;
+  mask: linear-gradient(90deg, transparent, #000 4.5%, #000 96%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent); mask-composite: intersect;
+}
+.estreno-foto img, .estreno-foto video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.estreno-foto video { opacity: 0; transition: opacity .6s; }
+.estreno-foto video.va { opacity: 1; }
+
+/* ── Los cuatro tutoriales ──────────────────────────────────────────────── */
+.tutoriales { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin: 24px 0 0; padding: 0; }
+.tutoriales li { margin: 0; }
+.tutorial { display: block; color: var(--tinta); text-decoration: none; }
+.tutorial-foto {
+  position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; margin-bottom: 14px; background: #111110; border-radius: 18px;
+  transition: transform .35s var(--muelle), box-shadow .3s; box-shadow: 0 18px 36px -26px rgba(29, 31, 28, .6);
+}
+.tutorial-foto::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tinta) 12%, transparent); }
+.tutorial-foto img, .tutorial-foto video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.tutorial-foto video { opacity: 0; transition: opacity .3s; }
+.tutorial-foto video.va { opacity: 1; }
+.tutorial-play {
+  position: absolute; z-index: 1; left: 10px; top: 10px; display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 12px 0 9px;
+  font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; color: #1D1F1C; background: #FFF; border-radius: 999px;
+  box-shadow: 0 0 0 1px rgba(29, 31, 28, .08), 0 6px 16px -6px rgba(0, 0, 0, .5); transition: background .2s;
+}
+.tutorial-play svg { width: 14px; height: 14px; }
+.tutorial:hover .tutorial-foto { transform: translateY(-4px); box-shadow: 0 30px 44px -26px rgba(29, 31, 28, .7); }
+.tutorial:hover .tutorial-play { background: var(--amarillo); }
+.tutorial:focus-visible, .estreno:focus-visible { outline-offset: 5px; border-radius: 22px; }
+.tutorial-area { display: block; font-size: 13px; font-weight: 600; color: var(--tinta-3); }
+.tutorial b { display: block; margin-top: 2px; font-size: 18.5px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.18; text-wrap: balance; }
+.tutorial-sub { display: block; margin-top: 6px; font-size: 14.5px; line-height: 1.45; color: var(--tinta-2); text-wrap: pretty; }
+
+/* ── Las guías ──────────────────────────────────────────────────────────── */
+.guias { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 56px; align-items: stretch; }
+.primer-dia { display: flex; flex-direction: column; padding: 32px; color: var(--tinta); text-decoration: none; background: var(--hoja); border-radius: var(--r-l); box-shadow: var(--sombra); transition: transform .3s var(--muelle); }
+.primer-dia:hover { transform: translateY(-3px); }
+.primer-dia-et { font-size: 14px; font-weight: 700; color: var(--tinta-3); }
+.primer-dia b { margin: 6px 0 14px; font-size: 44px; font-weight: 900; letter-spacing: -0.05em; line-height: 1; }
+.primer-dia-txt { font-size: 16.5px; line-height: 1.5; color: var(--tinta-2); text-wrap: pretty; }
+.primer-dia-dir { margin: 20px 0 28px; font-size: 14px; color: var(--tinta-3); }
+.primer-dia-dir code { display: block; width: fit-content; margin-top: 7px; padding: 10px 13px; font-size: 14px; color: var(--tinta); border-radius: 11px; }
+.primer-dia-ir { margin-top: auto; font-size: 15.5px; font-weight: 700; }
+.primer-dia-ir::after, .guias-lista a::after { content: '→'; display: inline-block; transition: transform .25s var(--muelle); }
+.primer-dia-ir::after { margin-left: 7px; }
+.primer-dia:hover .primer-dia-ir::after, .guias-lista a:hover::after { transform: translateX(5px); }
+.guias-lista { list-style: none; display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; grid-auto-rows: 1fr; margin: 0; padding: 0; }
+.guias-lista li { margin: 0; border-top: 1px solid var(--raya); }
+.guias-lista a { position: relative; display: grid; grid-template-columns: 34px minmax(0, 1fr) 20px; align-content: center; align-items: baseline; height: 100%; min-height: 84px; padding: 14px 0; color: var(--tinta); text-decoration: none; }
+.guia-num { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--tinta-3); }
+.guias-lista b { font-size: 21px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.15; }
+.guias-lista b { width: fit-content; background: linear-gradient(var(--amarillo), var(--amarillo)) 0 100% / 0 3px no-repeat; transition: background-size .3s; }
+.guias-lista a:hover b { background-size: 100% 3px; }
+.guia-sub { grid-column: 2; grid-row: 2; margin-top: 4px; font-size: 14.5px; line-height: 1.4; color: var(--tinta-2); }
+.guias-lista a::after { grid-column: 3; grid-row: 1; color: var(--tinta-3); }
+
+/* ── Lo que más se busca ────────────────────────────────────────────────── */
+.quiero { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 56px; }
+.quiero h3 { margin: 0 0 8px; padding-bottom: 12px; font-size: 20px; border-bottom: 2px solid var(--tinta); }
+.quiero ul { list-style: none; margin: 0; padding: 0; }
+.quiero li { margin: 0; border-bottom: 1px solid var(--raya); }
+.quiero a { display: block; padding: 11px 0; font-size: 16px; font-weight: 500; line-height: 1.35; color: var(--tinta-2); text-decoration: none; }
+.quiero a:hover { color: var(--tinta); text-decoration: underline; text-decoration-color: var(--amarillo); text-decoration-thickness: 3px; }
+
+.portada-pie { display: grid; grid-template-columns: 1fr 1fr auto; gap: 24px 56px; margin: 110px 0 0; padding: 28px 0 56px; font-size: 14.5px; line-height: 1.55; color: var(--tinta-2); border-top: 1px solid var(--raya); }
+.portada-pie p { margin: 0; max-width: 46ch; }
+.portada-pie b { color: var(--tinta); }
+
+/* ── El cine: el vídeo en grande ────────────────────────────────────────── */
+.cine {
+  --alto: min(calc(100vh - 210px), calc((100vw - 64px) * 9 / 16), 675px);
+  width: calc(var(--alto) * 16 / 9); max-width: none; max-height: none; margin: auto; padding: 0; overflow: visible; color: #FBFBFB; background: none; border: 0;
+}
+.cine::backdrop { background: rgba(10, 11, 10, .9); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+.cine[open] { animation: cine-entra .35s var(--muelle); }
+@keyframes cine-entra { from { transform: scale(.96); } }
+.cine-pantalla { height: var(--alto); overflow: hidden; background: #111110; border-radius: 20px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .1); }
+.cine video { display: block; width: 100%; height: 100%; }
+.cine-cerrar { position: fixed; top: 18px; right: 18px; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; color: #fff; background: rgba(255, 255, 255, .12); border: 0; border-radius: 999px; cursor: pointer; }
+.cine-cerrar:hover { background: rgba(255, 255, 255, .22); }
+.cine-cerrar svg { width: 20px; height: 20px; }
+.cine-pie { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 20px; }
+.cine-texto { min-width: 0; }
+.cine h2 { display: block; margin: 0 0 6px; padding: 0; border: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.12; color: inherit; }
+.cine h2::before { content: none; }
+.cine-guia { font-size: 15px; font-weight: 600; color: rgba(251, 251, 251, .75); }
+.cine-guia:hover { color: #fff; text-decoration-color: currentColor; }
+.cine-tira { flex: none; display: flex; gap: 8px; }
+.cine-tira button { position: relative; width: 96px; aspect-ratio: 16 / 9; padding: 0; overflow: hidden; background: #222; border: 0; border-radius: 9px; opacity: .55; cursor: pointer; transition: opacity .2s; }
+.cine-tira img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cine-tira button:hover { opacity: 1; }
+.cine-tira button.aqui { opacity: 1; box-shadow: 0 0 0 2px #111, 0 0 0 4px var(--amarillo); }
+.cine-tira button.sigue { opacity: 1; animation: cine-sigue 1.1s ease-in-out 3; }
+@keyframes cine-sigue { 50% { transform: translateY(-5px); } }
+.con-cine { overflow: hidden; }
+
+@media (max-width: 1080px) {
+  .tutoriales { grid-template-columns: 1fr 1fr; gap: 28px 20px; }
+  .guias { grid-template-columns: 1fr; gap: 28px; }
+  .quiero { grid-template-columns: 1fr 1fr; }
+  .estreno-texto { padding-left: 36px; }
+}
+@media (max-width: 760px) {
+  .portada { margin-top: 14px; }
+  .portada section + section { margin-top: 84px; }
+  .portada h2 { margin-bottom: 26px; }
+  .estreno { display: flex; flex-direction: column-reverse; align-items: stretch; min-height: 0; border-radius: 26px; }
+  .estreno-texto { padding: 6px 24px 28px; }
+  .estreno h1 { font-size: clamp(36px, 11.6vw, 60px); }
+  .estreno-sub { margin-top: 12px; font-size: 17px; }
+  .estreno-boton { margin-top: 22px; }
+  .estreno-foto { margin: 8px 4px 0; }
+  .guias-lista { grid-template-columns: 1fr; }
+  .guias-lista a { min-height: 76px; }
+  .portada-pie { grid-template-columns: 1fr; margin-top: 80px; }
+  .cine { --alto: min(calc(100vh - 210px), calc((100vw - 20px) * 9 / 16)); }
+  .cine-pantalla { border-radius: 14px; }
+  .cine-pie { flex-direction: column; align-items: stretch; gap: 20px; padding: 0 6px; }
+  .cine-tira button { flex: 1 1 0; width: 0; }
+}
+/* Los tutoriales, en el móvil: la foto a la izquierda y el texto al lado, para verlos los cuatro sin bajar tanto. */
+@media (max-width: 560px) {
+  .tutoriales { grid-template-columns: 1fr; gap: 20px; }
+  .tutorial { display: grid; grid-template-columns: 44% minmax(0, 1fr); column-gap: 14px; align-items: center; grid-template-rows: 1fr auto auto 1fr; }
+  .tutorial-foto { grid-row: 1 / -1; margin: 0; border-radius: 14px; }
+  .tutorial-play { left: 6px; top: 6px; height: 21px; padding: 0 7px 0 5px; gap: 3px; font-size: 11px; }
+  .tutorial-play svg { width: 11px; height: 11px; }
+  .tutorial-area { grid-row: 2; }
+  .tutorial b { grid-row: 3; font-size: 17px; }
+  .tutorial-sub { display: none; }
+  .quiero { grid-template-columns: 1fr; gap: 36px; }
+  .primer-dia { padding: 26px 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cine[open], .cine-tira button.sigue { animation: none; }
+  .tutorial-foto, .estreno-boton, .primer-dia { transition: none; }
+}
+@media print { .estreno, .tutoriales, .cine { display: none; } }

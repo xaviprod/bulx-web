@@ -24,6 +24,9 @@ for f in sorted(os.listdir(AQUI)):
         s = io.open(os.path.join(AQUI, f), encoding='utf-8').read()
         anclas[f] = set(re.findall(r'id="([a-z0-9-]+)"', s))
 
+# Los vídeos de la portada: «#video-<carpeta>» lo abre portada.js, no es un id de la página.
+anclas['index.html'] |= {'video-' + d for d in os.listdir(os.path.join(AQUI, 'video')) if os.path.isdir(os.path.join(AQUI, 'video', d))}
+
 roto = 0
 
 print('\n  Enlaces entre manuales')

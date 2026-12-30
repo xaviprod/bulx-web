@@ -78,12 +78,21 @@ CLAVES = {
  'presupuestos.html#enviar': 'mandar correo email cliente destinatario envío enviar presupuesto factura',
 }
 
+# Los vídeos de la portada: salen en el buscador y se abren ahí mismo (portada.js).
+VIDEOS = [
+ ('presentacion','Qué es Bulx','Todo el rodaje en un solo sitio, en 46 segundos.','video presentación qué es bulx resumen'),
+ ('salida-de-un-vehiculo','Apuntar la salida de un vehículo','Elegirlo, las siete fotos, los kilómetros y en marcha.','video tutorial salida vehículo coche furgoneta fotos llevar'),
+ ('material-a-mano-o-con-excel','Meter tu material, a mano o con Excel','Pieza a pieza o el inventario entero de una vez.','video tutorial material excel importar añadir inventario'),
+ ('dar-de-alta-una-incidencia','Dar de alta una incidencia','Contar qué te pasa y ver cómo va, con cuenta o sin ella.','video tutorial incidencia ayuda it soporte'),
+ ('codigos-qr','Etiquetar y escanear con QR','Imprimir la etiqueta, pegarla y apuntar salidas y vueltas.','video tutorial qr código etiqueta escanear imprimir'),
+]
+
 def limpiar(t):
     t = re.sub(r'<[^>]+>', ' ', t)
     t = t.replace('&nbsp;', ' ').replace('&amp;', '&').replace('&rarr;', '→')
     return re.sub(r'\s+', ' ', t).strip()
 
-entradas = []
+entradas = [{'donde': 'Vídeo', 'titulo': t, 'texto': d, 'url': 'index.html#video-' + i, 'claves': c.split()} for i, t, d, c in VIDEOS]
 for archivo, donde in PAGS:
     s = io.open(archivo, encoding='utf-8').read()
     cuerpo = s[s.index('<main class="texto">'):]

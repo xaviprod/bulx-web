@@ -7,7 +7,7 @@
 
      1. El tema (claro / oscuro / el del sistema).
      2. Marcar en el índice el apartado que se está leyendo.
-     3. El buscador de la portada.
+     3. El buscador de la barra.
 
    Sin librerías, sin compilar. Un archivo que se puede leer de arriba abajo.
    ═══════════════════════════════════════════════════════════════════════════ */
@@ -133,15 +133,32 @@
   });
 
   /* ── EL BUSCADOR ──────────────────────────────────────────────────────────
-     Solo en la portada, y solo si hay índice de búsqueda cargado.
+     En la barra, en todas las páginas (30/12/2026: antes, solo en la portada).
 
      Se busca sin acentos y sin distinguir mayúsculas, porque nadie escribe
      "revisión" con tilde cuando tiene prisa. Y se busca también en las
      palabras sueltas de cada entrada: quien no sabe cómo se llama una pantalla
      escribe lo que quiere hacer ("dar de alta un coche"), no su nombre. */
-  const caja = document.getElementById('q');
-  const salida = document.getElementById('resultados');
-  if (caja && salida && Array.isArray(window.INDICE_MANUALES)) {
+  let caja = document.getElementById('q');
+  let salida = document.getElementById('resultados');
+  /* La portada lo trae escrito. En las guías se añade aquí, y su índice no se
+     baja hasta que alguien toca el buscador. */
+  const derecha = document.querySelector('.barra-der');
+  if (!caja && derecha) {
+    const b = document.createElement('div');
+    b.className = 'buscador';
+    b.innerHTML = '<input id="q" type="search" autocomplete="off" aria-label="Buscar en los manuales" placeholder="¿Qué quieres hacer?"><div id="resultados"></div>';
+    derecha.prepend(b);
+    caja = b.querySelector('input'); salida = b.querySelector('div');
+    caja.addEventListener('focus', () => {
+      const s = document.createElement('script');
+      s.src = 'buscar.js'; s.onload = montarBuscador;
+      document.body.appendChild(s);
+    }, { once: true });
+  } else montarBuscador();
+
+  function montarBuscador() {
+    if (!caja || !salida || !Array.isArray(window.INDICE_MANUALES)) return;
     const pelar = t => String(t || '').toLowerCase()
       .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
@@ -154,7 +171,7 @@
       if (!q) { salida.innerHTML = ''; return; }
       if (!lista.length) {
         salida.innerHTML = '<div class="r-nada">Nada con eso. Prueba con una palabra menos, ' +
-          'o mira el índice de abajo.</div>';
+          'o mira la lista de guías.</div>';
         return;
       }
       salida.innerHTML = lista.slice(0, 8).map(e =>
@@ -247,14 +264,35 @@
     caja.addEventListener('keydown', e => {
       if (e.key !== 'Enter') return;
       const primero = salida.querySelector('a');
-      if (primero) { e.preventDefault(); location.href = primero.href; }
+      if (primero) { e.preventDefault(); primero.click(); }
     });
+
+    /* Las flechas recorren los resultados, Escape los quita y tocar fuera los
+       esconde; al volver a la caja, ahí siguen. */
+    const zona = caja.closest('.buscador');
+    zona.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { caja.value = ''; ultimo = ''; pintar([], ''); caja.focus(); return; }
+      if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+      const todos = [caja, ...salida.querySelectorAll('a')];
+      const i = todos.indexOf(document.activeElement) + (e.key === 'ArrowDown' ? 1 : -1);
+      if (todos[i]) { e.preventDefault(); todos[i].focus(); }
+    });
+    document.addEventListener('click', e => { salida.hidden = !zona.contains(e.target) || !!e.target.closest('#resultados a'); });
+    caja.addEventListener('focus', () => { salida.hidden = false; });
+    caja.addEventListener('input', () => { salida.hidden = false; });
 
     /* Con `?q=algo` en la dirección se busca al entrar. Así la aplicación puede
        mandar a alguien al manual con la búsqueda ya hecha. */
     const desdeUrl = new URLSearchParams(location.search).get('q');
-    if (desdeUrl) { caja.value = desdeUrl; caja.dispatchEvent(new Event('input')); }
+    if (desdeUrl) caja.value = desdeUrl;
+    if (caja.value) caja.dispatchEvent(new Event('input'));
   }
+
+  /* La barra «/» lleva al buscador desde cualquier sitio. */
+  document.addEventListener('keydown', e => {
+    if (e.key !== '/' || !caja || e.metaKey || e.ctrlKey || /^(INPUT|TEXTAREA|VIDEO)$/.test(e.target.tagName)) return;
+    e.preventDefault(); caja.focus();
+  });
 })();
 
 /* Contar la visita (19/12/2026), para el portal privado de Bulx. Sin cookies
