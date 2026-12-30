@@ -103,7 +103,7 @@
 /* ── En el móvil ──────────────────────────────────────────────────────── */
 @media (max-width: 1000px) {
   .nav-menu { width: min(560px, calc(100vw - 32px)); }
-  .pagina-hero .hero-tarjeta { grid-template-columns: 1fr; padding: 48px 32px; min-height: 0; }
+  .pagina-hero .hero-tarjeta { grid-template-columns: minmax(0, 1fr); padding: 48px 32px; min-height: 0; }
   .hero-mock { justify-self: stretch; max-width: none; transform: none; }
   .rejilla-bloques { grid-template-columns: 1fr 1fr; }
   .rejilla-bloques .bloque, .rejilla-bloques .bloque:first-child, .rejilla-bloques .bloque:nth-child(4) { grid-column: span 1; }

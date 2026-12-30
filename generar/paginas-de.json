@@ -64,7 +64,7 @@
    "faq": [
     [
      "Eignet sich Bulx für die Vermietung von Equipment an Dritte?",
-     "Ja. Jeder Artikel hat einen Preis pro Tag, Angebote werden aus dem Katalog zusammengestellt, und das Equipment ist für die angenommenen Termine reserviert."
+     "Ja. Jeder Artikel hat einen Preis pro Tag, Angebote werden aus dem Katalog zusammengestellt, und Bulx warnt, wenn ein anderer Dreh an diesen Tagen dasselbe braucht."
     ],
     [
      "Wird ein Barcodescanner benötigt?",
@@ -155,18 +155,18 @@
   "presupuestos": {
    "nombre": "Angebote",
    "titulo": "Mietangebote für Filmequipment und Fahrzeuge",
-   "desc": "Mietangebote aus dem Katalog: Versionen, Versand per Link, Online-Annahme durch den Kunden und automatische Reservierung des Equipments.",
+   "desc": "Mietangebote aus dem Katalog: Rabatte, Versionen, PDF im Firmendesign und ein Nachweis, wer wann angenommen hat.",
    "eyebrow": "Angebote",
-   "h1": "Angebote aus dem Katalog, <em>online angenommen.</em>",
-   "sub": "Das Angebot wird aus dem Equipment und den Fahrzeugen des Katalogs zusammengestellt, nach Tagen und nach Abteilung. Der Kunde erhält es als Link; nimmt er an, ist das Equipment für diese Termine reserviert. Jede Änderung erzeugt eine Version.",
+   "h1": "Angebote aus dem Katalog, <em>bereit zum Versand.</em>",
+   "sub": "Das Angebot wird aus dem Equipment und den Fahrzeugen des Katalogs zusammengestellt, nach Tagen und nach Abteilung. Es wird als PDF heruntergeladen und aus Ihrem eigenen E-Mail-Programm verschickt. Nimmt der Kunde an, halten Sie fest, wer, wann und wie. Wünscht er Änderungen, erstellen Sie eine neue Version.",
    "cifras": [
     [
      "Versionen",
-     "jede Änderung wird mit Datum gespeichert"
+     "die vorherige bleibt unverändert"
     ],
     [
-     "1 Link",
-     "pro Angebot, ohne Konto für den Kunden"
+     "PDF",
+     "mit einem Klick, im Firmendesign"
     ],
     [
      "Netto",
@@ -179,16 +179,16 @@
      "Artikel und Tage werden ausgewählt; der Preis pro Tag und die Summen werden berechnet. Nach Abteilungen oder Teilprojekten, mit Rabatten, und mit oder ohne Mehrwertsteuer, je nach Einstellung des Unternehmens."
     ],
     [
-     "Versand per Link",
-     "Der Kunde öffnet das Angebot im Browser, im Design des Unternehmens, und kann es annehmen, Änderungen wünschen oder kommentieren. Es wird erfasst, wann er es geöffnet hat."
+     "Ein PDF, das sich prüfen lässt",
+     "Das Angebot wird als PDF heruntergeladen und aus Ihrem eigenen E-Mail-Programm verschickt. Es trägt einen QR-Code: Wer ihn scannt, sieht, ob es echt ist, wer es ausgestellt hat, den Betrag und ob es noch gilt."
     ],
     [
      "Nachverfolgung",
-     "Jedes Angebot zeigt seinen Stand: Entwurf, versendet, angenommen oder abgelehnt. In der Liste ist zu sehen, welche noch unbeantwortet sind und seit wann."
+     "Jedes Angebot zeigt seinen Stand: noch nicht angenommen, angenommen oder abgelehnt. Die Liste zeigt zuerst, was auf den Kunden wartet."
     ],
     [
      "Versionen und Annahme",
-     "Jede Änderung erzeugt eine neue Version. Die angenommene Version wird mit Datum festgeschrieben, und Equipment und Fahrzeuge werden für den Projektzeitraum reserviert."
+     "Wünscht der Kunde Änderungen, erstellen Sie eine neue Version und vergleichen beide. Bei der Annahme halten Sie fest, wer, wann und wie, und das Angebot ist gesperrt."
     ],
     [
      "Kundendatenblatt",
@@ -196,7 +196,7 @@
     ],
     [
      "Dokumente im Firmendesign",
-     "Das Angebot wird als PDF und als Word-Datei exportiert, mit dem Logo, den Steuerdaten und den Konditionen, die einmalig in den Einstellungen hinterlegt werden."
+     "Das Angebot wird als PDF erstellt, mit dem Logo, den Steuerdaten und den Konditionen, die einmalig in den Einstellungen hinterlegt werden."
     ]
    ],
    "pasos": [
@@ -205,22 +205,22 @@
      "Aus dem Katalog, mit den bereits festgelegten Tagespreisen."
     ],
     [
-     "Link senden",
-     "Per E-Mail, aus Bulx, mit der Firmensignatur."
+     "PDF herunterladen",
+     "Im Firmendesign. Sie schicken es dem Kunden wie gewohnt per E-Mail."
     ],
     [
-     "Annahme",
-     "Der Kunde nimmt online an, und das Equipment ist für diesen Zeitraum reserviert."
+     "Annahme festhalten",
+     "Wer annimmt, wann und wie: per E-Mail, am Telefon oder mit dem unterschriebenen PDF."
     ]
    ],
    "faq": [
     [
      "Stellt Bulx Rechnungen aus?",
-     "Nein. Bulx verwaltet das Angebot bis zur Annahme; die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt. Das Angebot wird als verbucht markiert, damit die Finanzübersicht stimmt."
+     "Nein. Bulx verwaltet das Angebot bis zur Annahme; die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt. Angenommene Angebote zählen automatisch in den Finanzen."
     ],
     [
-     "Braucht der Kunde ein Konto?",
-     "Nein. Der Link öffnet sich ohne Registrierung. Er hat ein Ablaufdatum und lässt sich widerrufen."
+     "Verschickt Bulx das Angebot an den Kunden?",
+     "Nein. Es wird als PDF heruntergeladen und aus Ihrem eigenen E-Mail-Programm verschickt. Der Kunde braucht kein Konto: Er antwortet wie gewohnt, und Ihre Firma hält die Annahme in Bulx fest."
     ],
     [
      "Lassen sich Angebote nach Abteilungen aufschlüsseln?",
@@ -332,7 +332,7 @@
     ],
     [
      "Stunden und In-house-Tage",
-     "Jede Person erfasst ihre Arbeitszeit und ihre Drehtage. Die Geschäftsführung sieht die Kosten jedes Projekts in Stunden der Belegschaft und vergleicht sie mit dem abgerechneten Betrag."
+     "Jede Person erfasst ihre Arbeitszeit und ihre Drehtage. Die Geschäftsführung sieht die Kosten jedes Projekts in Stunden der Belegschaft und vergleicht sie mit dem angenommenen Betrag."
     ],
     [
      "Interner Chat",
@@ -383,10 +383,10 @@
   "economia": {
    "nombre": "Finanzen",
    "titulo": "Finanzberichte für Filmproduktionen: Excel, Power BI",
-   "desc": "Angebotene, angenommene und verbuchte Beträge nach Projekt, Kunde und Monat. Excel-Bericht mit Diagrammen und Live-Datenanbindung für Power BI.",
+   "desc": "Angebotene und angenommene Beträge nach Projekt, Kunde und Monat. Excel-Bericht mit Diagrammen und Live-Datenanbindung für Power BI.",
    "eyebrow": "Finanzen",
-   "h1": "Was angeboten, was angenommen <em>und was abgerechnet wurde.</em>",
-   "sub": "Der Status aller Angebote (gesendet, angenommen, verbucht) mit ihren Beträgen, nach Projekt, nach Kunde und nach Monat. Dieselben Daten lassen sich nach Excel exportieren oder live aus Power BI abfragen.",
+   "h1": "Was angeboten <em>und was angenommen wurde.</em>",
+   "sub": "Der Status aller Angebote (nicht angenommen, angenommen, abgelehnt) mit ihren Nettobeträgen, nach Projekt, nach Kunde und nach Monat. Dieselben Daten lassen sich nach Excel exportieren oder live aus Power BI abfragen.",
    "cifras": [
     [
      "Nach Monat",
@@ -404,7 +404,7 @@
    "bloques": [
     [
      "Status der Angebote",
-     "Entwürfe, gesendete, angenommene und verbuchte Angebote, mit Beträgen und Alter. Was sich in diesem Monat bewegt hat und was seit Längerem unbeantwortet ist."
+     "Nicht angenommene, angenommene und abgelehnte Angebote, mit Beträgen und Alter. Was sich in diesem Monat bewegt hat und was seit Längerem unbeantwortet ist."
     ],
     [
      "Nach Projekt und nach Kunde",
@@ -420,7 +420,7 @@
     ],
     [
      "In-house-Kosten",
-     "Was ein Projekt in Stunden der Belegschaft kostet, gegenüber dem abgerechneten Betrag, nach Funktion, nach Abteilung und nach Projekt, mit einstellbaren Sätzen."
+     "Was ein Projekt in Stunden der Belegschaft kostet, gegenüber dem angenommenen Betrag, nach Funktion, nach Abteilung und nach Projekt, mit einstellbaren Sätzen."
     ],
     [
      "Eingeschränkter Zugriff",
@@ -433,8 +433,8 @@
      "Die Finanzdaten ergeben sich aus den Angeboten; sie werden nicht gesondert eingegeben."
     ],
     [
-     "Verbuchtes markieren",
-     "Sobald die Rechnung im Buchhaltungsprogramm gestellt ist, wird das Angebot als verbucht markiert."
+     "Annahme festhalten",
+     "Ab diesem Moment zählt das Angebot in den Finanzen, ohne weiteren Schritt."
     ],
     [
      "Abrufen",
@@ -444,7 +444,7 @@
    "faq": [
     [
      "Gibt es eine Anbindung an das Buchhaltungsprogramm?",
-     "Nicht direkt. Bulx stellt keine Rechnungen aus; die Angebote werden als verbucht markiert, und die Daten werden nach Excel exportiert oder aus Power BI gelesen."
+     "Nicht direkt. Bulx stellt keine Rechnungen aus; die Rechnung stellen Sie mit Ihrem gewohnten Programm, und die Daten werden nach Excel exportiert oder aus Power BI gelesen."
     ],
     [
      "Welche Daten stehen in Power BI zur Verfügung?",
@@ -535,7 +535,7 @@
   "seguridad": {
    "nombre": "Sicherheit",
    "titulo": "Sicherheit und Datenschutz bei Bulx",
-   "desc": "Zwei-Faktor-Prüfung, Berechtigungen nach Bereich und Stufe, unveränderliches Aktivitätsprotokoll, Server in Frankfurt und externe Links mit Ablaufdatum.",
+   "desc": "Zwei-Faktor-Prüfung, Berechtigungen nach Bereich und Stufe, unveränderliches Aktivitätsprotokoll, Server in Frankfurt, widerrufbare externe Links.",
    "eyebrow": "Sicherheit",
    "h1": "Wer Zugang hat, was er sieht <em>und wo die Daten liegen.</em>",
    "sub": "Die Produktionsdaten gehören der Produktionsfirma. Bulx dokumentiert, wie auf sie zugegriffen wird, wer welchen Teil sehen kann, was geändert wurde und wo sie gespeichert sind.",
@@ -575,8 +575,8 @@
      "Server und Datenbank stehen in Frankfurt (Deutschland), mit Sicherungskopien. Dokumente und Fotos werden auf einem verschlüsselten Datenträger in derselben Region gespeichert."
     ],
     [
-     "Externe Links mit Ablaufdatum",
-     "Was außerhalb des Unternehmens geteilt wird (ein Angebot, ein Kalender), hat ein Ablaufdatum und lässt sich widerrufen. Die öffentlichen Seiten der Etiketten zeigen weder Preise noch Seriennummern."
+     "Externe Links, die sich widerrufen lassen",
+     "Der Kalender, den Sie außerhalb des Unternehmens teilen, öffnet sich über einen eigenen Link, der nur den Kalender zeigt und sich sofort widerrufen lässt. Die öffentlichen Seiten der Etiketten zeigen weder Preise noch Seriennummern."
     ]
    ],
    "pasos": [
@@ -636,7 +636,7 @@
     ],
     [
      "Ein vollständiger Arbeitstag",
-     "Reservierung eines Fahrzeugs, Equipment-Ausgabe über das Etikett, Versand eines Angebots und Annahme aus Sicht des Kunden."
+     "Reservierung eines Fahrzeugs, Equipment-Ausgabe über das Etikett, das Angebot als PDF und seine Annahme."
     ],
     [
      "Preis",
@@ -777,7 +777,7 @@
     ],
     [
      "Mietangebote",
-     "Sie werden aus dem Katalog zusammengestellt, mit Preis pro Tag. Der Kunde nimmt sie online über einen Link an, und das Equipment ist für diese Termine reserviert."
+     "Sie werden aus dem Katalog zusammengestellt, mit Preis pro Tag. Sie werden als PDF im Firmendesign heruntergeladen, und es wird festgehalten, wer wann angenommen hat."
     ],
     [
      "Team und Crew",
@@ -785,7 +785,7 @@
     ],
     [
      "Finanzen",
-     "Angebotene, angenommene und verbuchte Beträge nach Projekt, Kunde und Monat, mit Excel-Bericht und Anbindung für Power BI."
+     "Angebotene und angenommene Beträge nach Projekt, Kunde und Monat, mit Excel-Bericht und Anbindung für Power BI."
     ],
     [
      "IT-Support und IT-Inventar",
@@ -821,7 +821,7 @@
     ],
     [
      "Ersetzt sie das Buchhaltungsprogramm?",
-     "Nein. Bulx verwaltet das Angebot bis zur Annahme; die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt, und das Angebot wird als verbucht markiert."
+     "Nein. Bulx verwaltet das Angebot bis zur Annahme; die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt."
     ],
     [
      "Lässt sich Bulx testen?",
@@ -832,18 +832,18 @@
   "alquiler-material-audiovisual": {
    "nombre": "Equipment-Verleih",
    "titulo": "Verleihsoftware für Filmequipment",
-   "desc": "Verleihsoftware für Filmequipment: Katalog mit Tagespreis, Reservierung nach Terminen, online angenommene Angebote und Ausgabekontrolle per QR-Code.",
+   "desc": "Verleihsoftware für Filmequipment: Katalog mit Tagespreis, Verfügbarkeit nach Terminen, Angebote als PDF und Ausgabekontrolle per QR-Code.",
    "eyebrow": "Verleihsoftware für Filmequipment",
    "h1": "Der Verleih von Filmequipment, <em>vom Angebot bis zur Rückgabe.</em>",
-   "sub": "Für Verleiher und für Produktionsfirmen, die ihr eigenes Equipment vermieten. Jeder Artikel im Katalog hat einen Tagespreis; das Angebot wird aus dem Katalog zusammengestellt und als Link versendet; nimmt der Kunde an, ist das Equipment reserviert; Ausgabe und Rückgabe werden durch Scannen des Etiketts jedes Artikels erfasst.",
+   "sub": "Für Verleiher und für Produktionsfirmen, die ihr eigenes Equipment vermieten. Jeder Artikel im Katalog hat einen Tagespreis; das Angebot wird aus dem Katalog zusammengestellt und als PDF heruntergeladen; Bulx warnt, wenn das Equipment für diese Termine nicht reicht; Ausgabe und Rückgabe werden durch Scannen des Etiketts jedes Artikels erfasst.",
    "cifras": [
     [
      "Pro Tag",
      "Preis jedes Artikels im Katalog"
     ],
     [
-     "1 Link",
-     "pro Angebot, ohne Konto für den Kunden"
+     "PDF",
+     "mit einem Klick, im Firmendesign"
     ],
     [
      "Per QR",
@@ -856,12 +856,12 @@
      "Jeder Artikel und jedes Kit hat einen Preis pro Tag. Das Angebot berechnet die Beträge nach Tagen und nach Abteilung, mit Rabatten, und je nach Einstellung mit oder ohne Mehrwertsteuer."
     ],
     [
-     "Reservierung nach Terminen",
-     "Wird ein Angebot angenommen, sind Equipment und Fahrzeuge für den Projektzeitraum reserviert und können für dieselben Termine keinem anderen Projekt zugewiesen werden."
+     "Verfügbarkeit nach Terminen",
+     "Bulx zählt, was andere Projekte an denselben Tagen brauchen, und warnt, wenn etwas nicht reicht. Fahrzeuge werden in ihrem Kalender reserviert, pro Projekt und tageweise."
     ],
     [
-     "Online-Annahme",
-     "Der Kunde öffnet das Angebot im Browser, im Design des Unternehmens, und nimmt es an oder wünscht Änderungen. Es wird erfasst, wann er es geöffnet und wann er es angenommen hat."
+     "Annahme mit Nachweis",
+     "Sagt der Kunde zu, halten Sie fest, wer annimmt, wann und wie: per E-Mail, am Telefon, mit dem unterschriebenen PDF oder mit einer Bestellung. Danach ist das Angebot gesperrt."
     ],
     [
      "Ausgaben und Rückgaben per QR",
@@ -873,7 +873,7 @@
     ],
     [
      "Dokumente im Firmendesign",
-     "Das Angebot wird als PDF und als Word-Datei exportiert, mit Logo, Steuerdaten und Konditionen, auf Grundlage der mitgelieferten Vorlagen oder einer eigenen."
+     "Das Angebot wird als PDF erstellt, mit Logo, Steuerdaten und Konditionen, auf Grundlage der mitgelieferten Vorlagen oder einer eigenen."
     ]
    ],
    "pasos": [
@@ -883,7 +883,7 @@
     ],
     [
      "Aus dem Katalog anbieten",
-     "Kunde, Termine und Equipment. Das Angebot wird per E-Mail als Link versendet, und jede Änderung erzeugt eine Version."
+     "Kunde, Termine und Equipment. Das Angebot wird als PDF zum Versenden heruntergeladen; bei Änderungen erstellen Sie eine weitere Version."
     ],
     [
      "Mit dem Etikett ausgeben und zurücknehmen",
@@ -897,19 +897,19 @@
     ],
     [
      "Muss sich der Kunde registrieren, um ein Angebot anzunehmen?",
-     "Nein. Er erhält einen Link, der sich im Browser öffnet. Der Link hat ein Ablaufdatum und lässt sich widerrufen."
+     "Nein. Er erhält das PDF per E-Mail und antwortet wie gewohnt. Ihre Firma hält in Bulx fest, wer wann und wie angenommen hat."
     ],
     [
      "Was passiert, wenn der Kunde nicht antwortet?",
-     "Das Angebot bleibt als versendet stehen, und in der Liste ist zu sehen, seit wann. Derselbe Link kann erneut verschickt oder eine neue Version erstellt werden."
+     "Das Angebot bleibt als nicht angenommen stehen und erscheint in der Liste weit oben. Sie können die Gültigkeit verlängern oder eine weitere Version erstellen."
     ],
     [
      "Lassen sich auch Fahrzeuge vermieten?",
-     "Ja. Die Angebote enthalten Equipment und Fahrzeuge, und beides ist mit der Annahme reserviert."
+     "Ja. Die Angebote enthalten Equipment und Fahrzeuge. Das Fahrzeug wird im Fuhrparkkalender reserviert."
     ],
     [
      "Stellt Bulx die Rechnungen für die Vermietung aus?",
-     "Nein. Die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt; in Bulx wird das Angebot als verbucht markiert, damit die Berichte stimmen."
+     "Nein. Die Rechnung wird mit dem gewohnten Buchhaltungsprogramm gestellt; in Bulx zählen angenommene Angebote automatisch in den Berichten."
     ]
    ]
   },
@@ -1146,14 +1146,13 @@
   "en el aire": "offen",
   "borradores": "Entwürfe",
   "PRE-2026-014 · Meridiano Films": "PRE-2026-014 · Meridiano Films",
-  "Enviado hace 2 días": "Vor 2 Tagen gesendet",
-  "Enviado": "Gesendet",
+  "Espera al cliente": "Wartet auf den Kunden",
+  "Sin aceptar": "Nicht angenommen",
   "PRE-2026-013 · Levante Series": "PRE-2026-013 · Levante Series",
   "Aceptado por el cliente": "Vom Kunden angenommen",
   "Aceptado": "Angenommen",
   "PRE-2026-012 · Estudio Faro": "PRE-2026-012 · Estudio Faro",
-  "Pidió cambios": "Änderungen gewünscht",
-  "Revisión": "Prüfung",
+  "Versión 2 en marcha": "Version 2 in Arbeit",
   "bulx.es · IT Stock": "bulx.es · IT-Bestand",
   "libres para entregar": "frei zur Ausgabe",
   "en uso": "im Einsatz",
@@ -1180,7 +1179,7 @@
   "bulx.es · Economía": "bulx.es · Finanzen",
   "embudo comercial": "Vertriebsfunnel",
   "ingreso firme": "gesicherte Einnahmen",
-  "enviado": "gesendet",
+  "sin aceptar": "nicht angenommen",
   "Meridiano Films": "Meridiano Films",
   "3 presupuestos · 9.300 €": "3 Angebote · 9.300 €",
   "Firme": "Gesichert",
@@ -1189,7 +1188,6 @@
   "En el aire": "Offen",
   "Estudio Faro": "Estudio Faro",
   "2 presupuestos · 3.000 €": "2 Angebote · 3.000 €",
-  "Facturado": "Abgerechnet",
   "Bulx · iPhone": "Bulx · iPhone",
   "Contigo hasta el jueves": "Bei dir bis Donnerstag",
   "Reservada": "Reserviert",
@@ -1211,7 +1209,6 @@
   "Administrador": "Administrator",
   "Cambió permisos de Lucas · 09:30": "Berechtigungen von Lucas geändert · 09:30",
   "Sistema": "System",
-  "Cliente": "Kunde",
   "Aceptó PRE-2026-013 · 10:41": "PRE-2026-013 angenommen · 10:41",
   "Presupuestos": "Angebote",
   "Media hora, tres cosas": "Eine halbe Stunde, drei Punkte",

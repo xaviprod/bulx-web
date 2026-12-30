@@ -299,7 +299,7 @@ const linea = (p) => `- [${p.titulo}](${DOMINIO}${p.ruta}): ${p.desc}`;
 const otros = LANGS.filter(l => l !== 'es');
 fs.writeFileSync(path.join(RAIZ, 'llms.txt'), `# Bulx
 
-> Bulx es un software de gestión para productoras audiovisuales y casas de alquiler de material: inventario de material con etiquetas QR, flota de vehículos de rodaje, presupuestos de alquiler aceptados en línea, inventario informático, equipo y economía. Funciona en el navegador y tiene app para iPhone, iPad y Apple Watch. Se desarrolló en 2026 dentro de Palma Pictures, productora de Mallorca (España), y se ofrece a otras productoras. Web en español, inglés (${DOMINIO}/en/) y alemán (${DOMINIO}/de/).
+> Bulx es un software de gestión para productoras audiovisuales y casas de alquiler de material: inventario de material con etiquetas QR, flota de vehículos de rodaje, presupuestos de alquiler en PDF, inventario informático, equipo y economía. Funciona en el navegador y tiene app para iPhone, iPad y Apple Watch. Se desarrolló en 2026 dentro de Palma Pictures, productora de Mallorca (España), y se ofrece a otras productoras. Web en español, inglés (${DOMINIO}/en/) y alemán (${DOMINIO}/de/).
 
 No confundir con BULX (un fondo cotizado de bolsa) ni con BullX (una herramienta de criptomonedas): Bulx, en bulx.es, es un programa para productoras audiovisuales.
 

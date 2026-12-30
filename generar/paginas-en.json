@@ -64,7 +64,7 @@
    "faq": [
     [
      "Can it be used to rent gear out to third parties?",
-     "Yes. Each item has a price per day, quotes are built from the catalogue and the gear is reserved for the accepted dates."
+     "Yes. Each item has a price per day, quotes are built from the catalogue and Bulx warns you if another shoot needs the same gear on those days."
     ],
     [
      "Is a barcode scanner needed?",
@@ -155,18 +155,18 @@
   "presupuestos": {
    "nombre": "Quotes",
    "titulo": "Rental quotes for equipment and vehicles",
-   "desc": "Rental quotes built from the catalogue: versions, sending by link, online acceptance by the client and automatic reservation of the gear.",
+   "desc": "Rental quotes built from the catalogue: discounts, versions, PDFs in the house style and a record of who accepted and when.",
    "eyebrow": "Quotes",
-   "h1": "Quotes built from the catalogue, <em>accepted online.</em>",
-   "sub": "The quote is built from the gear and vehicles in the catalogue, by day and by department. It is sent to the client as a link; on acceptance, the gear is reserved for those dates. Every change creates a version.",
+   "h1": "Quotes built from the catalogue, <em>ready to send.</em>",
+   "sub": "The quote is built from the gear and vehicles in the catalogue, by day and by department. It is downloaded as a PDF and sent from your own email. When the client accepts, you record who, when and how. If they want changes, you make a new version.",
    "cifras": [
     [
      "Versions",
-     "every change is saved with its date"
+     "the previous one stays exactly as it was"
     ],
     [
-     "1 link",
-     "per quote, with no account needed for the client"
+     "PDF",
+     "in one click, in the house style"
     ],
     [
      "Excl. VAT",
@@ -179,16 +179,16 @@
      "Items and days are selected; the price per day and the totals are calculated. By department or sub-project, with discounts, and with or without VAT depending on the company’s settings."
     ],
     [
-     "Sent as a link",
-     "The client opens the quote in the browser, in the house style, and can accept it, request changes or comment. The time it was opened is recorded."
+     "A PDF that can be verified",
+     "The quote is downloaded as a PDF and sent from your own email. It carries a QR code: scanning it shows whether it is genuine, who issued it, the amount and whether it is still valid."
     ],
     [
      "Follow-up",
-     "Each quote shows where it stands: draft, sent, accepted or declined. The list shows which ones are still unanswered and since when."
+     "Each quote shows where it stands: not accepted yet, accepted or declined. The list puts the ones waiting for the client first."
     ],
     [
      "Versions and acceptance",
-     "Every change creates a new version. The accepted version is locked, with its date, and the gear and vehicles are reserved for the project period."
+     "If the client wants changes, you create a new version and compare the two. On acceptance you record who, when and how, and the quote is locked."
     ],
     [
      "Client record",
@@ -196,7 +196,7 @@
     ],
     [
      "Documents in the house style",
-     "The quote is exported to PDF and to Word with the logo, the tax details and the terms, which are configured once in Settings."
+     "The quote is produced as a PDF with the logo, the tax details and the terms, which are configured once in Settings."
     ]
    ],
    "pasos": [
@@ -205,22 +205,22 @@
      "From the catalogue, with the prices per day already set."
     ],
     [
-     "Send the link",
-     "By email, from Bulx, with the company signature."
+     "Download the PDF",
+     "In the house style. You send it to the client from your own email, as usual."
     ],
     [
-     "Acceptance",
-     "The client accepts online and the gear is reserved for those dates."
+     "Record the acceptance",
+     "Who accepts, when and how: by email, by phone or with the signed PDF."
     ]
    ],
    "faq": [
     [
      "Does Bulx issue invoices?",
-     "No. Bulx handles the quote up to acceptance; the invoice is issued with your usual accounting software. The quote is then marked as invoiced so that the finance figures reconcile."
+     "No. Bulx handles the quote up to acceptance; the invoice is issued with your usual accounting software. Accepted quotes count in Finance automatically."
     ],
     [
-     "Does the client need an account?",
-     "No. The link opens without registration. It has an expiry date and can be revoked."
+     "Does Bulx send the quote to the client?",
+     "No. It is downloaded as a PDF and sent from your own email. The client needs no account: they reply as usual and your company records the acceptance in Bulx."
     ],
     [
      "Can quotes be broken down by department?",
@@ -332,7 +332,7 @@
     ],
     [
      "Hours and in-house days",
-     "Each person logs their working day and their shooting days. Management sees the cost of each project in staff hours and compares it with the amount invoiced."
+     "Each person logs their working day and their shooting days. Management sees the cost of each project in staff hours and compares it with the amount accepted."
     ],
     [
      "Internal chat",
@@ -383,10 +383,10 @@
   "economia": {
    "nombre": "Finance",
    "titulo": "Production finance reports: Excel and Power BI",
-   "desc": "Quoted, accepted and invoiced amounts by project, client and month. An Excel report with charts and a live data connection for Power BI.",
+   "desc": "Quoted and accepted amounts by project, client and month. An Excel report with charts and a live data connection for Power BI.",
    "eyebrow": "Finance",
-   "h1": "Quoted, accepted <em>and invoiced.</em>",
-   "sub": "The status of every quote (sent, accepted, invoiced) with its amounts, by project, by client and by month. The same data can be exported to Excel or queried live from Power BI.",
+   "h1": "What was quoted <em>and what was accepted.</em>",
+   "sub": "The status of every quote (not accepted, accepted, declined) with its amounts, excluding VAT, by project, by client and by month. The same data can be exported to Excel or queried live from Power BI.",
    "cifras": [
     [
      "By month",
@@ -404,7 +404,7 @@
    "bloques": [
     [
      "Quote status",
-     "Drafts, sent, accepted and invoiced, with their amounts and their age. What has moved this month and what has gone a long time without a reply."
+     "Not accepted, accepted and declined, with their amounts and their age. What has moved this month and what has gone a long time without a reply."
     ],
     [
      "By project and by client",
@@ -420,7 +420,7 @@
     ],
     [
      "In-house cost",
-     "What a project costs in staff hours against the amount invoiced, by job title, department and project, with configurable rates."
+     "What a project costs in staff hours against the amount accepted, by job title, department and project, with configurable rates."
     ],
     [
      "Restricted access",
@@ -433,8 +433,8 @@
      "The financial data is derived from the quotes; it is not entered separately."
     ],
     [
-     "Mark what has been invoiced",
-     "When the invoice is issued in the accounting software, the quote is marked as invoiced."
+     "Record the acceptance",
+     "From that moment the quote counts in Finance, with no further step."
     ],
     [
      "Review",
@@ -444,7 +444,7 @@
    "faq": [
     [
      "Does it integrate with accounting software?",
-     "Not directly. Bulx does not issue invoices; quotes are marked as invoiced and the data is exported to Excel or read from Power BI."
+     "Not directly. Bulx does not issue invoices; the invoice is issued with your usual software and the data is exported to Excel or read from Power BI."
     ],
     [
      "What data is available to Power BI?",
@@ -535,7 +535,7 @@
   "seguridad": {
    "nombre": "Security",
    "titulo": "Security and data protection in Bulx",
-   "desc": "Two-step verification, permissions by area and level, an activity log that cannot be edited, servers in Frankfurt and external links that expire.",
+   "desc": "Two-step verification, permissions by area and level, an activity log that cannot be edited, servers in Frankfurt and external links you can revoke instantly.",
    "eyebrow": "Security",
    "h1": "Who signs in, what they see <em>and where the data is.</em>",
    "sub": "Production data belongs to the production company. Bulx documents how it is accessed, who can see each part, what has been changed and where it is stored.",
@@ -575,8 +575,8 @@
      "The servers and the database are in Frankfurt (Germany), with backups. Documents and photos are stored on an encrypted disk in the same region."
     ],
     [
-     "External links that expire",
-     "Anything shared outside the company (a quote, a calendar) has an expiry date and can be revoked. The public label pages show neither prices nor serial numbers."
+     "External links you can revoke",
+     "The calendar you share outside the company opens with its own link, which shows only the calendar and can be revoked instantly. The public label pages show neither prices nor serial numbers."
     ]
    ],
    "pasos": [
@@ -636,7 +636,7 @@
     ],
     [
      "A full working day",
-     "Booking a vehicle, checking out gear with the label, sending a quote and accepting it from the client’s side."
+     "Booking a vehicle, checking out gear with the label, the quote as a PDF and its acceptance."
     ],
     [
      "Price",
@@ -777,7 +777,7 @@
     ],
     [
      "Rental quotes",
-     "Built from the catalogue, with a price per day. The client accepts them online from a link and the gear is reserved for those dates."
+     "Built from the catalogue, with a price per day. They are downloaded as PDFs in the house style, with a record of who accepted and when."
     ],
     [
      "Staff and crew",
@@ -785,7 +785,7 @@
     ],
     [
      "Finance",
-     "Quoted, accepted and invoiced amounts by project, client and month, with an Excel report and a connection for Power BI."
+     "Quoted and accepted amounts by project, client and month, with an Excel report and a connection for Power BI."
     ],
     [
      "IT helpdesk and asset tracking",
@@ -821,7 +821,7 @@
     ],
     [
      "Does it replace accounting software?",
-     "No. Bulx handles the quote up to acceptance; the invoice is issued with the usual accounting software and the quote is marked as invoiced."
+     "No. Bulx handles the quote up to acceptance; the invoice is issued with the usual accounting software."
     ],
     [
      "Is there a trial?",
@@ -832,18 +832,18 @@
   "alquiler-material-audiovisual": {
    "nombre": "Equipment rental",
    "titulo": "Film equipment rental software",
-   "desc": "AV rental software: catalogue with day rates, reservation by date, quotes accepted online and check-outs and returns tracked with QR labels.",
+   "desc": "AV rental software: catalogue with day rates, availability by date, quotes in PDF and check-outs and returns tracked with QR labels.",
    "eyebrow": "Audiovisual equipment rental software",
    "h1": "Audiovisual equipment rental, <em>from quote to return.</em>",
-   "sub": "For rental houses and for production companies that rent out their own gear. The catalogue has a day rate; the quote is built from it and sent as a link; when the client accepts, the gear is reserved; check-out and return are recorded by scanning the label on each item.",
+   "sub": "For rental houses and for production companies that rent out their own gear. The catalogue has a day rate; the quote is built from it and downloaded as a PDF; Bulx warns you if the gear is short on those dates; check-out and return are recorded by scanning the label on each item.",
    "cifras": [
     [
      "Per day",
      "rate for each item in the catalogue"
     ],
     [
-     "1 link",
-     "per quote, with no account needed for the client"
+     "PDF",
+     "in one click, in the house style"
     ],
     [
      "With QR",
@@ -856,12 +856,12 @@
      "Each item and each kit has its price per day. The quote calculates the amounts by day and by department, with discounts, and with or without VAT depending on the settings."
     ],
     [
-     "Reservation by date",
-     "When a quote is accepted, the gear and vehicles are reserved for the project period and cannot be assigned to another project on the same dates."
+     "Availability by date",
+     "Bulx counts what other projects need on the same days and warns you of anything that falls short. Vehicles are booked in their own calendar, by project and by day."
     ],
     [
-     "Online acceptance",
-     "The client opens the quote in the browser, in the house style, and accepts it or requests changes. The time it was opened and the time it was accepted are both recorded."
+     "Acceptance on record",
+     "When the client says yes, you record who accepts, when and how: by email, by phone, with the signed PDF or with a purchase order. The quote is then locked."
     ],
     [
      "Check-outs and returns with QR",
@@ -873,7 +873,7 @@
     ],
     [
      "Documents in the house style",
-     "The quote is exported to PDF and to Word with the logo, the tax details and the terms, from the default templates or from one of your own."
+     "The quote is produced as a PDF with the logo, the tax details and the terms, from the default templates or from one of your own."
     ]
    ],
    "pasos": [
@@ -883,7 +883,7 @@
     ],
     [
      "Quote from the catalogue",
-     "Client, dates and gear. The quote is sent by email as a link, and every change creates a version."
+     "Client, dates and gear. The quote is downloaded as a PDF to send and, if there are changes, you make another version."
     ],
     [
      "Hand over and collect with the label",
@@ -897,19 +897,19 @@
     ],
     [
      "Does the client need to register to accept a quote?",
-     "No. They receive a link that opens in the browser. The link has an expiry date and can be revoked."
+     "No. They receive the PDF by email and reply as usual. Your company records in Bulx who accepted, when and how."
     ],
     [
      "What happens if the client does not reply?",
-     "The quote stays as sent, and the list shows since when. The same link can be sent again, or a new version prepared."
+     "The quote stays as not accepted and appears among the first in the list. You can extend its validity or prepare another version."
     ],
     [
      "Can vehicles be rented out as well?",
-     "Yes. Quotes include gear and vehicles, and both are reserved on acceptance."
+     "Yes. Quotes include gear and vehicles. The vehicle is booked in the fleet calendar."
     ],
     [
      "Does Bulx issue the rental invoices?",
-     "No. The invoice is issued with the usual accounting software; in Bulx the quote is marked as invoiced so that the reports reconcile."
+     "No. The invoice is issued with the usual accounting software; in Bulx, accepted quotes count in the reports automatically."
     ]
    ]
   },
@@ -1146,14 +1146,13 @@
   "en el aire": "pending",
   "borradores": "drafts",
   "PRE-2026-014 · Meridiano Films": "PRE-2026-014 · Meridiano Films",
-  "Enviado hace 2 días": "Sent 2 days ago",
-  "Enviado": "Sent",
+  "Espera al cliente": "Waiting for the client",
+  "Sin aceptar": "Not accepted",
   "PRE-2026-013 · Levante Series": "PRE-2026-013 · Levante Series",
   "Aceptado por el cliente": "Accepted by the client",
   "Aceptado": "Accepted",
   "PRE-2026-012 · Estudio Faro": "PRE-2026-012 · Estudio Faro",
-  "Pidió cambios": "Changes requested",
-  "Revisión": "Review",
+  "Versión 2 en marcha": "Version 2 in progress",
   "bulx.es · IT Stock": "bulx.es · IT Stock",
   "libres para entregar": "free to hand out",
   "en uso": "in use",
@@ -1180,7 +1179,7 @@
   "bulx.es · Economía": "bulx.es · Finance",
   "embudo comercial": "sales funnel",
   "ingreso firme": "confirmed income",
-  "enviado": "sent",
+  "sin aceptar": "not accepted",
   "Meridiano Films": "Meridiano Films",
   "3 presupuestos · 9.300 €": "3 quotes · 9.300 €",
   "Firme": "Confirmed",
@@ -1189,7 +1188,6 @@
   "En el aire": "Pending",
   "Estudio Faro": "Estudio Faro",
   "2 presupuestos · 3.000 €": "2 quotes · 3.000 €",
-  "Facturado": "Invoiced",
   "Bulx · iPhone": "Bulx · iPhone",
   "Contigo hasta el jueves": "With you until Thursday",
   "Reservada": "Booked",
@@ -1211,7 +1209,6 @@
   "Administrador": "Administrator",
   "Cambió permisos de Lucas · 09:30": "Changed Lucas’s permissions · 09:30",
   "Sistema": "System",
-  "Cliente": "Client",
   "Aceptó PRE-2026-013 · 10:41": "Accepted PRE-2026-013 · 10:41",
   "Presupuestos": "Quotes",
   "Media hora, tres cosas": "Half an hour, three things",

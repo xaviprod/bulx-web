@@ -290,7 +290,7 @@ p { margin: 0; }
 @media (max-width: 1000px) {
   .nav-enlaces { display: none; }
   .nav { justify-content: space-between; }
-  .hero-tarjeta { grid-template-columns: 1fr; padding: 48px 32px 160px; min-height: 0; }
+  .hero-tarjeta { grid-template-columns: minmax(0, 1fr); padding: 48px 32px 160px; min-height: 0; }
   .hero-celdas { position: absolute; right: -40px; bottom: 30px; width: 200px; opacity: .9; }
   .ventana { width: calc(100% - 24px); margin-top: -100px; }
   .ventana-cuerpo { grid-template-columns: 1fr; }
